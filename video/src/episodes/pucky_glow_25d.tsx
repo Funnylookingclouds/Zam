@@ -19,7 +19,7 @@ const cancelT = wordAt("b_cancel", 5), cometT = wordAt("h_comet", 4), likeT = wo
 
 /** Blue FoxTrax-style halo behind Pucky (on = 0..1). */
 const Halo: React.FC<{ t: number; on: number; size: number }> = ({ t, on, size }) => on <= 0 ? null : (
-  <div style={{ position: "absolute", left: -size * 0.25, top: -size * 0.05, width: size * 1.5, height: size * 1.1, borderRadius: "50%", background: `radial-gradient(ellipse, #60a5fa${Math.round(on * 200).toString(16).padStart(2, "0")} 0%, #2563eb55 40%, #0000 70%)`, boxShadow: `0 0 ${80 * on}px ${30 * on}px #3b82f6aa`, opacity: on * (0.85 + 0.15 * Math.sin(t * 14)) }} />
+  <div style={{ position: "absolute", left: 0, top: size * 0.05, width: size, height: size, borderRadius: "50%", background: "radial-gradient(circle closest-side, #93c5fdee 0%, #3b82f6aa 45%, #2563eb44 75%, #2563eb00 100%)", opacity: on * (0.85 + 0.15 * Math.sin(t * 14)), transform: `scale(${1.05 + 0.05 * Math.sin(t * 9)})` }} />
 );
 const GlowPucky: React.FC<{ t: number; size: number; mood: React.ComponentProps<typeof Mascot>["mood"]; on?: number; open?: number }> = ({ t, size, mood, on = 1, open = 0 }) => (
   <div style={{ position: "relative" }}><Halo t={t} on={on} size={size} /><div style={{ position: "relative" }}><Mascot who="pucky" size={size} mood={mood} noSticker seed="gp" open={open} talking={open > 0} /></div></div>
@@ -41,7 +41,7 @@ const CRT: React.FC<{ t: number }> = ({ t }) => (
 /** Hologram cutaway: puck split in two halves, circuit board, IR emitters, battery. */
 const Holo: React.FC<{ t: number; split: number }> = ({ t, split }) => (
   <div style={{ position: "relative", width: 560, height: 420, filter: "drop-shadow(0 0 14px #22e3ff)" }}>
-    <div style={{ position: "absolute", inset: 0, border: "4px dashed #22e3ff88", borderRadius: 20, background: "#22e3ff10" }} />
+    <div style={{ position: "absolute", inset: 0, border: "5px dashed #22e3ff", borderRadius: 20, background: "#031820dd" }} />
     <div style={{ position: "absolute", left: 80, top: 60 - split * 50, width: 400, height: 90, borderRadius: "50%", border: "6px solid #22e3ff", background: "#22e3ff22" }} />
     <div style={{ position: "absolute", left: 80, top: 250 + split * 50, width: 400, height: 90, borderRadius: "50%", border: "6px solid #22e3ff", background: "#22e3ff22" }} />
     <div style={{ position: "absolute", left: 150, top: 165, width: 260, height: 70, border: "5px solid #4ade80", background: "repeating-linear-gradient(90deg,#4ade8033 0 10px,#0000 10px 20px)", opacity: split }} />
@@ -73,7 +73,7 @@ const SHOTS: Shot2[] = [
     return <><Diorama cam={cam} t={t} cheer={0.8} jumbo={<Jumbo text="SHOOT ME!" />}><Cut x={-200} z={-800} y={0} cam={cam} size={380} toon><GlowPucky t={t} size={380} mood="determined" /></Cut><G who="zam" t={t} cam={cam} x={300} z={-900} size={340} mood="determined" flip lookAt={-8} /></Diorama><Spot x={380} on={1} color="#93c5fd" /><FG t={t} kind="stick" /></>; } },
   { from: cut(S.like), whip: -1, Comp: ({ t }) => { const cam = dframe(0, -300, -820, 1050, 840); const mv = Math.max(0, t - likeT) * 60;
     const pts: [number, number][] = [...Array(6)].map((_, i) => [380 - mv + i * 4, 1000]);
-    return <><Diorama cam={cam} t={t} cheer={0} jumbo={<Jumbo text="1 MPH" small="COMET?? NO." />}><G who="zam" t={t} cam={cam} x={240 - mv * 0.6} z={-860} size={340} mood="proud" flip /><Cut x={-80 - mv} z={-800} y={0} cam={cam} size={300} toon><GlowPucky t={t} size={300} mood="grumpy" /></Cut><Cut x={-380} z={-1000} y={-200} cam={cam} size={360} shadow={false} toon><LED w={360} title="SHOT SPEED" value="1 MPH" color="#22e3ff" flick={t} /></Cut></Diorama><Trail pts={pts} heat={0} size={30} /></>; } },
+    return <><Diorama cam={cam} t={t} cheer={0} jumbo={<Jumbo text="1 MPH" small="COMET?? NO." />}><G who="zam" t={t} cam={cam} x={240 - mv * 0.6} z={-860} size={340} mood="proud" flip /><Cut x={-80 - mv} z={-800} y={0} cam={cam} size={300} toon><GlowPucky t={t} size={300} mood="grumpy" /></Cut><Cut x={-230} z={-1000} y={-230} cam={cam} size={360} shadow={false} toon><LED w={360} title="SHOT SPEED" value="1 MPH" color="#22e3ff" flick={t} /></Cut></Diorama><Trail pts={pts} heat={0} size={30} /></>; } },
   { from: cut(S.gone), whip: 1, Comp: ({ t }) => { const cam = camAt(t, cut(S.gone), cut(S.haters), dframe(0, -320, -820, 1100, 845), dframe(0, -320, -820, 980, 840)); const goneT = wordAt("h_gone", 5);
     return <><Diorama cam={cam} t={t} cheer={0} jumbo={<Jumbo text={t > goneT ? "GONE · 1998" : "BOOOO"} />}><G who="helmy" t={t} cam={cam} x={-330} z={-760} size={330} mood={t > goneT ? "sad" : "talk"} /><Cut x={180} z={-940} y={-40} cam={cam} size={460} shadow={false} toon><LED w={460} title={t > goneT ? "GLOW PUCK" : "FAN REVIEWS"} value={t > goneT ? "OFF" : "👎👎👎"} sub={t > goneT ? "after 1998" : "\"I can't watch this\""} color={t > goneT ? "#94a3b8" : "#f87171"} flick={t} /></Cut></Diorama><FG t={t} kind="pucks" side={-1} /></>; } },
   { from: cut(S.haters), Comp: ({ t }) => { const cam = camAt(t, cut(S.haters), cut(S.cancel), dframe(0, -270, -800, 560, 775), dframe(0, -270, -800, 460, 760));
