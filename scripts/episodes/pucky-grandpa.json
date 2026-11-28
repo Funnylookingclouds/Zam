@@ -1,0 +1,95 @@
+{
+ "id": "pucky-grandpa",
+ "language": "en",
+ "voice_id": "wGkprrTXgBM5EC3Znt6U",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.1,
+ "voice_gap": 0.22,
+ "segments": [
+  {
+   "id": "p_meet",
+   "tts": "Meet my great-great-great-grandpa!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_wood",
+   "tts": "It's a piece of wood.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "p_handsome",
+   "tts": "A HANDSOME piece of wood.",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "h_1875",
+   "tts": "March third, 1875, Montreal. The first indoor hockey game.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "h_disc",
+   "tts": "They swapped the ball for a wooden disc.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "z_why",
+   "tts": "Why?"
+  },
+  {
+   "id": "h_control",
+   "tts": "A ball was too hard to control.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "p_saved",
+   "tts": "So Grandpa saved hockey!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "h_forty",
+   "tts": "Forty fans came to watch.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "b_club",
+   "tts": "More than my fan club.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "h_fight",
+   "tts": "And reportedly, it ended in a fight.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "z_did",
+   "tts": "Did Grandpa fight?"
+  },
+  {
+   "id": "p_shot",
+   "tts": "Grandpa didn't fight. He got SHOT.",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_runs",
+   "tts": "Runs in the family.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "grandpa",
+  "wood",
+  "handsome",
+  "1875",
+  "first",
+  "wooden",
+  "disc",
+  "control",
+  "saved",
+  "forty",
+  "club",
+  "fight",
+  "shot",
+  "family"
+ ]
+}

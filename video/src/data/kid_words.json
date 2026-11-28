@@ -1,0 +1,714 @@
+[
+ {
+  "word": "HELP!",
+  "display": "HELP!",
+  "start": 0.035,
+  "end": 0.43,
+  "segment": "p_help",
+  "keyword": true
+ },
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 0.499,
+  "end": 0.639,
+  "segment": "p_help",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 0.685,
+  "end": 0.743,
+  "segment": "p_help",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 0.778,
+  "end": 0.801,
+  "segment": "p_help",
+  "keyword": false
+ },
+ {
+  "word": "goalie's",
+  "display": "goalie's",
+  "start": 0.848,
+  "end": 1.184,
+  "segment": "p_help",
+  "keyword": false
+ },
+ {
+  "word": "PANTS!",
+  "display": "PANTS!",
+  "start": 1.231,
+  "end": 1.695,
+  "segment": "p_help",
+  "keyword": true
+ },
+ {
+  "word": "Pucky?!",
+  "display": "Pucky?!",
+  "start": 1.995,
+  "end": 2.413,
+  "segment": "z_where",
+  "keyword": false
+ },
+ {
+  "word": "Where",
+  "display": "Where",
+  "start": 2.599,
+  "end": 2.797,
+  "segment": "z_where",
+  "keyword": false
+ },
+ {
+  "word": "are",
+  "display": "are",
+  "start": 2.843,
+  "end": 2.971,
+  "segment": "z_where",
+  "keyword": false
+ },
+ {
+  "word": "you?",
+  "display": "you?",
+  "start": 3.006,
+  "end": 3.18,
+  "segment": "z_where",
+  "keyword": false
+ },
+ {
+  "word": "November",
+  "display": "November",
+  "start": 3.48,
+  "end": 3.91,
+  "segment": "h_date",
+  "keyword": false
+ },
+ {
+  "word": "fifth,",
+  "display": "fifth,",
+  "start": 3.979,
+  "end": 4.304,
+  "segment": "h_date",
+  "keyword": false
+ },
+ {
+  "word": "2025.",
+  "display": "2025.",
+  "start": 4.351,
+  "end": 5.419,
+  "segment": "h_date",
+  "keyword": false
+ },
+ {
+  "word": "Ovechkin",
+  "display": "Ovechkin",
+  "start": 5.719,
+  "end": 6.241,
+  "segment": "h_date",
+  "keyword": false
+ },
+ {
+  "word": "scores",
+  "display": "scores",
+  "start": 6.311,
+  "end": 6.717,
+  "segment": "h_date",
+  "keyword": false
+ },
+ {
+  "word": "goal",
+  "display": "goal",
+  "start": 6.798,
+  "end": 7.042,
+  "segment": "h_date",
+  "keyword": true
+ },
+ {
+  "word": "number",
+  "display": "number",
+  "start": 7.112,
+  "end": 7.39,
+  "segment": "h_date",
+  "keyword": false
+ },
+ {
+  "word": "900.",
+  "display": "900.",
+  "start": 7.46,
+  "end": 8.18,
+  "segment": "h_date",
+  "keyword": true
+ },
+ {
+  "word": "First",
+  "display": "First",
+  "start": 8.47,
+  "end": 8.737,
+  "segment": "h_first",
+  "keyword": true
+ },
+ {
+  "word": "player",
+  "display": "player",
+  "start": 8.795,
+  "end": 9.12,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 9.19,
+  "end": 9.341,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "NHL",
+  "display": "NHL",
+  "start": 9.445,
+  "end": 9.933,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "history",
+  "display": "history",
+  "start": 9.991,
+  "end": 10.351,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 10.409,
+  "end": 10.467,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "do",
+  "display": "do",
+  "start": 10.525,
+  "end": 10.618,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "it.",
+  "display": "it.",
+  "start": 10.676,
+  "end": 10.85,
+  "segment": "h_first",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 11.15,
+  "end": 11.278,
+  "segment": "p_famous",
+  "keyword": false
+ },
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 11.347,
+  "end": 11.498,
+  "segment": "p_famous",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 11.545,
+  "end": 11.614,
+  "segment": "p_famous",
+  "keyword": false
+ },
+ {
+  "word": "puck!",
+  "display": "puck!",
+  "start": 11.661,
+  "end": 11.997,
+  "segment": "p_famous",
+  "keyword": false
+ },
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 12.16,
+  "end": 12.346,
+  "segment": "p_famous",
+  "keyword": false
+ },
+ {
+  "word": "FAMOUS!",
+  "display": "FAMOUS!",
+  "start": 12.415,
+  "end": 13.042,
+  "segment": "p_famous",
+  "keyword": true
+ },
+ {
+  "word": "Then",
+  "display": "Then",
+  "start": 13.342,
+  "end": 13.528,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 13.586,
+  "end": 13.655,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "Blues",
+  "display": "Blues",
+  "start": 13.702,
+  "end": 13.946,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 14.015,
+  "end": 14.352,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "scoops",
+  "display": "scoops",
+  "start": 14.41,
+  "end": 14.723,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "up",
+  "display": "up",
+  "start": 14.77,
+  "end": 14.851,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 14.909,
+  "end": 14.979,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "puck...",
+  "display": "puck...",
+  "start": 15.025,
+  "end": 15.408,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 15.629,
+  "end": 15.792,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "tucks",
+  "display": "tucks",
+  "start": 15.85,
+  "end": 16.105,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 16.14,
+  "end": 16.209,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 16.244,
+  "end": 16.302,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "his",
+  "display": "his",
+  "start": 16.349,
+  "end": 16.442,
+  "segment": "h_pants",
+  "keyword": false
+ },
+ {
+  "word": "pants.",
+  "display": "pants.",
+  "start": 16.5,
+  "end": 17.057,
+  "segment": "h_pants",
+  "keyword": true
+ },
+ {
+  "word": "Finally.",
+  "display": "Finally.",
+  "start": 17.657,
+  "end": 18.179,
+  "segment": "b_stops",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 18.202,
+  "end": 18.249,
+  "segment": "b_stops",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 18.307,
+  "end": 18.632,
+  "segment": "b_stops",
+  "keyword": false
+ },
+ {
+  "word": "stops",
+  "display": "stops",
+  "start": 18.679,
+  "end": 18.969,
+  "segment": "b_stops",
+  "keyword": true
+ },
+ {
+  "word": "Pucky.",
+  "display": "Pucky.",
+  "start": 19.027,
+  "end": 19.503,
+  "segment": "b_stops",
+  "keyword": false
+ },
+ {
+  "word": "It's",
+  "display": "It's",
+  "start": 19.803,
+  "end": 19.989,
+  "segment": "p_dark",
+  "keyword": false
+ },
+ {
+  "word": "dark.",
+  "display": "dark.",
+  "start": 20.023,
+  "end": 20.43,
+  "segment": "p_dark",
+  "keyword": false
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 20.476,
+  "end": 20.592,
+  "segment": "p_dark",
+  "keyword": false
+ },
+ {
+  "word": "smells",
+  "display": "smells",
+  "start": 20.639,
+  "end": 20.917,
+  "segment": "p_dark",
+  "keyword": false
+ },
+ {
+  "word": "like",
+  "display": "like",
+  "start": 20.975,
+  "end": 21.15,
+  "segment": "p_dark",
+  "keyword": false
+ },
+ {
+  "word": "defeat.",
+  "display": "defeat.",
+  "start": 21.184,
+  "end": 21.672,
+  "segment": "p_dark",
+  "keyword": true
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 21.972,
+  "end": 22.018,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "linesman",
+  "display": "linesman",
+  "start": 22.088,
+  "end": 22.552,
+  "segment": "h_back",
+  "keyword": true
+ },
+ {
+  "word": "saw",
+  "display": "saw",
+  "start": 22.622,
+  "end": 22.831,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "it.",
+  "display": "it.",
+  "start": 22.889,
+  "end": 23.075,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 23.375,
+  "end": 23.48,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 23.526,
+  "end": 23.851,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "handed",
+  "display": "handed",
+  "start": 23.909,
+  "end": 24.188,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 24.234,
+  "end": 24.304,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "back.",
+  "display": "back.",
+  "start": 24.362,
+  "end": 24.757,
+  "segment": "h_back",
+  "keyword": false
+ },
+ {
+  "word": "From",
+  "display": "From",
+  "start": 25.057,
+  "end": 25.243,
+  "segment": "z_pants",
+  "keyword": false
+ },
+ {
+  "word": "his",
+  "display": "his",
+  "start": 25.312,
+  "end": 25.463,
+  "segment": "z_pants",
+  "keyword": false
+ },
+ {
+  "word": "PANTS?!",
+  "display": "PANTS?!",
+  "start": 25.533,
+  "end": 26.032,
+  "segment": "z_pants",
+  "keyword": true
+ },
+ {
+  "word": "He",
+  "display": "He",
+  "start": 26.332,
+  "end": 26.437,
+  "segment": "h_assist",
+  "keyword": false
+ },
+ {
+  "word": "joked",
+  "display": "joked",
+  "start": 26.495,
+  "end": 26.727,
+  "segment": "h_assist",
+  "keyword": false
+ },
+ {
+  "word": "he",
+  "display": "he",
+  "start": 26.762,
+  "end": 26.843,
+  "segment": "h_assist",
+  "keyword": false
+ },
+ {
+  "word": "basically",
+  "display": "basically",
+  "start": 26.913,
+  "end": 27.342,
+  "segment": "h_assist",
+  "keyword": false
+ },
+ {
+  "word": "had",
+  "display": "had",
+  "start": 27.4,
+  "end": 27.528,
+  "segment": "h_assist",
+  "keyword": false
+ },
+ {
+  "word": "an",
+  "display": "an",
+  "start": 27.563,
+  "end": 27.632,
+  "segment": "h_assist",
+  "keyword": false
+ },
+ {
+  "word": "assist.",
+  "display": "assist.",
+  "start": 27.679,
+  "end": 28.132,
+  "segment": "h_assist",
+  "keyword": true
+ },
+ {
+  "word": "Same.",
+  "display": "Same.",
+  "start": 28.732,
+  "end": 29.104,
+  "segment": "b_same",
+  "keyword": false
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 29.139,
+  "end": 29.185,
+  "segment": "b_same",
+  "keyword": false
+ },
+ {
+  "word": "assist",
+  "display": "assist",
+  "start": 29.255,
+  "end": 29.545,
+  "segment": "b_same",
+  "keyword": true
+ },
+ {
+  "word": "every",
+  "display": "every",
+  "start": 29.603,
+  "end": 29.801,
+  "segment": "b_same",
+  "keyword": false
+ },
+ {
+  "word": "goal.",
+  "display": "goal.",
+  "start": 29.847,
+  "end": 30.172,
+  "segment": "b_same",
+  "keyword": true
+ },
+ {
+  "word": "Next",
+  "display": "Next",
+  "start": 30.472,
+  "end": 30.75,
+  "segment": "p_hall",
+  "keyword": false
+ },
+ {
+  "word": "stop:",
+  "display": "stop:",
+  "start": 30.774,
+  "end": 31.168,
+  "segment": "p_hall",
+  "keyword": false
+ },
+ {
+  "word": "Hall",
+  "display": "Hall",
+  "start": 31.25,
+  "end": 31.505,
+  "segment": "p_hall",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 31.552,
+  "end": 31.621,
+  "segment": "p_hall",
+  "keyword": false
+ },
+ {
+  "word": "Fame!",
+  "display": "Fame!",
+  "start": 31.679,
+  "end": 32.097,
+  "segment": "p_hall",
+  "keyword": false
+ },
+ {
+  "word": "After",
+  "display": "After",
+  "start": 32.797,
+  "end": 33.099,
+  "segment": "b_bath",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 33.157,
+  "end": 33.18,
+  "segment": "b_bath",
+  "keyword": false
+ },
+ {
+  "word": "bath.",
+  "display": "bath.",
+  "start": 33.238,
+  "end": 33.656,
+  "segment": "b_bath",
+  "keyword": true
+ }
+]

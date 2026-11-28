@@ -1,0 +1,94 @@
+{
+ "id": "pucky-kidnapped",
+ "language": "en",
+ "voice_id": "wGkprrTXgBM5EC3Znt6U",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.1,
+ "voice_gap": 0.22,
+ "segments": [
+  {
+   "id": "p_help",
+   "tts": "HELP! I'm in a goalie's PANTS!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "z_where",
+   "tts": "Pucky?! Where are you?"
+  },
+  {
+   "id": "h_date",
+   "tts": "November fifth, 2025. Ovechkin scores goal number nine hundred.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "h_first",
+   "tts": "First player in NHL history to do it.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "p_famous",
+   "tts": "And I'm the puck! I'm FAMOUS!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "h_pants",
+   "tts": "Then the Blues goalie scoops up the puck... and tucks it in his pants.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "b_stops",
+   "tts": "Finally. A goalie stops Pucky.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "p_dark",
+   "tts": "It's dark. It smells like defeat.",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "h_back",
+   "tts": "A linesman saw it. The goalie handed it back.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "z_pants",
+   "tts": "From his PANTS?!"
+  },
+  {
+   "id": "h_assist",
+   "tts": "He joked he basically had an assist.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "b_same",
+   "tts": "Same. I assist every goal.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "p_hall",
+   "tts": "Next stop: Hall of Fame!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_bath",
+   "tts": "After a bath.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "help",
+  "pants",
+  "nine",
+  "hundred",
+  "first",
+  "famous",
+  "stops",
+  "defeat",
+  "linesman",
+  "assist",
+  "goal",
+  "hall",
+  "bath"
+ ]
+}

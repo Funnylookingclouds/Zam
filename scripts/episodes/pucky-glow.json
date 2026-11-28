@@ -1,0 +1,84 @@
+{
+ "id": "pucky-glow",
+ "language": "en",
+ "voice_id": "wGkprrTXgBM5EC3Znt6U",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.1,
+ "voice_gap": 0.22,
+ "segments": [
+  {
+   "id": "p_glow",
+   "tts": "Guys! I'm GLOWING!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_radio",
+   "tts": "Radioactive. Finally.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "h_1996",
+   "tts": "1996 All-Star Game. TV made the puck glow.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "c_squint",
+   "tts": "Back in my day, you just squinted.",
+   "voice_id": "Q4oILuo4P8VeXtE6FMLI"
+  },
+  {
+   "id": "h_cut",
+   "tts": "They cut a puck in half and stuffed electronics inside.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "p_half",
+   "tts": "They cut a WHAT in HALF?!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "h_comet",
+   "tts": "Hard shots got a red comet tail.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "p_shoot",
+   "tts": "Shoot me, Zam! Make me a comet!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "z_like",
+   "tts": "Like this?"
+  },
+  {
+   "id": "h_gone",
+   "tts": "Lots of fans hated it. Gone after 1998.",
+   "voice_id": "RDSy0QN68yhrjuOgqzQ4"
+  },
+  {
+   "id": "p_haters",
+   "tts": "Haters!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_cancel",
+   "tts": "Pucky. Even your glow got cancelled.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "glowing",
+  "radioactive",
+  "glow",
+  "squinted",
+  "half",
+  "electronics",
+  "red",
+  "comet",
+  "hated",
+  "1998",
+  "haters",
+  "cancelled"
+ ]
+}
