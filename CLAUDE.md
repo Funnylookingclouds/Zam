@@ -10,14 +10,18 @@ Full older spec (paper-board "Daily Facts", Special Edition toon, Hockey Life, C
 * **Always pause for my approval of topic + script** before TTS/animation.
 * ElevenLabs key = network secret on the cloud env (header `xi-api-key: proxy-injected`) – never paste or commit it.
 
-## House style "ZAM 2.5D Arena" (reference: `video/src/episodes/cup_pilot_25d.tsx`)
-* **World:** `Diorama` (`video/src/hl3d/Diorama.tsx`) – CSS-3D neon miniature arena: paper ice, ad boards, stands with joke-sign fans, jumbotron (`jumbo` comments every shot), neon "ZAM" sign, light beams, dust, vignette + grain. Camera `dframe(x,y,z,dist,screenY,{rx,ry})` / `dlerp`; characters via `<Cut … toon>`. Other sets: `hl3d/Camp.tsx` (`CampDiorama`, `Octo`).
-* **Characters:** `<Mascot who=… noSticker>` (`video/src/mascots/Gang.tsx`) – original full Babblarna-like designs, never cardboard/sticker/bean bodies.
-* **Expressions 2.0:** moods `talk laugh angry wow shock sad smug proud love scared grumpy sweat sleep dizzy bliss tired determined starry`; brows, heart/squint eyes, `lookAt`, viseme mouths, tilt, emotion FX (`fx`). **Change mood almost every line.**
-* **Layout:** full-screen 2.5D shot; tag top-left `ZAM · <TITLE>` (magenta); big centred word-by-word captions (uppercase, white + black stroke, current word yellow, top ≈ 1440); torn-paper fact sticker with source line at y ≈ 1215. Safe zones: right 170 px, bottom 300 px.
-* **Every episode:** ≥ 2 `SplitDepth` breakouts; sepia flashback photo cards for history (year badge, "true story · source"); ≥ 8 hidden details; a hidden 🐙 octopus in 2–3 shots, ending "Did you find the octopus?".
-* **Pacing:** pattern interrupt every 1.5–2 s; no static shot > ~2.5 s.
-* **Intro (2.9 s):** `Intro2` + jingle `video/public/brand/jingle_zam.mp3` (gang shouts "ZAM!"). **Music:** `video/public/music_happy.mp3` ≈ 0.24 under dialogue, 0.4 under outro. **Outro (3 s):** `Outro2` – gang, logo, "Follow for more 👀" + octopus question, `brand/outro_vo.mp3`.
+## House style "ZAM 2.5D Arena 2.0" (engine `video/src/zam/Arena2.tsx`, reference `video/src/episodes/pucky_kidnapped_25d.tsx`)
+* **No intro card.** Start in the action at 0.0 s (voice + camera move + visual event at once). Brand = animated `Watermark` chip (ZAM + bouncing puck + magenta `<TITLE>` tag). Shell `makeArena2({ WORDS, vo, shots, tag, punches, sources, sfx })` adds music, impact hit at 0, captions, watermark, whip/pop SFX and `Outro2` (3 s).
+* **World:** `Diorama` (`video/src/hl3d/Diorama.tsx`) – CSS-3D neon miniature arena; camera `dframe(x,y,z,dist,screenY,{rx,ry})` / `camAt`; characters via `makeKit(WORDS).G` (lip-sync, hop on words, anticipation crouch before each line, `shake`). Other sets: `hl3d/Camp.tsx` (`CampDiorama`, `Octo`).
+* **Depth – three layers per shot:** blurred foreground props `FG` (pucks / bottle / stick), characters midground, arena behind. Vary `ry` for angled shots.
+* **Living camera:** every shot gets an automatic 3–5 % push-in; `whip: ±1` on a shot = whip-pan with motion blur (use on ~every second cut and every topic change); `punches` = punch-in on punchline words.
+* **Diegetic data:** numbers live in the scene on glowing `LED` boards (placed with `<Cut>`, keep them big: size ≥ 420 at z ≈ -900) or the jumbotron; `SourceChip` credits the source (y ≈ 1325). Sepia `Flashback` cards for history.
+* **Captions:** `Captions2` – lower third (top ≈ 1430), 2–3 word chunks, uppercase white + black stroke, keywords (from the episode JSON `keywords`) cyan `#22e3ff`, current word yellow. Safe zones: right 170 px, bottom 300 px – keep props/boards/portraits inside x ≤ 910.
+* **Light & VFX:** `Spot` cone on the speaker, glow on screens/data; `Trail` motion trail (cyan fast → red struggling), `Confetti`, `Sweat`, `Dust`, `Pop` bursts (BONK, SNATCH…).
+* **Expressions 2.0:** moods `talk laugh angry wow shock sad smug proud love scared grumpy sweat sleep dizzy bliss tired determined starry`; brows, heart/squint eyes, `lookAt`, viseme mouths, tilt, `baby`, `shades`. **Change mood almost every line.**
+* **Every episode:** ≥ 2 `SplitDepth` breakouts (put flashback cards at zIndex 4 so breakouts pass over them); ≥ 8 hidden details; a hidden 🐙 octopus in 2–3 shots; outro asks "Did you find the octopus?".
+* **Pacing:** pattern interrupt every 1.5–2 s; no static shot > ~2.5 s. Shorts of 30–55 s are fine – shorter beats padding.
+* **Music:** `video/public/music_happy.mp3` ≈ 0.22 under dialogue, 0.4 under outro. The old 2.9 s `Intro2` + jingle (`cup_pilot_25d.tsx`) is legacy – don't use it for new episodes.
 
 ## Cast & voices (ElevenLabs `eleven_multilingual_v2`; stability 0.35, similarity 0.8, style 0.45, boost)
 | Mascot | Look | Personality | Voice id |
@@ -36,9 +40,9 @@ Zam, Pucky, Biscuit every episode + Helmy and/or Clubby; max ~4 speakers. Pairs:
 * Before scripting, review/score the last episode's jokes and cut the flat ones.
 
 ## Workflow
-1. Research & verify (list sources). 2. Script as dialogue → **wait for approval**. 3. TTS: `scripts/tts.py` with `scripts/episodes/<name>.json` (segment id prefix = speaker; speed 1.1, gap 0.22); comic pauses `scripts/insert_pauses.py <dir> seg=sec …`; merge multi-word numbers in words JSON. 4. Episode `video/src/episodes/<name>_25d.tsx`, data `video/src/data/`, audio `video/public/ep/`, register in `Root.tsx` (comp ids: a–z, 0–9, `-`). 5. Render. 6. Stills check → deliver → description.
+1. Research & verify (list sources). 2. Script as dialogue → **wait for approval**. 3. TTS: `scripts/tts.py` with `scripts/episodes/<name>.json` (segment id prefix = speaker; speed 1.1, gap 0.22); segments may set `speed` (Agenty 1.18); tighten gaps > 0.3 s, then comic pauses `scripts/insert_pauses.py <dir> seg=sec …` before punchlines; merge multi-word numbers in words JSON. 4. Episode `video/src/episodes/<name>_25d.tsx`, data `video/src/data/`, audio `video/public/ep/`, register in `Root.tsx` (comp ids: a–z, 0–9, `-`). 5. Render. 6. Stills check → deliver → description.
 
-**Script:** ≤ ~135 words, VO ≤ 52.5 s (intro 2.9 s + outro 3 s ≤ 58 s). Hook first (no greetings), short alternating lines (≤ 12 words), end on a punchline with a full stop, no subscribe lines.
+**Script:** ≤ ~135 words, VO ≤ 54 s (no intro; VO + 0.7 s + outro 3 s ≤ 58 s). Hook first (no greetings), short alternating lines (≤ 12 words), end on a punchline with a full stop, no subscribe lines.
 
 ## Render & audio
 * `REMOTION_EXTRA="--concurrency=1 --timeout=180000" bash scripts/render_comp.sh <CompId> <outname>` (run in background). concurrency=2 produced tiled/corrupt frames (Nov 2026) – always check stills from the mp4, not only `remotion still`. Long-form: 16:9, 30 fps, `BITRATE=2M`.
