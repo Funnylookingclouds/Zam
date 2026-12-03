@@ -1,0 +1,130 @@
+{
+ "id": "pucky-pro",
+ "language": "en",
+ "voice_id": "wGkprrTXgBM5EC3Znt6U",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.1,
+ "voice_gap": 0.22,
+ "segments": [
+  {
+   "id": "p_pro",
+   "tts": "I'm going PRO!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "a_scale",
+   "tts": "Kid, step on the scale.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "a_size",
+   "tts": "One inch thick. Three inches wide. Six ounces.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "p_face",
+   "tts": "Perfect. Like my face.",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_circle",
+   "tts": "Your face is a circle.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "a_freeze",
+   "tts": "Freezer test. NHL pucks get frozen before games.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "z_help",
+   "tts": "I'll help!"
+  },
+  {
+   "id": "p_why",
+   "tts": "W-w-why?!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "a_bounce",
+   "tts": "Frozen pucks bounce less. Fourteen to twenty degrees.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "a_colour",
+   "tts": "Playoff pucks even change colour when they warm up.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "p_nervous",
+   "tts": "I change colour when I'm nervous!",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "a_shot",
+   "tts": "Final test. Hardest shot ever: 108.8 miles per hour.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "b_net",
+   "tts": "Relax. I'll be in net.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "p_score",
+   "tts": "Then I'll score.",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "b_usual",
+   "tts": "As usual.",
+   "voice_id": "D38z5RcWu1voky8WS1ja"
+  },
+  {
+   "id": "a_signed",
+   "tts": "Kid, you're signed.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  },
+  {
+   "id": "p_player",
+   "tts": "As a player?",
+   "voice_id": "fBD19tfE58bkETeiwUoC"
+  },
+  {
+   "id": "a_puck",
+   "tts": "As a puck.",
+   "voice_id": "R9RZPy40Zzy1wNxrgQpj",
+   "speed": 1.18
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "pro",
+  "scale",
+  "inch",
+  "three",
+  "six",
+  "perfect",
+  "circle",
+  "frozen",
+  "help",
+  "bounce",
+  "colour",
+  "nervous",
+  "108.8",
+  "hardest",
+  "net",
+  "score",
+  "usual",
+  "signed",
+  "player",
+  "puck"
+ ]
+}

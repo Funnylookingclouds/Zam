@@ -12,7 +12,7 @@ const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
 export type Face = { blink?: number; brow?: number; mouth?: number; smile?: number; look?: number; wink?: number };
 
 /** The character. Front of the face = +Z. Units: puck radius 1. */
-export const PuckyMesh: React.FC<{ t: number; face?: Face; squash?: number; tilt?: number }> = ({ t, face = {}, squash = 0, tilt = 0 }) => {
+export const PuckyMesh: React.FC<{ t: number; face?: Face; squash?: number; tilt?: number; tint?: number; frozen?: number; stick?: boolean }> = ({ t, face = {}, squash = 0, tilt = 0, tint = 0, frozen = 0, stick = true }) => {
   const { blink = 0, brow = 0, mouth = 0.3, smile = 1, look = 0, wink = 0 } = face;
   const knurl = useMemo(() => { // vertical grooves on the edge
     const c = document.createElement("canvas"); c.width = 512; c.height = 64; const g = c.getContext("2d")!;
@@ -24,9 +24,10 @@ export const PuckyMesh: React.FC<{ t: number; face?: Face; squash?: number; tilt
   return (
     <group rotation={[0, 0, tilt]} scale={[1 + squash * 0.25, 1 - squash * 0.35, 1 + squash * 0.25]}>
       {/* body */}
-      <mesh castShadow receiveShadow><cylinderGeometry args={[1, 1, 0.62, 96, 1]} /><meshStandardMaterial map={knurl} roughness={0.55} metalness={0.05} color="#ffffff" /></mesh>
+      <mesh castShadow receiveShadow><cylinderGeometry args={[1, 1, 0.62, 96, 1]} /><meshStandardMaterial map={knurl} roughness={0.55} metalness={0.05} color="#ffffff" emissive="#ec4899" emissiveIntensity={tint * 0.9} /></mesh>
       {[0.31, -0.31].map((y) => <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]} castShadow><torusGeometry args={[0.97, 0.035, 12, 96]} /><meshStandardMaterial color="#111" roughness={0.4} /></mesh>)}
-      <mesh position={[0, 0.312, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[0.97, 96]} /><meshStandardMaterial color="#1c1c1c" roughness={0.35} metalness={0.1} /></mesh>
+      <mesh position={[0, 0.312, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[0.97, 96]} /><meshStandardMaterial color="#1c1c1c" roughness={0.35} metalness={0.1} emissive="#ec4899" emissiveIntensity={tint * 0.9} /></mesh>
+      {frozen > 0 && <mesh scale={[0.2 + frozen * 1.1, 0.2 + frozen * 0.85, 0.2 + frozen * 1.1]}><boxGeometry args={[2.4, 1.6, 2.4]} /><meshStandardMaterial color="#bae6fd" transparent opacity={0.5} roughness={0.05} metalness={0.2} emissive="#7dd3fc" emissiveIntensity={0.25} /></mesh>}
       {/* headband around the top edge + knot tails at the back */}
       <mesh position={[0, 0.2, 0]}><cylinderGeometry args={[1.035, 1.035, 0.2, 96, 1, true]} /><meshStandardMaterial color="#d94b3b" roughness={0.6} side={THREE.DoubleSide} /></mesh>
       {[1, -1].map((sd) => tail(sd).map((p, i) => <mesh key={`${sd}${i}`} position={[p.x, p.y, p.z]} rotation={[0.3, sd * 0.5, Math.sin(t * 9 + i) * 0.3]}><boxGeometry args={[0.2, 0.14, 0.04]} /><meshStandardMaterial color="#c73d2e" roughness={0.6} /></mesh>))}
@@ -43,7 +44,7 @@ export const PuckyMesh: React.FC<{ t: number; face?: Face; squash?: number; tilt
       {[-1, 1].map((sd) => <group key={`arm${sd}`} position={[sd * 1.0, -0.02, 0.15]} rotation={[0, 0, sd * (0.9 + Math.sin(t * 6 + sd) * 0.12)]}>
         <mesh position={[0, -0.32, 0]}><cylinderGeometry args={[0.05, 0.05, 0.64, 12]} /><meshStandardMaterial color="#111" roughness={0.5} /></mesh>
         <mesh position={[0, -0.68, 0]}><sphereGeometry args={[0.12, 16, 16]} /><meshStandardMaterial color="#f8fafc" roughness={0.4} /></mesh>
-        {sd > 0 && <group position={[0, -0.7, 0.05]} rotation={[0.2, 0, -0.9]}><mesh position={[0, -0.55, 0]}><boxGeometry args={[0.06, 1.1, 0.06]} /><meshStandardMaterial color="#f5f5f4" roughness={0.6} /></mesh><mesh position={[0.14, -1.12, 0]}><boxGeometry args={[0.34, 0.1, 0.06]} /><meshStandardMaterial color="#111" /></mesh></group>}
+        {sd > 0 && stick && <group position={[0, -0.7, 0.05]} rotation={[0.2, 0, -0.9]}><mesh position={[0, -0.55, 0]}><boxGeometry args={[0.06, 1.1, 0.06]} /><meshStandardMaterial color="#f5f5f4" roughness={0.6} /></mesh><mesh position={[0.14, -1.12, 0]}><boxGeometry args={[0.34, 0.1, 0.06]} /><meshStandardMaterial color="#111" /></mesh></group>}
       </group>)}
       {/* mouth: dark grin with a pink tongue and two front teeth with a gap */}
       <group position={[0, -0.19, eyeZ - 0.01]}>
@@ -91,6 +92,30 @@ export const Pucky3DTest: React.FC = () => {
         <Spray t={t} at={stop - 0.05} x={0.8} />
       </ThreeCanvas>
       <div style={{ position: "absolute", left: 52, top: 132, fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 40, color: "#ff2bd6", textShadow: "0 0 14px #ff2bd6" }}>ZAM · PUCKY 3D LOOK TEST</div>
+    </AbsoluteFill>
+  );
+};
+
+/** Screen-space 3D Pucky layer (transparent WebGL canvas over the 2.5D arena). px/py = screen position of Pucky's centre,
+ *  size = approx. width in px. */
+export type P3 = { px: number; py: number; size: number; rotY?: number; tilt?: number; face?: Face; squash?: number; tint?: number; frozen?: number; spray?: number; stick?: boolean; hop?: number };
+export const Pucky3DLayer: React.FC<{ t: number } & P3> = ({ t, px, py, size, rotY = 0, tilt = 0, face, squash = 0, tint = 0, frozen = 0, spray, stick = true, hop = 0 }) => {
+  const { width, height } = useVideoConfig();
+  const U = 305; // px per world unit at z=0 (fov 35, camera z 10, 1920 px)
+  const wx = (px - 540) / U, wy = -(py - hop - 960) / U, s = size / U / 2.1;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", zIndex: 4 }}>
+      <div style={{ position: "absolute", left: px - size * 0.55, top: py + size * 0.22, width: size * 1.1, height: size * 0.22, borderRadius: "50%", background: "radial-gradient(#000a, #0000 70%)", opacity: Math.max(0.2, 1 - hop / 300) }} />
+      <ThreeCanvas width={width} height={height} gl={{ alpha: true, antialias: true }} camera={{ fov: 35, position: [0, 0, 10] }}>
+        <ambientLight intensity={0.5} />
+        <spotLight position={[3, 8, 8]} angle={0.5} penumbra={0.6} intensity={260} color="#fff3d6" />
+        <pointLight position={[-5, 2, 3]} intensity={60} color="#ff2bd6" />
+        <pointLight position={[5, 1, 3]} intensity={55} color="#22e3ff" />
+        <group position={[wx, wy, 0]} scale={[s, s, s]} rotation={[0.28, rotY, 0]}>
+          <PuckyMesh t={t} face={face} squash={squash} tilt={tilt} tint={tint} frozen={frozen} stick={stick} />
+          {spray !== undefined && <Spray t={t} at={spray} x={0.8} />}
+        </group>
+      </ThreeCanvas>
     </AbsoluteFill>
   );
 };
