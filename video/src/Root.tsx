@@ -16,6 +16,7 @@ import { SpecialAgentyStory25D, AGST_FRAMES } from "./episodes/special_agenty_st
 import { PuckyKidnapped25D, KID_FRAMES } from "./episodes/pucky_kidnapped_25d";
 import { PuckyGlow25D, GLOW_FRAMES } from "./episodes/pucky_glow_25d";
 import { PuckyGrandpa25D, GPA_FRAMES } from "./episodes/pucky_grandpa_25d";
+import { Pucky3DTest } from "./hl3d/Pucky3D";
 import { HockeyLife01, HL01_FRAMES } from "./episodes/hockey_life_01";
 import { HockeyLifeRef, HLREF_FRAMES } from "./episodes/hockey_life_ref";
 import { Wild05HL, WILD05_FRAMES } from "./episodes/wild05_hl";
@@ -103,6 +104,7 @@ export const Root: React.FC = () => (
     <Composition id="PuckyKidnapped25D" component={PuckyKidnapped25D} durationInFrames={KID_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="PuckyGlow25D" component={PuckyGlow25D} durationInFrames={GLOW_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="PuckyGrandpa25D" component={PuckyGrandpa25D} durationInFrames={GPA_FRAMES} fps={FPS} width={1080} height={1920} />
+    <Composition id="Pucky3DTest" component={Pucky3DTest} durationInFrames={360} fps={FPS} width={1080} height={1920} />
     <Still id="HockeyLifeCast" component={HockeyLifeCast} width={1080} height={1920} />
     <Still id="HockeyLifeFrame" component={HockeyLifeFrame} width={1080} height={1920} />
     <Still id="ZamGang" component={HockeyMascots} width={1080} height={1240} />
