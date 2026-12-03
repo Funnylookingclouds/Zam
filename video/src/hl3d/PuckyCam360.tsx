@@ -131,7 +131,7 @@ void main(){ float lon = (vUv.x - 0.5) * 6.28318530718; float lat = (vUv.y - 0.5
 const Equirect: React.FC<{ pos: THREE.Vector3; yaw: number; roll: number; pitch: number }> = ({ pos, yaw, roll, pitch }) => {
   const { gl, scene } = useThree();
   const { cubeCam, quadScene, quadCam, mat } = useMemo(() => {
-    const rt = new THREE.WebGLCubeRenderTarget(1280, { generateMipmaps: false, type: THREE.HalfFloatType });
+    const rt = new THREE.WebGLCubeRenderTarget(1024, { generateMipmaps: false, type: THREE.HalfFloatType });
     const cc = new THREE.CubeCamera(0.02, 400, rt);
     const m = new THREE.ShaderMaterial({ uniforms: { env: { value: rt.texture }, rot: { value: new THREE.Matrix3() } }, vertexShader: equiVert, fragmentShader: equiFrag, depthTest: false, depthWrite: false, toneMapped: true });
     const qs = new THREE.Scene(); qs.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m));
