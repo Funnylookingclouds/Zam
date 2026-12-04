@@ -1,0 +1,29 @@
+{
+ "id": "heads-cupday-dog",
+ "gap": 0.18,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1}
+ },
+ "keywords": ["day", "swimming", "sank", "floaties", "cereal", "milk", "walk", "puppy", "dog", "sit", "stay", "cup", "moved", "best", "lose", "walkies"],
+ "segments": [
+  {"id": "p_day", "text": "Win the Stanley Cup, you get a whole day with it!"},
+  {"id": "z_swim", "text": "I'd take it swimming!"},
+  {"id": "h_sank", "text": "Someone tried. In 1991. It sank."},
+  {"id": "z_floaties", "text": "Okay. Floaties.", "display": "…Okay. Floaties.", "pause_before": 0.3},
+  {"id": "p_cereal", "text": "I'd eat cereal out of it!"},
+  {"id": "b_milk", "text": "Great. A trophy that smells like milk."},
+  {"id": "z_walk", "text": "Ooh! I'd take it for a walk!"},
+  {"id": "b_puppy", "text": "Zam. It's a trophy. Not a puppy.", "pause_before": 0.15},
+  {"id": "h_dog", "text": "In 1980, a dog ate dinner out of it!"},
+  {"id": "z_wants", "text": "See? It wants a dog!"},
+  {"id": "p_sit", "text": "Sit! Stay!"},
+  {"id": "p_good", "text": "Good Cup!", "display": "…Good Cup!", "pause_before": 0.35},
+  {"id": "b_best", "text": "Wow. It hasn't moved. Best dog ever.", "pause_before": 0.15},
+  {"id": "b_lose", "text": "Pucky, you'd lose it in five minutes."},
+  {"id": "p_where", "text": "Never! Wait. Where's the Cup?", "display": "Never! …Wait. Where's the Cup?"},
+  {"id": "z_walkies", "text": "It went for walkies!", "pause_before": 0.3}
+ ]
+}

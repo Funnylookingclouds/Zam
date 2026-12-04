@@ -52,9 +52,9 @@ const BURSTS = [0.3, W_DAY, T.floaties, T.cereal + 0.5, wIn("a_selfie", "selfie"
 const SPINS: [Who, number][] = [["zam", T.floaties], ["agenty", T.selfie + 0.05], ["pucky", W_NEVER], ["pucky", T.perfect + 0.35]];
 
 // ---------------- glam layer ----------------
-const COLS = ["#ffd23f", "#ff4fd8", "#2fe6ff", "#ffffff", "#ffa94d"];
-const rnd = (k: number) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-const Spark: React.FC<{ x: number; y: number; r: number; c: string; rot?: number; o?: number }> = ({ x, y, r, c, rot = 0, o = 1 }) => (
+export const COLS = ["#ffd23f", "#ff4fd8", "#2fe6ff", "#ffffff", "#ffa94d"];
+export const rnd = (k: number) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+export const Spark: React.FC<{ x: number; y: number; r: number; c: string; rot?: number; o?: number }> = ({ x, y, r, c, rot = 0, o = 1 }) => (
   <path transform={`translate(${x},${y}) rotate(${rot}) scale(${r / 20})`} d="M0 -20 L4 -4 L20 0 L4 4 L0 20 L-4 4 L-20 0 L-4 -4 Z" fill={c} opacity={o} />
 );
 const Glitter: React.FC<{ t: number; rain: number }> = ({ t, rain }) => (
@@ -69,12 +69,12 @@ const Glitter: React.FC<{ t: number; rain: number }> = ({ t, rain }) => (
       return i % 3 ? <rect key={i} x={x} y={y} width={10} height={18} rx={3} fill={COLS[i % 5]} opacity={rain} transform={`rotate(${t * 300 + i * 40} ${x} ${y})`} /> : <Spark key={i} x={x} y={y} r={12} c={COLS[i % 5]} rot={t * 200} o={rain} />; })}
   </svg>
 );
-const Streak: React.FC<{ k: number; dir: number }> = ({ k, dir }) => k <= 0 ? null : (
+export const Streak: React.FC<{ k: number; dir: number }> = ({ k, dir }) => k <= 0 ? null : (
   <div style={{ position: "absolute", left: 0, right: 0, top: 820 + dir * 200, height: 120, background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.9) 45%, rgba(47,230,255,0.8) 55%, transparent)", opacity: k, transform: `skewY(${dir * -8}deg) translateX(${(1 - k) * dir * 400}px)`, filter: "blur(6px)" }} />
 );
 
 // ---------------- diegetic graphics ----------------
-const LedBoard: React.FC<{ age: number; title: string; value: string; sub?: string; color?: string; top?: number; left?: number }> = ({ age, title, value, sub, color = "#2fe6ff", top = 230, left = 150 }) => {
+export const LedBoard: React.FC<{ age: number; title: string; value: string; sub?: string; color?: string; top?: number; left?: number }> = ({ age, title, value, sub, color = "#2fe6ff", top = 230, left = 150 }) => {
   const s = age < 0.16 ? interpolate(age, [0, 0.16], [0.2, 1.08]) : interpolate(age, [0.16, 0.28], [1.08, 1], { extrapolateRight: "clamp" });
   const flick = age < 0.35 && Math.sin(age * 90) > 0.3 ? 0.35 : 1;
   return <div style={{ position: "absolute", top, left, width: 780, padding: "18px 24px", transform: `scale(${s}) rotate(-2deg)`, background: "linear-gradient(#0e1a2c,#04070d)", border: "8px solid #2b3b55", borderRadius: 22,
@@ -100,7 +100,7 @@ const RetroTV: React.FC<{ age: number; t: number }> = ({ age, t }) => {
     <div style={{ position: "absolute", left: 535, top: 360, fontFamily: KID_FONT, fontWeight: 700, fontSize: 22, color: "#f1dfbf" }}>source: Hockey<br />Hall of Fame</div>
   </div>;
 };
-const Stamp: React.FC<{ age: number; text: string; color?: string; top?: number }> = ({ age, text, color = "#ff3355", top = 420 }) => age < 0 || age > 1.4 ? null : (
+export const Stamp: React.FC<{ age: number; text: string; color?: string; top?: number }> = ({ age, text, color = "#ff3355", top = 420 }) => age < 0 || age > 1.4 ? null : (
   <div style={{ position: "absolute", top, left: 0, width: 1080, textAlign: "center", transform: `rotate(-12deg) scale(${interpolate(age, [0, 0.1], [2.4, 1], { extrapolateRight: "clamp" })})`, opacity: clamp((1.4 - age) / 0.3) }}>
     <span style={{ display: "inline-block", padding: "8px 34px", border: `12px solid ${color}`, borderRadius: 18, color, fontFamily: KID_FONT, fontWeight: 700, fontSize: 130, letterSpacing: 4, background: "rgba(10,6,25,0.35)", textShadow: `0 0 20px ${color}` }}>{text}</span>
   </div>

@@ -25,6 +25,7 @@ import { HeadsReel, HeadsSheet, HeadsNeonStill, HEADS_REEL_FRAMES } from "./head
 import { HeadsFrozen, HEADS_FROZEN_FRAMES } from "./episodes/heads_frozen";
 import { HeadsCupDay, HEADS_CUPDAY_FRAMES } from "./episodes/heads_cupday";
 import { HeadsCupDayNeon, HEADS_CUPDAY_NEON_FRAMES } from "./episodes/heads_cupday_neon";
+import { HeadsCupDayDog, HEADS_CUPDOG_FRAMES } from "./episodes/heads_cupday_dog";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
 import { HockeyLife01, HL01_FRAMES } from "./episodes/hockey_life_01";
 import { HockeyLifeRef, HLREF_FRAMES } from "./episodes/hockey_life_ref";
@@ -123,6 +124,7 @@ export const Root: React.FC = () => (
     <Composition id="HeadsFrozen" component={HeadsFrozen} durationInFrames={HEADS_FROZEN_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDay" component={HeadsCupDay} durationInFrames={HEADS_CUPDAY_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDayNeon" component={HeadsCupDayNeon} durationInFrames={HEADS_CUPDAY_NEON_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="HeadsCupDayDog" component={HeadsCupDayDog} durationInFrames={HEADS_CUPDOG_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HeadsSheet" component={HeadsSheet} width={1080} height={1920} />
     <Still id="HeadsNeonStill" component={HeadsNeonStill} width={1080} height={1920} />
     <Composition id="PuckyCam360" component={PuckyCam360} durationInFrames={683} fps={30} width={3840} height={1920} />

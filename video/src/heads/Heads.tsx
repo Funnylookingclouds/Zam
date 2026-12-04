@@ -286,14 +286,14 @@ export const HEADS = { pucky: PuckyHead, biscuit: BiscuitHead, zam: ZamHead, hel
 export type Who = keyof typeof HEADS;
 
 // Bouncer: shadow + hop + squash/stretch + tilt + idle float ------------------
-export const Bouncer: React.FC<{ x: number; y: number; s?: number; hop?: number; squash?: number; tilt?: number; t?: number; float?: number; children: React.ReactNode; shadowY?: number }> =
-  ({ x, y, s = 1, hop = 0, squash = 0, tilt = 0, t = 0, float = 1, children, shadowY = 230 }) => {
+export const Bouncer: React.FC<{ x: number; y: number; s?: number; hop?: number; squash?: number; tilt?: number; t?: number; float?: number; children: React.ReactNode; shadowY?: number; shadowO?: number; shadowC?: string }> =
+  ({ x, y, s = 1, hop = 0, squash = 0, tilt = 0, t = 0, float = 1, children, shadowY = 230, shadowO = 0.22, shadowC = "#203a5a" }) => {
     const idle = Math.sin(t * 3.1 + x * 0.01) * 6 * float;
     const lift = hop + idle;
     const sx = 1 + squash * 0.16 - (hop > 20 ? 0.05 : 0), sy = 1 - squash * 0.16 + (hop > 20 ? 0.06 : 0);
     return (
       <g transform={`translate(${x},${y}) scale(${s})`}>
-        <ellipse cx={0} cy={shadowY} rx={150 * (1 - clamp(lift / 400) * 0.5)} ry={26 * (1 - clamp(lift / 400) * 0.5)} fill="#203a5a" opacity={0.22} />
+        <ellipse cx={0} cy={shadowY} rx={150 * (1 - clamp(lift / 400) * 0.5)} ry={26 * (1 - clamp(lift / 400) * 0.5)} fill={shadowC} opacity={shadowO * (1 - clamp(lift / 400) * 0.6)} />
         <g transform={`translate(0,${-lift}) translate(0,170) scale(${sx},${sy}) rotate(${tilt}) translate(0,-170)`}>{children}</g>
       </g>
     );
@@ -527,5 +527,36 @@ export const HeadsNeonStill: React.FC = () => {
         <div style={{ padding: "4px 12px", background: "#ff2bd6", color: "#fff", fontFamily: KID_FONT, fontWeight: 700, fontSize: 22, letterSpacing: 2 }}>CUP DAY</div>
       </div>
     </AbsoluteFill>
+  );
+};
+
+// Lighting filter for heads ("contrast pass"): saturation + contrast punch, core shadow on the far side,
+// coloured rim light on the lit edge and a hard drop shadow. lead=false → dimmer, desaturated supporting role.
+export const LitDefs: React.FC<{ id: string; rim: string; lead?: boolean; k?: number }> = ({ id, rim, lead = true, k = 1 }) => {
+  const sat = lead ? 1.4 : 0.7, slope = lead ? 1.22 : 0.86, icp = lead ? -0.07 : -0.02;
+  return (
+    <filter id={id} x="-30%" y="-30%" width="165%" height="170%" colorInterpolationFilters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="saturate" values={String(sat)} result="sat" />
+      <feComponentTransfer in="sat" result="con">
+        <feFuncR type="linear" slope={slope} intercept={icp} /><feFuncG type="linear" slope={slope} intercept={icp} /><feFuncB type="linear" slope={slope} intercept={icp} />
+      </feComponentTransfer>
+      <feOffset in="SourceAlpha" dx={-38 * k} dy={-46 * k} result="oa" />
+      <feComposite in="SourceAlpha" in2="oa" operator="out" result="band" />
+      <feGaussianBlur in="band" stdDeviation={16 * k} result="bandB" />
+      <feComposite in="bandB" in2="SourceAlpha" operator="in" result="bandIn" />
+      <feFlood floodColor="#12062a" floodOpacity={lead ? 0.62 : 0.5} />
+      <feComposite in2="bandIn" operator="in" result="core" />
+      <feOffset in="SourceAlpha" dx={20 * k} dy={22 * k} result="ob" />
+      <feComposite in="SourceAlpha" in2="ob" operator="out" result="rim" />
+      <feGaussianBlur in="rim" stdDeviation={4 * k} result="rimB" />
+      <feComposite in="rimB" in2="SourceAlpha" operator="in" result="rimIn" />
+      <feFlood floodColor={rim} floodOpacity={lead ? 0.95 : 0.35} />
+      <feComposite in2="rimIn" operator="in" result="rimC" />
+      <feOffset in="SourceAlpha" dx={28 * k} dy={34 * k} result="dso" />
+      <feGaussianBlur in="dso" stdDeviation={9 * k} result="dsb" />
+      <feFlood floodColor="#05020f" floodOpacity={0.6} />
+      <feComposite in2="dsb" operator="in" result="ds" />
+      <feMerge><feMergeNode in="ds" /><feMergeNode in="con" /><feMergeNode in="core" /><feMergeNode in="rimC" /></feMerge>
+    </filter>
   );
 };
