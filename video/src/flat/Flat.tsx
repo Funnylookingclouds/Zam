@@ -338,7 +338,7 @@ export const BigWord: React.FC<{ text: string; age: number; y?: number; color?: 
 };
 
 // character on the ice with contact shadow + reflection --------------------
-const OnIce: React.FC<{ x: number; y: number; s: number; children: React.ReactNode; hop?: number; footY: number }> = ({ x, y, s, children, hop = 0, footY }) => (
+export const OnIce: React.FC<{ x: number; y: number; s: number; children: React.ReactNode; hop?: number; footY: number }> = ({ x, y, s, children, hop = 0, footY }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>
     <ellipse cx={0} cy={footY + 16} rx={170 - hop * 0.6} ry={30} fill="#1c2836" opacity={0.28 - hop * 0.001} />
     <g transform={`translate(0,${2 * footY + 32 + hop}) scale(1,-1)`} opacity={0.13}>{children}</g>

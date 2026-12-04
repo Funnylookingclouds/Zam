@@ -1,0 +1,226 @@
+[
+ {
+  "word": "Fastest",
+  "display": "Fastest",
+  "start": 0.046,
+  "end": 0.453,
+  "segment": "p_fast",
+  "keyword": true
+ },
+ {
+  "word": "goal",
+  "display": "goal",
+  "start": 0.488,
+  "end": 0.673,
+  "segment": "p_fast",
+  "keyword": false
+ },
+ {
+  "word": "from",
+  "display": "from",
+  "start": 0.731,
+  "end": 0.871,
+  "segment": "p_fast",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 0.917,
+  "end": 0.987,
+  "segment": "p_fast",
+  "keyword": false
+ },
+ {
+  "word": "opening",
+  "display": "opening",
+  "start": 1.045,
+  "end": 1.324,
+  "segment": "p_fast",
+  "keyword": false
+ },
+ {
+  "word": "faceoff?",
+  "display": "faceoff?",
+  "start": 1.382,
+  "end": 1.974,
+  "segment": "p_fast",
+  "keyword": false
+ },
+ {
+  "word": "Five",
+  "display": "Five",
+  "start": 2.38,
+  "end": 2.67,
+  "segment": "p_fast",
+  "keyword": true
+ },
+ {
+  "word": "seconds!",
+  "display": "seconds!",
+  "start": 2.705,
+  "end": 3.309,
+  "segment": "p_fast",
+  "keyword": false
+ },
+ {
+  "word": "Five?",
+  "display": "Five?",
+  "start": 3.715,
+  "end": 4.237,
+  "segment": "b_five",
+  "keyword": true
+ },
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 4.342,
+  "end": 4.493,
+  "segment": "b_five",
+  "keyword": false
+ },
+ {
+  "word": "still",
+  "display": "still",
+  "start": 4.528,
+  "end": 4.725,
+  "segment": "b_five",
+  "keyword": false
+ },
+ {
+  "word": "tying",
+  "display": "tying",
+  "start": 4.772,
+  "end": 5.004,
+  "segment": "b_five",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "my",
+  "start": 5.039,
+  "end": 5.108,
+  "segment": "b_five",
+  "keyword": false
+ },
+ {
+  "word": "skates.",
+  "display": "skates.",
+  "start": 5.166,
+  "end": 5.689,
+  "segment": "b_five",
+  "keyword": false
+ },
+ {
+  "word": "Four",
+  "display": "Four",
+  "start": 6.222,
+  "end": 6.442,
+  "segment": "h_four",
+  "keyword": true
+ },
+ {
+  "word": "players",
+  "display": "players",
+  "start": 6.5,
+  "end": 6.872,
+  "segment": "h_four",
+  "keyword": false
+ },
+ {
+  "word": "share",
+  "display": "share",
+  "start": 6.93,
+  "end": 7.15,
+  "segment": "h_four",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 7.197,
+  "end": 7.324,
+  "segment": "h_four",
+  "keyword": false
+ },
+ {
+  "word": "record.",
+  "display": "record.",
+  "start": 7.394,
+  "end": 7.766,
+  "segment": "h_four",
+  "keyword": true
+ },
+ {
+  "word": "I'll",
+  "display": "I'll",
+  "start": 8.218,
+  "end": 8.404,
+  "segment": "p_four",
+  "keyword": false
+ },
+ {
+  "word": "do",
+  "display": "do",
+  "start": 8.45,
+  "end": 8.531,
+  "segment": "p_four",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 8.589,
+  "end": 8.659,
+  "segment": "p_four",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 8.717,
+  "end": 8.787,
+  "segment": "p_four",
+  "keyword": false
+ },
+ {
+  "word": "four!",
+  "display": "four!",
+  "start": 8.845,
+  "end": 9.228,
+  "segment": "p_four",
+  "keyword": true
+ },
+ {
+  "word": "You",
+  "display": "You",
+  "start": 9.692,
+  "end": 9.889,
+  "segment": "b_puck",
+  "keyword": false
+ },
+ {
+  "word": "ARE",
+  "display": "ARE",
+  "start": 10.029,
+  "end": 10.226,
+  "segment": "b_puck",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 10.272,
+  "end": 10.365,
+  "segment": "b_puck",
+  "keyword": false
+ },
+ {
+  "word": "puck.",
+  "display": "puck.",
+  "start": 10.435,
+  "end": 10.864,
+  "segment": "b_puck",
+  "keyword": true
+ }
+]

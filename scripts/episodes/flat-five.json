@@ -1,0 +1,17 @@
+{
+ "id": "flat-five",
+ "language": "en",
+ "voice_id": "fBD19tfE58bkETeiwUoC",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.1,
+ "voice_gap": 0.22,
+ "display_map": {},
+ "keywords": ["fastest", "five", "four", "record", "puck"],
+ "segments": [
+  {"id": "p_fast", "tts": "Fastest goal from the opening faceoff? Five seconds!"},
+  {"id": "b_five", "tts": "Five? I'm still tying my skates.", "voice_id": "D38z5RcWu1voky8WS1ja"},
+  {"id": "h_four", "tts": "Four players share that record.", "voice_id": "RDSy0QN68yhrjuOgqzQ4"},
+  {"id": "p_four", "tts": "I'll do it in four!"},
+  {"id": "b_puck", "tts": "You ARE the puck.", "voice_id": "D38z5RcWu1voky8WS1ja"}
+ ]
+}
