@@ -1,0 +1,25 @@
+{
+ "id": "heads-frozen",
+ "gap": 0.2,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["freezer", "ice", "cream", "bounce", "slide", "cool", "chattering", "fifteen", "twenty", "frozen", "winter"],
+ "segments": [
+  {"id": "p_freezer", "text": "Guess where they keep me before a game? In a freezer!"},
+  {"id": "z_cream", "text": "Like ice cream?!"},
+  {"id": "h_bounce", "text": "Frozen pucks bounce less. And slide faster."},
+  {"id": "p_cool", "text": "I'm not cold. I'm cool."},
+  {"id": "b_teeth", "text": "Your teeth are chattering.", "pause_before": 0.15},
+  {"id": "p_ccool", "text": "Cuh... cuh... cool.", "display": "C-c-cool.", "pause_before": 0.35},
+  {"id": "h_twenty", "text": "One game can use fifteen to twenty pucks!", "display": "One game can use 15 to 20 pucks!"},
+  {"id": "a_sign", "text": "Twenty Puckys? Sign them all!", "display": "20 Puckys? Sign 'em all!"},
+  {"id": "c_winter", "text": "Back in my day, we were frozen all winter!"},
+  {"id": "b_still", "text": "Still are, Clubby.", "pause_before": 0.4}
+ ]
+}
