@@ -7,3 +7,5 @@ video/public/voiceover.mp3
 .env
 .env.local
 video/node_modules
+.cache/
+.remotion/
