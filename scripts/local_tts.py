@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Local, free voices: Kokoro-82M (Apache-2.0) via kokoro-onnx, pitch-shifted with ffmpeg rubberband.
 Usage: local_tts.py episode.json out_dir      (run with the venv in /home/user/tts or set KOKORO_DIR)
-Writes out_dir/voiceover.mp3 (-14 LUFS), out_dir/words.json (proportional word timings per line),
+Segments may set "fx": "echo". Writes out_dir/voiceover.mp3 (-14 LUFS), out_dir/words.json (proportional word timings per line),
 out_dir/env.json (per-speaker mouth envelope at 60 fps)."""
 import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
@@ -20,6 +20,13 @@ def shift(x, semis):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a, "-af", f"rubberband=pitch={2 ** (semis / 12):.5f}:formant=preserved", b], check=True)
     y, _ = sf.read(b); return y.astype(np.float32)
 
+def fx(x, kind):
+    if kind != "echo": return x
+    a, b = f"{out}/_in.wav", f"{out}/_out.wav"
+    sf.write(a, np.concatenate([x, np.zeros(int(0.5 * SR), np.float32)]), SR)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a, "-af", "aecho=0.8:0.75:110|230|360:0.45|0.3|0.18", b], check=True)
+    y, _ = sf.read(b); return y.astype(np.float32)
+
 def trim(x, th=0.012):
     idx = np.where(np.abs(x) > th)[0]
     if not len(idx): return x
@@ -31,7 +38,7 @@ for seg in ep["segments"]:
     pre = seg.get("pause_before", 0.0) + (ep["gap"] if audio else 0.0)
     if pre: audio.append(np.zeros(int(pre * SR), np.float32)); t += pre
     x, _ = k.create(seg["text"], voice=c["voice"], speed=c.get("speed", 1.0), lang="en-us")
-    x = trim(shift(np.asarray(x, np.float32), c.get("pitch", 0)))
+    x = trim(fx(trim(shift(np.asarray(x, np.float32), c.get("pitch", 0))), seg.get("fx")), th=0.006)
     dur = len(x) / SR
     disp = seg.get("display", seg["text"]).split()
     # proportional timing by letters (+ small per-word base), punctuation adds a short hold

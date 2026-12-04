@@ -1,0 +1,29 @@
+{
+ "id": "heads-cupday",
+ "gap": 0.18,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["day", "swimming", "sank", "floaties", "cereal", "milk", "selfie", "tiny", "bowl", "baptized", "lose", "nap"],
+ "segments": [
+  {"id": "p_day", "text": "Win the Stanley Cup, you get a whole day with it!"},
+  {"id": "z_swim", "text": "I'd take it swimming!"},
+  {"id": "h_sank", "text": "Someone tried. In 1991. It sank.", "display": "Someone tried. In 1991. It sank."},
+  {"id": "z_floaties", "text": "Okay. Floaties.", "display": "…Okay. Floaties.", "pause_before": 0.3},
+  {"id": "p_cereal", "text": "I'd eat cereal out of it!"},
+  {"id": "b_milk", "text": "Great. A trophy that smells like milk."},
+  {"id": "a_selfie", "text": "I'd rent it out! Five bucks a selfie!", "display": "I'd rent it out! $5 a selfie!"},
+  {"id": "c_bowl", "text": "Back in my day, the Cup was a tiny bowl!"},
+  {"id": "p_perfect", "text": "Perfect size for cereal!"},
+  {"id": "h_baby", "text": "A baby got baptized in it."},
+  {"id": "p_own", "text": "I'll get my own bowl.", "display": "…I'll get my own bowl.", "pause_before": 0.35},
+  {"id": "b_lose", "text": "Pucky, you'd lose it in five minutes."},
+  {"id": "p_where", "text": "Never! Wait. Where's the Cup?", "display": "Never! …Wait. Where's the Cup?"},
+  {"id": "z_nap", "text": "Nap time!", "fx": "echo", "pause_before": 0.3}
+ ]
+}
