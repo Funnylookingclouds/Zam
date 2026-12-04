@@ -437,3 +437,95 @@ export const HeadsSheet: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// ====================== NIGHT ARENA (hybrid: Heads cast in the cool 2.0 world) ======================
+const SIGNS = ["FREE THE PUCKS!", "HELMY IS RIGHT\n(statistically)", "BISCUIT 0\nPUCKS 1,021", "BRING BACK\nOCTOPUS", "I'M HERE FOR\nTHE ICE", "SIGN HERE →\nAGENTY", "CLUBBY 4\nPRESIDENT"];
+export const NeonRink: React.FC<{ t: number; cheer?: number; blur?: number; spotX?: number }> = ({ t, cheer = 0, blur = 2.5, spotX = 540 }) => {
+  const shirts = ["#e85d75", "#4f8ef7", "#f2b33d", "#3fbf7f", "#a66cff", "#ff8a3d", "#2ec4b6"];
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+      <defs>
+        <linearGradient id="nrSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#070617" /><stop offset="0.5" stopColor="#1a1440" /><stop offset="1" stopColor="#2a1f55" /></linearGradient>
+        <linearGradient id="nrWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b07a45" /><stop offset="1" stopColor="#6d4524" /></linearGradient>
+        <linearGradient id="nrIce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b9d3ea" /><stop offset="0.3" stopColor="#e7f2fb" /><stop offset="1" stopColor="#9fb8cf" /></linearGradient>
+        <linearGradient id="nrCone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff6d8" stopOpacity={0.55} /><stop offset="1" stopColor="#fff6d8" stopOpacity={0} /></linearGradient>
+        <filter id="nrBlur"><feGaussianBlur stdDeviation={blur} /></filter>
+        <filter id="nrGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+      </defs>
+      <rect width={1080} height={1920} fill="url(#nrSky)" />
+      {/* bokeh lights */}
+      {Array.from({ length: 26 }).map((_, i) => <circle key={i} cx={(i * 173) % 1080} cy={40 + ((i * 97) % 300)} r={6 + (i % 4) * 4} fill={shirts[i % 7]} opacity={0.25 + 0.2 * Math.sin(t * 2 + i)} filter="url(#nrBlur)" />)}
+      {/* neon sign */}
+      <g filter="url(#nrGlow)">
+        <text x={780} y={260} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontStyle="italic" fontSize={150} fill="none" stroke="#ff4fd8" strokeWidth={7} opacity={0.85 + 0.15 * Math.sin(t * 13)}>ZAM</text>
+        <text x={600} y={330} fontFamily="'Brush Script MT', cursive" fontSize={74} fill="none" stroke="#2fe6ff" strokeWidth={3.5} opacity={0.8}>est. 2026</text>
+      </g>
+      {/* stands + crowd of little people with signs (blurred = depth of field) */}
+      <g filter="url(#nrBlur)">
+        {[0, 1, 2, 3].map((r) => <rect key={r} x={0} y={430 + r * 105} width={1080} height={105} fill="url(#nrWood)" opacity={0.9} stroke="#4a2e16" strokeWidth={3} />)}
+        {Array.from({ length: 4 }).map((_, r) => Array.from({ length: 12 }).map((__, i) => {
+          const k = r * 12 + i, x = i * 92 + (r % 2) * 46 + 20, y = 470 + r * 105;
+          const b = cheer ? Math.abs(Math.sin(t * 9 + k)) * 16 : Math.sin(t * 1.5 + k) * 2;
+          return <g key={k} transform={`translate(${x},${y - b})`}>
+            <rect x={-17} y={2} width={34} height={46} rx={14} fill={shirts[k % 7]} stroke="#1a1020" strokeWidth={3} />
+            <circle cx={0} cy={-10} r={16} fill="#fbf7ee" stroke="#1a1020" strokeWidth={3} />
+            <circle cx={-5} cy={-11} r={2.4} fill="#1a1020" /><circle cx={5} cy={-11} r={2.4} fill="#1a1020" />
+          </g>;
+        }))}
+      </g>
+      {SIGNS.map((s, i) => {
+        const x = 70 + ((i * 331) % 940), y = 450 + ((i * 2) % 4) * 105 - 30, rot = ((i % 3) - 1) * 5 + Math.sin(t * 3 + i) * 2;
+        return <g key={i} transform={`translate(${x},${y}) rotate(${rot})`}>
+          <rect x={-78} y={-34} width={156} height={68} rx={4} fill="#fffdf4" stroke="#1a1020" strokeWidth={3} />
+          {s.split("\n").map((l, k) => <text key={k} x={0} y={-6 + k * 24 - (s.includes("\n") ? 6 : -6)} textAnchor="middle" fontFamily="'Comic Sans MS', 'Arial'" fontWeight={700} fontSize={k ? 15 : 19} fill="#1a1020">{l}</text>)}
+        </g>;
+      })}
+      {/* boards */}
+      <rect x={0} y={880} width={1080} height={80} fill="#fffdf4" stroke="#1a1020" strokeWidth={5} />
+      <text x={30} y={938} fontFamily={KID_FONT} fontWeight={700} fontSize={50} fill="#e8364f">PUCKY'S GYM</text>
+      <text x={700} y={938} fontFamily={KID_FONT} fontWeight={700} fontSize={50} fill="#5b6cff">ICE KINGS</text>
+      <rect x={0} y={956} width={1080} height={14} fill="#ffd23f" />
+      {/* ice with reflections + blue line */}
+      <rect x={0} y={970} width={1080} height={950} fill="url(#nrIce)" />
+      <rect x={0} y={1520} width={1080} height={22} fill="#3b6fe0" opacity={0.75} />
+      <ellipse cx={spotX} cy={1430} rx={330} ry={90} fill="#fff8e0" opacity={0.55} />
+      {/* spotlight cones */}
+      <path d={`M${spotX - 50} -20 L${spotX + 50} -20 L${spotX + 310} 1440 L${spotX - 310} 1440 Z`} fill="url(#nrCone)" />
+      <path d="M140 -20 L180 -20 L300 1000 L20 1000 Z" fill="url(#nrCone)" opacity={0.35} />
+      {/* haze */}
+      <rect width={1080} height={1920} fill="#7a6cff" opacity={0.06} />
+    </svg>
+  );
+};
+
+export const HeadsNeonStill: React.FC = () => {
+  useKidFont();
+  const t = 1.7;
+  return (
+    <AbsoluteFill style={{ background: "#070617", overflow: "hidden" }}>
+      <div style={{ position: "absolute", inset: 0, transform: "scale(1.12)", transformOrigin: "540px 1500px" }}>
+        <NeonRink t={t} spotX={540} />
+        <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+          <Bouncer x={250} y={1080} s={0.8} t={t}><ZamHead t={t} mood="love" /></Bouncer>
+          <Bouncer x={540} y={1170} s={1.1} t={t} hop={30}><PuckyHead t={t} mood="star" talk={0.7} /></Bouncer>
+          <Bouncer x={840} y={1130} s={0.9} t={t}><BiscuitHead t={t} mood="bored" look={[-0.8, 0]} /></Bouncer>
+        </svg>
+      </div>
+      {/* diegetic LED board */}
+      <div style={{ position: "absolute", top: 360, left: 80, width: 400, padding: "14px 18px", background: "linear-gradient(#0d1a2b,#05080f)", border: "6px solid #2b3b55", borderRadius: 14, boxShadow: "0 0 40px #22e3ff66, inset 0 0 30px #000", textAlign: "center", fontFamily: KID_FONT, fontWeight: 700 }}>
+        <div style={{ color: "#9fb3c8", fontSize: 26, letterSpacing: 3 }}>DAY WITH THE CUP</div>
+        <div style={{ color: "#22e3ff", fontSize: 96, lineHeight: 1, textShadow: "0 0 18px #22e3ff" }}>24 H</div>
+        <div style={{ color: "#9fb3c8", fontSize: 22 }}>since 1995</div>
+      </div>
+      {/* blurred foreground pucks */}
+      <div style={{ position: "absolute", left: -60, top: 1700, width: 300, height: 120, background: "#111", borderRadius: "50%", filter: "blur(14px)", opacity: 0.85 }} />
+      <div style={{ position: "absolute", left: 820, top: 1760, width: 260, height: 100, background: "#111", borderRadius: "50%", filter: "blur(16px)", opacity: 0.8 }} />
+      {/* 2.0 captions: uppercase, cyan keyword */}
+      <div style={{ position: "absolute", top: 1560, left: 60, right: 170, textAlign: "center", fontFamily: KID_FONT, fontWeight: 700, fontSize: 100, lineHeight: 1.02, color: "#fff", WebkitTextStroke: "14px #111", paintOrder: "stroke fill", textShadow: "0 8px 0 #111" }}>A WHOLE <span style={{ color: "#22e3ff" }}>DAY</span><br />WITH IT!</div>
+      <div style={{ position: "absolute", left: 52, top: 132, display: "flex", alignItems: "center", gap: 10 }}>
+        <div style={{ fontFamily: KID_FONT, fontWeight: 700, fontStyle: "italic", fontSize: 40, color: "#ff2bd6", textShadow: "0 0 16px #ff2bd6" }}>ZAM</div>
+        <div style={{ padding: "4px 12px", background: "#ff2bd6", color: "#fff", fontFamily: KID_FONT, fontWeight: 700, fontSize: 22, letterSpacing: 2 }}>CUP DAY</div>
+      </div>
+    </AbsoluteFill>
+  );
+};

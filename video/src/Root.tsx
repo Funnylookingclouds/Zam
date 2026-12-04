@@ -21,7 +21,7 @@ import { PuckyPro25D, PRO_FRAMES } from "./episodes/pucky_pro_25d";
 import { InkTest } from "./ink/Ink";
 import { FlatStill, FlatMotion, FLAT_MOTION_FRAMES } from "./flat/Flat";
 import { FlatFive, FLAT_FIVE_FRAMES } from "./episodes/flat_five";
-import { HeadsReel, HeadsSheet, HEADS_REEL_FRAMES } from "./heads/Heads";
+import { HeadsReel, HeadsSheet, HeadsNeonStill, HEADS_REEL_FRAMES } from "./heads/Heads";
 import { HeadsFrozen, HEADS_FROZEN_FRAMES } from "./episodes/heads_frozen";
 import { HeadsCupDay, HEADS_CUPDAY_FRAMES } from "./episodes/heads_cupday";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
@@ -122,6 +122,7 @@ export const Root: React.FC = () => (
     <Composition id="HeadsFrozen" component={HeadsFrozen} durationInFrames={HEADS_FROZEN_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDay" component={HeadsCupDay} durationInFrames={HEADS_CUPDAY_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HeadsSheet" component={HeadsSheet} width={1080} height={1920} />
+    <Still id="HeadsNeonStill" component={HeadsNeonStill} width={1080} height={1920} />
     <Composition id="PuckyCam360" component={PuckyCam360} durationInFrames={683} fps={30} width={3840} height={1920} />
     <Still id="HockeyLifeCast" component={HockeyLifeCast} width={1080} height={1920} />
     <Still id="HockeyLifeFrame" component={HockeyLifeFrame} width={1080} height={1920} />
