@@ -7,30 +7,30 @@ import ENV from "../data/heads_cupday_env.json";
 import { Bouncer, CandyRink, HEADS, HeadP, INK, KID_FONT, KidCaption, Mood, useKidFont, Who } from "../heads/Heads";
 import { Watermark } from "../zam/Arena2";
 
-type W = { word: string; display: string; start: number; end: number; segment: string; keyword: boolean };
-const WORDS = WORDS_RAW as W[];
-const ENVS = ENV as Record<string, number[]>;
-const FPS = 60;
-const VO_END = WORDS[WORDS.length - 1].end;
-const OUTRO = VO_END + 0.5;
+export type W = { word: string; display: string; start: number; end: number; segment: string; keyword: boolean };
+export const WORDS = WORDS_RAW as W[];
+export const ENVS = ENV as Record<string, number[]>;
+export const FPS = 60;
+export const VO_END = WORDS[WORDS.length - 1].end;
+export const OUTRO = VO_END + 0.5;
 export const HEADS_CUPDAY_FRAMES = Math.round((OUTRO + 3) * FPS);
-const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
-const seg = (id: string) => WORDS.find((w) => w.segment === id)!.start;
-const wIn = (id: string, d: string) => WORDS.find((w) => w.segment === id && w.display.toLowerCase().replace(/[^a-z0-9$']/g, "").startsWith(d))!.start;
-const CODE: Record<string, Who> = { p: "pucky", z: "zam", h: "helmy", b: "biscuit", c: "clubby", a: "agenty" };
-const ease = (k: number, b = 1.8) => Easing.out(Easing.back(b))(clamp(k));
+export const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+export const seg = (id: string) => WORDS.find((w) => w.segment === id)!.start;
+export const wIn = (id: string, d: string) => WORDS.find((w) => w.segment === id && w.display.toLowerCase().replace(/[^a-z0-9$']/g, "").startsWith(d))!.start;
+export const CODE: Record<string, Who> = { p: "pucky", z: "zam", h: "helmy", b: "biscuit", c: "clubby", a: "agenty" };
+export const ease = (k: number, b = 1.8) => Easing.out(Easing.back(b))(clamp(k));
 
-const T = {
+export const T = {
   day: seg("p_day"), swim: seg("z_swim"), sankLine: seg("h_sank"), sank: wIn("h_sank", "sank"), floatLine: seg("z_floaties"), floaties: wIn("z_floaties", "floaties"),
   cereal: seg("p_cereal"), milk: seg("b_milk"), selfie: seg("a_selfie"), bowl: seg("c_bowl"), perfect: seg("p_perfect"), baby: seg("h_baby"),
   own: seg("p_own"), lose: seg("b_lose"), where: seg("p_where"), wait: wIn("p_where", "wait"), wheres: wIn("p_where", "where'"), nap: seg("z_nap"),
 };
 
-const POS: Record<Who, { x: number; y: number; s: number }> = {
+export const POS: Record<Who, { x: number; y: number; s: number }> = {
   helmy: { x: 190, y: 1000, s: 0.86 }, zam: { x: 540, y: 975, s: 0.86 }, clubby: { x: 890, y: 1000, s: 0.86 },
   agenty: { x: 196, y: 1400, s: 0.98 }, pucky: { x: 540, y: 1370, s: 1.1 }, biscuit: { x: 886, y: 1400, s: 0.98 },
 };
-const CUP = { x: 735, y: 1215 };
+export const CUP = { x: 712, y: 1215 };
 type Shot = { from: number; who?: Who; at?: [number, number]; z: number; whip?: boolean };
 const SHOTS: Shot[] = [
   { from: 0, at: [620, 1300], z: 1.45 },
@@ -54,7 +54,7 @@ const SHOTS: Shot[] = [
 const PUNCH = [T.sank, T.floaties, wIn("b_milk", "milk"), wIn("p_own", "bowl"), T.wheres, T.nap];
 
 // ---------------- props ----------------
-const Cup: React.FC<{ t: number; floaties?: number; cereal?: number }> = ({ t, floaties = 0, cereal = 0 }) => (
+export const Cup: React.FC<{ t: number; floaties?: number; cereal?: number }> = ({ t, floaties = 0, cereal = 0 }) => (
   <g>
     <defs>
       <linearGradient id="cupS" x1="0" x2="1"><stop offset="0" stopColor="#9aa4b4" /><stop offset="0.22" stopColor="#ffffff" /><stop offset="0.45" stopColor="#d6dde7" /><stop offset="0.8" stopColor="#8d97a8" /><stop offset="1" stopColor="#6c7686" /></linearGradient>
@@ -79,17 +79,17 @@ const Cup: React.FC<{ t: number; floaties?: number; cereal?: number }> = ({ t, f
       </g>))}
   </g>
 );
-const Pool: React.FC<{ k: number; t: number }> = ({ k, t }) => (
+export const Pool: React.FC<{ k: number; t: number }> = ({ k, t }) => (
   <g opacity={k} transform={`scale(${0.6 + 0.4 * k},${0.6 + 0.4 * k})`}>
     <ellipse cx={0} cy={0} rx={250} ry={70} fill="#3fa9ff" stroke={INK} strokeWidth={8} />
     <ellipse cx={0} cy={-6} rx={225} ry={56} fill="#7fd0ff" />
     {[0, 1, 2].map((i) => { const r = ((t * 0.8 + i / 3) % 1); return <ellipse key={i} cx={0} cy={-6} rx={60 + r * 170} ry={14 + r * 40} fill="none" stroke="#fff" strokeWidth={5} opacity={1 - r} />; })}
   </g>
 );
-const Bubbles: React.FC<{ a: number }> = ({ a }) => (
+export const Bubbles: React.FC<{ a: number }> = ({ a }) => (
   <g>{Array.from({ length: 8 }).map((_, i) => { const p = a - i * 0.08; if (p < 0 || p > 1.2) return null; return <circle key={i} cx={-60 + (i * 37) % 120 + Math.sin(p * 10 + i) * 10} cy={-20 - p * 260} r={10 + (i % 3) * 6} fill="#dff6ff" stroke={INK} strokeWidth={4} opacity={1 - p / 1.2} />; })}</g>
 );
-const Octo: React.FC<{ t: number; s?: number }> = ({ t, s = 1 }) => (
+export const Octo: React.FC<{ t: number; s?: number }> = ({ t, s = 1 }) => (
   <g transform={`scale(${s}) translate(0,${Math.sin(t * 4) * 6})`}>
     {[-36, -18, 0, 18, 36].map((x, i) => <path key={x} d={`M${x} 20 q${8 + Math.sin(t * 6 + i) * 8} 24 0 44`} stroke="#ff5fa2" strokeWidth={12} fill="none" strokeLinecap="round" />)}
     <ellipse cx={0} cy={0} rx={46} ry={40} fill="#ff7ab6" stroke={INK} strokeWidth={6} />
@@ -97,20 +97,20 @@ const Octo: React.FC<{ t: number; s?: number }> = ({ t, s = 1 }) => (
     <path d="M-10 14 Q0 22 10 14" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
   </g>
 );
-const Bowl: React.FC<{ k: number; silver?: boolean }> = ({ k, silver }) => (
+export const Bowl: React.FC<{ k: number; silver?: boolean }> = ({ k, silver }) => (
   <g transform={`scale(${ease(k, 2)})`}>
     <path d="M-110 -10 Q-100 80 0 84 Q100 80 110 -10 Z" fill={silver ? "#d6dde7" : "#ff7aa2"} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
     <ellipse cx={0} cy={-10} rx={110} ry={24} fill={silver ? "#a3adbd" : "#ffd6e5"} stroke={INK} strokeWidth={8} />
     <path d="M-70 20 Q-60 50 -30 60" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.8} />
   </g>
 );
-const Milk: React.FC<{ a: number }> = ({ a }) => (
+export const Milk: React.FC<{ a: number }> = ({ a }) => (
   <g opacity={clamp(1.6 - a * 0.25)}>
     <path d={`M-150 -150 Q-120 ${-210 + a * 10} -40 -180 Q0 -230 60 -185 Q120 -215 150 -150 Q130 -120 110 ${-100 + clamp(a) * 60} Q95 -120 70 -130 Q40 ${-110 + clamp(a) * 90} 20 -135 Q-30 -120 -60 ${-120 + clamp(a) * 50} Q-80 -130 -110 -125 Q-130 ${-100 + clamp(a) * 30} -150 -150 Z`} fill="#ffffff" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
     <path d="M-100 -175 Q-70 -195 -40 -185" stroke="#dbe9f5" strokeWidth={8} fill="none" strokeLinecap="round" />
   </g>
 );
-const Zzz: React.FC<{ t: number }> = ({ t }) => (
+export const Zzz: React.FC<{ t: number }> = ({ t }) => (
   <g>{[0, 1, 2].map((i) => { const p = (t * 0.7 + i / 3) % 1; return <text key={i} x={70 + p * 90} y={-520 - p * 160} fontFamily={KID_FONT} fontWeight={700} fontSize={50 + p * 40} fill="#fff" stroke={INK} strokeWidth={6} paintOrder="stroke" opacity={1 - p * 0.8}>Z</text>; })}</g>
 );
 const Card: React.FC<{ age: number; children: React.ReactNode; top?: number; sepia?: boolean }> = ({ age, children, top = 250, sepia }) => {
@@ -119,7 +119,7 @@ const Card: React.FC<{ age: number; children: React.ReactNode; top?: number; sep
     boxShadow: `0 14px 0 ${INK}`, transform: `scale(${s}) rotate(${Math.sin(age * 3) * 1.5}deg)`, fontFamily: KID_FONT, fontWeight: 700, color: sepia ? "#5a3b1c" : INK, textAlign: "center" }}>{children}</div>;
 };
 
-const CHUNKS: W[][] = (() => {
+export const CHUNKS: W[][] = (() => {
   const out: W[][] = []; let cur: W[] = [];
   WORDS.forEach((w, i) => { cur.push(w); const n = WORDS[i + 1]; if (cur.length === 3 || /[.?!,]$/.test(w.display) || !n || n.segment !== w.segment) { out.push(cur); cur = []; } });
   return out;

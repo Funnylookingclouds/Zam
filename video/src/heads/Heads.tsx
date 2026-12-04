@@ -35,7 +35,7 @@ export const BallG: React.FC<{ id: string; c: string }> = ({ id, c }) => (
 
 // moods -------------------------------------------------------------------
 export type Mood = "happy" | "laugh" | "shock" | "smug" | "angry" | "sad" | "dizzy" | "love" | "star" | "bored" | "wink";
-export type HeadP = { t?: number; talk?: number; mood?: Mood; look?: [number, number]; blink?: number };
+export type HeadP = { t?: number; talk?: number; mood?: Mood; look?: [number, number]; blink?: number; big?: number };
 
 // eyes --------------------------------------------------------------------
 const Heart: React.FC<{ x: number; y: number; s: number; c?: string }> = ({ x, y, s, c = "#ff3d7f" }) => (
@@ -147,7 +147,7 @@ const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: numb
 
 // ============================ THE HEADS =====================================
 // PUCKY – chunky puck, red headband with flapping tails, gap tooth. Cocky hype kid.
-export const PuckyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", look, blink }) => {
+export const PuckyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", look, blink, big = 1 }) => {
   const fl = Math.sin(t * 13) * 12, fl2 = Math.sin(t * 13 + 1.4) * 14;
   return (
     <g>
@@ -166,13 +166,13 @@ export const PuckyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", lo
       <KEye x={-62} y={24} r={40} mood={mood} look={look} blink={blink} side={-1} t={t} iris="#2b6cff" />
       <KEye x={62} y={24} r={40} mood={mood} look={look} blink={blink} side={1} t={t} iris="#2b6cff" />
       <Brows x={0} y={-30} gap={64} mood={mood} c="#fff" t={t} />
-      <KMouth x={0} y={86} w={104} mood={mood} talk={talk} t={t} gap />
+      <KMouth x={0} y={86 - (big - 1) * 26} w={104 * big} mood={mood} talk={talk} t={t} gap />
     </g>
   );
 };
 
 // BISCUIT – walrus goalie: round brown head, white mask w/ cage, whisker muzzle, tusks. Sarcastic.
-export const BiscuitHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "bored", look, blink }) => (
+export const BiscuitHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "bored", look, blink, big = 1 }) => (
   <g>
     <defs><BallG id="bhH" c="#b07a52" /><linearGradient id="bhM" x1="0" x2="1"><stop offset="0" stopColor="#d9d3c4" /><stop offset="0.3" stopColor="#ffffff" /><stop offset="1" stopColor="#cfc7b6" /></linearGradient><BallG id="bhZ" c="#e0b48c" /></defs>
     <circle cx={0} cy={10} r={170} fill="url(#bhH)" stroke={INK} strokeWidth={SW} />
@@ -187,12 +187,12 @@ export const BiscuitHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "bored", 
     {[-62, -40, -18, 18, 40, 62].map((x) => <circle key={x} cx={x} cy={84 + Math.abs(x) * 0.12} r={4.5} fill={INK} opacity={0.55} />)}
     <path d={`M-38 ${118} L${-30} ${196 + Math.sin(t * 3) * 3} L-12 ${118} Z M38 118 L30 ${196 + Math.sin(t * 3 + 1) * 3} L12 118 Z`} fill="#fffdf4" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
     <ellipse cx={0} cy={56} rx={24} ry={17} fill={INK} /><ellipse cx={-7} cy={50} rx={8} ry={4} fill="#fff" opacity={0.6} />
-    <KMouth x={0} y={98} w={62} mood={mood} talk={talk} t={t} />
+    <KMouth x={0} y={98 - (big - 1) * 26} w={62 * big} mood={mood} talk={talk} t={t} />
   </g>
 );
 
 // ZAM – rounded ice-machine head: windshield face, odd googly eyes, spinning siren, brush bumper grin.
-export const ZamHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", look, blink }) => {
+export const ZamHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", look, blink, big = 1 }) => {
   const lk: [number, number] = look ?? [Math.sin(t * 2.3) * 0.6, Math.cos(t * 1.7) * 0.5];
   const siren = Math.sin(t * 12) > 0;
   return (
@@ -208,7 +208,7 @@ export const ZamHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", look
       <KEye x={-52} y={-56} r={44} mood={mood} look={lk} blink={blink} side={-1} t={t} iris="#1b9e6b" />
       <KEye x={60} y={-62} r={32} mood={mood} look={[-lk[0], lk[1] * -1]} blink={blink} side={1} t={t} iris="#1b9e6b" />
       <Cheeks x={0} y={66} gap={128} o={0.4} />
-      <KMouth x={0} y={70} w={130} mood={mood} talk={talk} t={t} />
+      <KMouth x={0} y={70 - (big - 1) * 26} w={130 * big} mood={mood} talk={talk} t={t} />
       <rect x={-160} y={118} width={320} height={34} rx={17} fill="#ffd23f" stroke={INK} strokeWidth={7} />
       {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M${-140 + i * 25.5} 126 L${-140 + i * 25.5} 146`} stroke="#c9961a" strokeWidth={5} />)}
     </g>
@@ -216,7 +216,7 @@ export const ZamHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "happy", look
 };
 
 // HELMY – teal helmet dome, flip-up visor, round glasses. Stats nerd.
-export const HelmyHead: React.FC<HeadP & { visor?: number }> = ({ t = 0, talk = 0, mood = "happy", look, blink, visor = 0 }) => (
+export const HelmyHead: React.FC<HeadP & { visor?: number }> = ({ t = 0, talk = 0, mood = "happy", look, blink, big = 1, visor = 0 }) => (
   <g>
     <defs><BallG id="hhH" c="#2ec4b6" /><BallG id="hhF" c="#ffe0c2" /><linearGradient id="hhV" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#e9fbff" stopOpacity={0.75} /><stop offset="1" stopColor="#7fd3f0" stopOpacity={0.55} /></linearGradient></defs>
     <path d="M-170 70 Q-185 -185 0 -185 Q185 -185 170 70 Q170 150 100 150 L-100 150 Q-170 150 -170 70 Z" fill="url(#hhH)" stroke={INK} strokeWidth={SW} />
@@ -229,7 +229,7 @@ export const HelmyHead: React.FC<HeadP & { visor?: number }> = ({ t = 0, talk = 
     <g fill="none" stroke={INK} strokeWidth={8}><circle cx={-48} cy={0} r={46} /><circle cx={48} cy={0} r={46} /><path d="M-2 -4 Q0 -14 2 -4" /></g>
     <path d="M-80 -30 L-60 -40" stroke="#fff" strokeWidth={7} strokeLinecap="round" opacity={0.7} />
     <Brows x={0} y={-58} gap={48} mood={mood} t={t} w={40} />
-    <KMouth x={0} y={78} w={66} mood={mood} talk={talk} t={t} />
+    <KMouth x={0} y={78 - (big - 1) * 26} w={66 * big} mood={mood} talk={talk} t={t} />
     {/* visor: rotates up when excited */}
     <g transform={`rotate(${-visor * 70} 0 -70)`}>
       <path d="M-150 -70 Q0 -110 150 -70 L140 40 Q0 70 -140 40 Z" fill="url(#hhV)" stroke={INK} strokeWidth={SW * 0.7} opacity={0.55} />
@@ -240,7 +240,7 @@ export const HelmyHead: React.FC<HeadP & { visor?: number }> = ({ t = 0, talk = 
 );
 
 // CLUBBY – grumpy old stick blade: wood head, white tape band, huge bushy brows + moustache.
-export const ClubbyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "angry", look, blink }) => (
+export const ClubbyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "angry", look, blink, big = 1 }) => (
   <g>
     <defs><linearGradient id="chW" x1="0" x2="1"><stop offset="0" stopColor="#b8793e" /><stop offset="0.3" stopColor="#e7a964" /><stop offset="1" stopColor="#9b5f2c" /></linearGradient></defs>
     <path d="M-150 -170 Q0 -200 150 -170 L165 110 Q170 160 110 165 L-110 165 Q-170 160 -165 110 Z" fill="url(#chW)" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
@@ -251,14 +251,14 @@ export const ClubbyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "angry", l
     <KEye x={50} y={0} r={30} mood={mood} look={look} blink={blink} side={1} t={t} iris="#3e6b2f" />
     <Brows x={0} y={-48} gap={54} mood={mood} c="#f5f5f0" w={80} t={t} bushy />
     <Cheeks x={0} y={60} gap={100} o={0.35} />
-    <KMouth x={0} y={100} w={70} mood={mood} talk={talk} t={t} />
+    <KMouth x={0} y={100 - (big - 1) * 26} w={70 * big} mood={mood} talk={talk} t={t} />
     <path d={`M0 66 Q-50 ${46 - talk * 8} -96 ${82 + Math.sin(t * 7) * 4} Q-50 70 0 84 Q50 70 96 ${82 + Math.sin(t * 7 + 1) * 4} Q50 ${46 - talk * 8} 0 66 Z`} fill="#f5f5f0" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
     <ellipse cx={0} cy={50} rx={22} ry={18} fill="#d98a5a" stroke={INK} strokeWidth={6} />
   </g>
 );
 
 // AGENTY – purple round head, slick hair swoop, sunglasses that slide down, bow tie, gold tooth glint.
-export const AgentyHead: React.FC<HeadP & { shades?: number }> = ({ t = 0, talk = 0, mood = "smug", look, blink, shades = 0 }) => (
+export const AgentyHead: React.FC<HeadP & { shades?: number }> = ({ t = 0, talk = 0, mood = "smug", look, blink, big = 1, shades = 0 }) => (
   <g>
     <defs><BallG id="ahH" c="#a78bfa" /><linearGradient id="ahS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3a3a4a" /><stop offset="0.5" stopColor="#111118" /><stop offset="1" stopColor="#2a2a40" /></linearGradient></defs>
     <path d="M-60 150 L-110 120 L-110 190 Z M60 150 L110 120 L110 190 Z" fill="#ff3d7f" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
@@ -270,7 +270,7 @@ export const AgentyHead: React.FC<HeadP & { shades?: number }> = ({ t = 0, talk 
     <KEye x={-55} y={-6} r={30} mood={mood} look={look} blink={blink} side={-1} t={t} iris="#2a9d8f" />
     <KEye x={55} y={-6} r={30} mood={mood} look={look} blink={blink} side={1} t={t} iris="#2a9d8f" />
     <Brows x={0} y={-54} gap={56} mood={mood} t={t} />
-    <KMouth x={0} y={80} w={84} mood={mood} talk={talk} t={t} />
+    <KMouth x={0} y={80 - (big - 1) * 26} w={84 * big} mood={mood} talk={talk} t={t} />
     {(talk > 0.2 || mood === "smug") && <g transform={`translate(28,${84 + talk * 6})`}><rect x={-7} y={-8} width={14} height={12} fill="#ffd23f" stroke={INK} strokeWidth={3} />
       <path d={`M14 -18 l4 8 l8 4 l-8 4 l-4 8 l-4 -8 l-8 -4 l8 -4 Z`} fill="#fff" opacity={0.6 + Math.sin(t * 9) * 0.4} /></g>}
     {/* sunglasses slide down the nose (shades: 0 on → 1 slid down to show eyes) */}
@@ -440,7 +440,7 @@ export const HeadsSheet: React.FC = () => {
 
 // ====================== NIGHT ARENA (hybrid: Heads cast in the cool 2.0 world) ======================
 const SIGNS = ["FREE THE PUCKS!", "HELMY IS RIGHT\n(statistically)", "BISCUIT 0\nPUCKS 1,021", "BRING BACK\nOCTOPUS", "I'M HERE FOR\nTHE ICE", "SIGN HERE →\nAGENTY", "CLUBBY 4\nPRESIDENT"];
-export const NeonRink: React.FC<{ t: number; cheer?: number; blur?: number; spotX?: number }> = ({ t, cheer = 0, blur = 2.5, spotX = 540 }) => {
+export const NeonRink: React.FC<{ t: number; cheer?: number; blur?: number; spotX?: number; signs?: string[]; spotColor?: string }> = ({ t, cheer = 0, blur = 2.5, spotX = 540, signs = SIGNS, spotColor = "#fff6d8" }) => {
   const shirts = ["#e85d75", "#4f8ef7", "#f2b33d", "#3fbf7f", "#a66cff", "#ff8a3d", "#2ec4b6"];
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
@@ -448,7 +448,7 @@ export const NeonRink: React.FC<{ t: number; cheer?: number; blur?: number; spot
         <linearGradient id="nrSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#070617" /><stop offset="0.5" stopColor="#1a1440" /><stop offset="1" stopColor="#2a1f55" /></linearGradient>
         <linearGradient id="nrWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b07a45" /><stop offset="1" stopColor="#6d4524" /></linearGradient>
         <linearGradient id="nrIce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b9d3ea" /><stop offset="0.3" stopColor="#e7f2fb" /><stop offset="1" stopColor="#9fb8cf" /></linearGradient>
-        <linearGradient id="nrCone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff6d8" stopOpacity={0.55} /><stop offset="1" stopColor="#fff6d8" stopOpacity={0} /></linearGradient>
+        <linearGradient id="nrCone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={spotColor} stopOpacity={0.55} /><stop offset="1" stopColor={spotColor} stopOpacity={0} /></linearGradient>
         <filter id="nrBlur"><feGaussianBlur stdDeviation={blur} /></filter>
         <filter id="nrGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
       </defs>
@@ -473,7 +473,7 @@ export const NeonRink: React.FC<{ t: number; cheer?: number; blur?: number; spot
           </g>;
         }))}
       </g>
-      {SIGNS.map((s, i) => {
+      {signs.map((s, i) => {
         const x = 70 + ((i * 331) % 940), y = 450 + ((i * 2) % 4) * 105 - 30, rot = ((i % 3) - 1) * 5 + Math.sin(t * 3 + i) * 2;
         return <g key={i} transform={`translate(${x},${y}) rotate(${rot})`}>
           <rect x={-78} y={-34} width={156} height={68} rx={4} fill="#fffdf4" stroke="#1a1020" strokeWidth={3} />
