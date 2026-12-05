@@ -43,12 +43,12 @@ const CHUNKS: W[][] = (() => {
 })();
 
 // ---------------- sets ----------------
-type Bg = "stage" | "freezer" | "board" | "rink";
-const Octo: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => (
+export type Bg = "stage" | "freezer" | "board" | "rink";
+export const Octo: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>{[-30, -15, 0, 15, 30].map((xx, i) => <path key={i} d={`M${xx} 16 q${8 + Math.sin(t * 5 + i) * 6} 20 0 38`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round" />)}
     <ellipse cx={0} cy={0} rx={40} ry={34} fill="#cbbd9c" stroke={INK} strokeWidth={6} /><circle cx={-13} cy={-4} r={6} fill={INK} /><circle cx={13} cy={-4} r={6} fill={INK} /></g>
 );
-const Set: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
+export const Set: React.FC<{ bg: Bg; t: number; empty?: boolean }> = ({ bg, t, empty }) => {
   if (bg === "freezer") return <g>
     <rect width={1080} height={1920} fill="#d9dfe0" />
     {Array.from({ length: 12 }).map((_, r) => Array.from({ length: 6 }).map((__, c) => <rect key={`${r}-${c}`} x={c * 190 - 20} y={r * 170} width={180} height={160} rx={10} fill="#e6ebeb" stroke="#b9c2c4" strokeWidth={4} />))}
@@ -66,7 +66,11 @@ const Set: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
   </g>;
   if (bg === "rink") return <g>
     <rect width={1080} height={1920} fill="#cdbf9f" />
-    {Array.from({ length: 5 }).map((_, r) => Array.from({ length: 11 }).map((__, i) => {
+    {empty && Array.from({ length: 5 }).map((_, r) => Array.from({ length: 11 }).map((__, i) => {
+      const x = i * 104 + (r % 2) * 52 - 20, y = 170 + r * 120;
+      return <g key={`e${r}-${i}`} transform={`translate(${x},${y})`}><rect x={-32} y={-24} width={64} height={70} rx={14} fill={["#b3a37f", "#9d8d6a"][(r + i) % 2]} stroke={INK} strokeWidth={4} /><rect x={-38} y={40} width={76} height={18} rx={6} fill="#8f7f5e" stroke={INK} strokeWidth={4} /></g>;
+    }))}
+    {!empty && Array.from({ length: 5 }).map((_, r) => Array.from({ length: 11 }).map((__, i) => {
       const x = i * 104 + (r % 2) * 52 - 20, y = 170 + r * 120, b = Math.abs(Math.sin(t * 8 + r * 3 + i)) * 10;
       return <g key={`${r}-${i}`} transform={`translate(${x},${y - b})`}><rect x={-30} y={20} width={60} height={70} rx={22} fill={["#b3a37f", "#9d8d6a", "#c9bb98"][(r + i) % 3]} stroke={INK} strokeWidth={4} />
         <circle r={28} fill="#efe4cc" stroke={INK} strokeWidth={4} /><ellipse cx={-9} cy={-2} rx={5} ry={8} fill={INK} /><ellipse cx={9} cy={-2} rx={5} ry={8} fill={INK} /><path d="M-10 12 Q0 20 10 12" stroke={INK} strokeWidth={3} fill="none" /></g>;
@@ -111,7 +115,7 @@ const Thermo: React.FC<{ x: number; y: number; k: number }> = ({ x, y, k }) => (
     <text x={60} y={-60} fontFamily={KID_FONT} fontWeight={700} fontSize={64} fill={INK}>−10°C</text>
   </g>
 );
-const PlainPuck: React.FC<{ s?: number; frost?: boolean; shade?: string; label?: string }> = ({ s = 1, frost, shade = "#2b2b2b", label }) => (
+export const PlainPuck: React.FC<{ s?: number; frost?: boolean; shade?: string; label?: string }> = ({ s = 1, frost, shade = "#2b2b2b", label }) => (
   <g transform={`scale(${s})`}>
     <ellipse cx={0} cy={30} rx={100} ry={36} fill="#111" stroke={INK} strokeWidth={6} />
     <rect x={-100} y={-30} width={200} height={60} fill={shade} /><path d="M-100 -30 V30 M100 -30 V30" stroke={INK} strokeWidth={6} />
@@ -120,7 +124,7 @@ const PlainPuck: React.FC<{ s?: number; frost?: boolean; shade?: string; label?:
     {label && <text x={0} y={130} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={52} fill={INK}>{label}</text>}
   </g>
 );
-const Word: React.FC<{ x: number; y: number; age: number; text: string; size?: number; rot?: number }> = ({ x, y, age, text, size = 120, rot = -8 }) => age < 0 || age > 0.8 ? null : (
+export const Word: React.FC<{ x: number; y: number; age: number; text: string; size?: number; rot?: number }> = ({ x, y, age, text, size = 120, rot = -8 }) => age < 0 || age > 0.8 ? null : (
   <text x={x} y={y} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={size * (age < 0.1 ? 0.5 + age * 6 : 1.05)} fill="#efe4cc" stroke={INK} strokeWidth={12} paintOrder="stroke" transform={`rotate(${rot} ${x} ${y})`}>{text}</text>
 );
 const Glove: React.FC<{ x: number; y: number; rot?: number }> = ({ x, y, rot = 0 }) => (
