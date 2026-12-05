@@ -26,7 +26,7 @@ import { HeadsFrozen, HEADS_FROZEN_FRAMES } from "./episodes/heads_frozen";
 import { HeadsCupDay, HEADS_CUPDAY_FRAMES } from "./episodes/heads_cupday";
 import { HeadsCupDayNeon, HEADS_CUPDAY_NEON_FRAMES } from "./episodes/heads_cupday_neon";
 import { HeadsCupDayDog, HEADS_CUPDOG_FRAMES } from "./episodes/heads_cupday_dog";
-import { PuckySheet } from "./episodes/pucky_sheet";
+import { CastSheet, PuckySheet } from "./episodes/pucky_sheet";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
 import { HockeyLife01, HL01_FRAMES } from "./episodes/hockey_life_01";
 import { HockeyLifeRef, HLREF_FRAMES } from "./episodes/hockey_life_ref";
@@ -128,6 +128,11 @@ export const Root: React.FC = () => (
     <Composition id="HeadsCupDayDog" component={HeadsCupDayDog} durationInFrames={HEADS_CUPDOG_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HeadsSheet" component={HeadsSheet} width={1080} height={1920} />
     <Still id="PuckySheet" component={PuckySheet} width={1080} height={1920} />
+    <Still id="Sheet-zam" component={CastSheet} defaultProps={{ who: "zam" as const }} width={1080} height={1920} />
+    <Still id="Sheet-biscuit" component={CastSheet} defaultProps={{ who: "biscuit" as const }} width={1080} height={1920} />
+    <Still id="Sheet-helmy" component={CastSheet} defaultProps={{ who: "helmy" as const }} width={1080} height={1920} />
+    <Still id="Sheet-clubby" component={CastSheet} defaultProps={{ who: "clubby" as const }} width={1080} height={1920} />
+    <Still id="Sheet-agenty" component={CastSheet} defaultProps={{ who: "agenty" as const }} width={1080} height={1920} />
     <Still id="HeadsNeonStill" component={HeadsNeonStill} width={1080} height={1920} />
     <Composition id="PuckyCam360" component={PuckyCam360} durationInFrames={683} fps={30} width={3840} height={1920} />
     <Still id="HockeyLifeCast" component={HockeyLifeCast} width={1080} height={1920} />
