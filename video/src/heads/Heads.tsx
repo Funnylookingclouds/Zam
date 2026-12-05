@@ -37,6 +37,9 @@ export const BallG: React.FC<{ id: string; c: string }> = ({ id, c }) => (
 export type Mood = "happy" | "laugh" | "shock" | "smug" | "angry" | "sad" | "dizzy" | "love" | "star" | "bored" | "wink";
 export type HeadP = { t?: number; talk?: number; mood?: Mood; look?: [number, number]; blink?: number; big?: number };
 
+// retro "1930s cartoon" variant: pie-cut eyes, toothy grins, kiss mouths, no blush/shine (toggle with <RetroCtx.Provider value>)
+export const RetroCtx = React.createContext(false);
+
 // eyes --------------------------------------------------------------------
 const Heart: React.FC<{ x: number; y: number; s: number; c?: string }> = ({ x, y, s, c = "#ff3d7f" }) => (
   <path transform={`translate(${x},${y}) scale(${s})`} d="M0 12 C-30 -10 -18 -34 0 -20 C18 -34 30 -10 0 12 Z" fill={c} stroke={INK} strokeWidth={4 / s} strokeLinejoin="round" />
@@ -48,6 +51,34 @@ const Star: React.FC<{ x: number; y: number; r: number; rot?: number }> = ({ x, 
 
 export const KEye: React.FC<{ x: number; y: number; r?: number; mood?: Mood; look?: [number, number]; blink?: number; side?: 1 | -1; t?: number; iris?: string }> =
   ({ x, y, r = 34, mood = "happy", look = [0, 0], blink = 0, side = 1, t = 0, iris = "#3b2a1a" }) => {
+    const retro = React.useContext(RetroCtx);
+    if (retro && !["laugh", "love", "star", "dizzy"].includes(mood) && !(mood === "wink" && side === 1)) {
+      const shock = mood === "shock";
+      const ry = r * (shock ? 1.25 : 1.15), rx = r * (shock ? 0.95 : 0.82);
+      const pw = rx * (shock ? 0.42 : 0.6), ph = ry * (shock ? 0.5 : 0.78);
+      const px = x + look[0] * rx * 0.28, py = y + ry * 0.12 + look[1] * ry * 0.2 + (mood === "sad" ? 6 : 0);
+      let lid = clamp(blink);
+      if (mood === "smug" || mood === "bored") lid = Math.max(lid, mood === "bored" ? 0.5 : 0.4);
+      const lidY = y - ry + lid * 2 * ry;
+      const cid = `rec${Math.round(x)}${Math.round(y)}`;
+      return (
+        <g>
+          <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#fff" />
+          <clipPath id={cid}><ellipse cx={x} cy={y} rx={rx} ry={ry} /></clipPath>
+          <g clipPath={`url(#${cid})`}>
+            <ellipse cx={px} cy={py} rx={pw} ry={ph} fill="#111" />
+            <path d={`M${px} ${py - ph * 0.15} L${px + pw * 1.1} ${py - ph * 0.75} L${px + pw * 1.1} ${py - ph * 0.15} Z`} fill="#fff" />
+            {lid > 0.01 && <rect x={x - rx - 4} y={y - ry - 4} width={rx * 2 + 8} height={lidY - (y - ry) + 4} fill="#d9d2c4" />}
+            {mood === "angry" && <path d={`M${x - rx - 4} ${y - ry * 0.7 + (side === 1 ? 30 : 0)} L${x + rx + 4} ${y - ry * 0.7 + (side === 1 ? 0 : 30)} L${x + rx + 4} ${y - ry - 10} L${x - rx - 4} ${y - ry - 10} Z`} fill="#d9d2c4" />}
+          </g>
+          <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="none" stroke={INK} strokeWidth={SW * 0.9} />
+          {lid > 0.01 && lid < 0.98 && <path d={`M${x - rx * 0.98} ${lidY} L${x + rx * 0.98} ${lidY}`} stroke={INK} strokeWidth={SW * 0.8} strokeLinecap="round" />}
+          {mood === "angry" && <path d={`M${x - rx} ${y - ry * 0.7 + (side === 1 ? 30 : 0)} L${x + rx} ${y - ry * 0.7 + (side === 1 ? 0 : 30)}`} stroke={INK} strokeWidth={SW * 0.8} strokeLinecap="round" />}
+          {mood === "sad" && <path d={`M${x + side * rx * 0.55} ${y + ry * 0.95} q14 24 0 36 q-14 -12 0 -36`} fill="#fff" stroke={INK} strokeWidth={5} />}
+          {mood !== "bored" && <path d={`M${x - side * rx * 0.5} ${y - ry * 1.05} l${-side * 10} -16`} stroke={INK} strokeWidth={5} strokeLinecap="round" />}
+        </g>
+      );
+    }
     if (mood === "laugh" || (mood === "wink" && side === 1))
       return <path d={`M${x - r * 0.8} ${y + 6} Q${x} ${y - r * 1.05} ${x + r * 0.8} ${y + 6}`} fill="none" stroke={INK} strokeWidth={SW * 1.1} strokeLinecap="round" />;
     if (mood === "love") return <Heart x={x} y={y + 4} s={r / 22 * (1 + Math.sin(t * 12) * 0.08)} />;
@@ -109,6 +140,37 @@ export const Brows: React.FC<{ x: number; y: number; gap: number; mood?: Mood; c
 // mouth ---------------------------------------------------------------------
 export const KMouth: React.FC<{ x: number; y: number; w?: number; mood?: Mood; talk?: number; t?: number; gap?: boolean; tusk?: boolean }> =
   ({ x, y, w = 80, mood = "happy", talk = 0, t = 0, gap }) => {
+    const retro = React.useContext(RetroCtx);
+    if (retro) {
+      const op = clamp(talk + (mood === "laugh" ? 0.75 : 0));
+      if (op < 0.08) {
+        if (mood === "love" || mood === "dizzy") return <text x={x} y={y + 26} textAnchor="middle" fontFamily="Georgia, serif" fontWeight={700} fontSize={w * 0.62} fill={INK}>3</text>;
+        if (mood === "angry") { const ww = w * 0.8, hh = w * 0.34; return <g><rect x={x - ww / 2} y={y - hh / 2} width={ww} height={hh} rx={hh * 0.45} fill="#fff" stroke={INK} strokeWidth={SW * 0.8} />
+          <path d={`M${x - ww / 2} ${y} L${x + ww / 2} ${y} ${[-0.25, 0, 0.25].map((k) => `M${x + ww * k} ${y - hh / 2} L${x + ww * k} ${y + hh / 2}`).join(" ")}`} stroke={INK} strokeWidth={5} /></g>; }
+        if (mood === "happy") { const ww = w * 0.95, hh = w * 0.42;
+          const d = `M${x - ww / 2} ${y - 6} Q${x} ${y + 4} ${x + ww / 2} ${y - 6} Q${x + ww * 0.42} ${y + hh} ${x} ${y + hh} Q${x - ww * 0.42} ${y + hh} ${x - ww / 2} ${y - 6} Z`;
+          return <g><path d={d} fill="#fff" stroke={INK} strokeWidth={SW * 0.85} strokeLinejoin="round" />
+            <path d={`M${x - ww * 0.46} ${y + hh * 0.38} Q${x} ${y + hh * 0.5} ${x + ww * 0.46} ${y + hh * 0.38} ${[-0.3, -0.1, 0.1, 0.3].map((k) => `M${x + ww * k} ${y - 2} L${x + ww * k} ${y + hh * 0.92}`).join(" ")}`} fill="none" stroke={INK} strokeWidth={4.5} /></g>; }
+        if (mood === "shock") return <g><ellipse cx={x} cy={y + 12} rx={w * 0.17} ry={w * 0.24} fill={INK} /><ellipse cx={x} cy={y + 20} rx={w * 0.09} ry={w * 0.08} fill="#bbb" /></g>;
+      } else {
+        const h = Math.min(w * (0.15 + op * 0.4), 70);
+        const shape = `M${x - w / 2} ${y} Q${x} ${y + 10} ${x + w / 2} ${y} Q${x + w * 0.48} ${y + h * 1.9} ${x} ${y + h * 1.9} Q${x - w * 0.48} ${y + h * 1.9} ${x - w / 2} ${y} Z`;
+        const id = `rkm${Math.round(x)}${Math.round(y)}`;
+        const big = w > 150;
+        return <g>
+          <path d={shape} fill="#1a1414" />
+          <clipPath id={id}><path d={shape} /></clipPath>
+          <g clipPath={`url(#${id})`}>
+            <ellipse cx={x} cy={y + h * 1.75} rx={w * 0.3} ry={h * 0.45} fill="#9a8f86" stroke={INK} strokeWidth={4} />
+            <rect x={x - w / 2} y={y - 10} width={w} height={10 + h * 0.36} fill="#fff" />
+            {big && <rect x={x - w / 2} y={y + h * 1.45} width={w} height={h * 0.6} fill="#fff" />}
+            <path d={Array.from({ length: big ? 7 : 4 }, (_, i) => { const k = (i + 1) / ((big ? 7 : 4) + 1) - 0.5; return `M${x + w * k} ${y - 10} L${x + w * k} ${y + h * 0.36}` + (big ? ` M${x + w * k} ${y + h * 1.45} L${x + w * k} ${y + h * 2}` : ""); }).join(" ")} stroke={INK} strokeWidth={4.5} />
+            <path d={`M${x - w / 2} ${y + h * 0.36} L${x + w / 2} ${y + h * 0.36}` + (big ? ` M${x - w / 2} ${y + h * 1.45} L${x + w / 2} ${y + h * 1.45}` : "")} stroke={INK} strokeWidth={4.5} />
+          </g>
+          <path d={shape} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+        </g>;
+      }
+    }
     const open = clamp(talk + (mood === "laugh" ? 0.75 + Math.abs(Math.sin(t * 18)) * 0.25 : mood === "shock" ? 0.8 : 0));
     if (open < 0.08) {
       if (mood === "sad" || mood === "angry") return <path d={`M${x - w * 0.35} ${y + 10} Q${x} ${y - 14} ${x + w * 0.35} ${y + 10}`} fill="none" stroke={INK} strokeWidth={SW} strokeLinecap="round" />;
@@ -138,10 +200,10 @@ export const KMouth: React.FC<{ x: number; y: number; w?: number; mood?: Mood; t
     );
   };
 
-const Cheeks: React.FC<{ x: number; y: number; gap: number; o?: number }> = ({ x, y, gap, o = 0.45 }) => (
+const Cheeks: React.FC<{ x: number; y: number; gap: number; o?: number }> = ({ x, y, gap, o = 0.45 }) => React.useContext(RetroCtx) ? null : (
   <g opacity={o}><ellipse cx={x - gap} cy={y} rx={28} ry={16} fill="#ff7aa2" /><ellipse cx={x + gap} cy={y} rx={28} ry={16} fill="#ff7aa2" /></g>
 );
-const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: number }> = ({ x, y, rx, ry, rot = -25 }) => (
+const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: number }> = ({ x, y, rx, ry, rot = -25 }) => React.useContext(RetroCtx) ? null : (
   <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#fff" opacity={0.35} transform={`rotate(${rot} ${x} ${y})`} />
 );
 

@@ -3,14 +3,14 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { HEADS, HeadP, KID_FONT, LitDefs, Mood, useKidFont, Who } from "../heads/Heads";
 
-const CELLS: { mood: Mood; label: string; talk?: number; big?: number }[] = [
+export const CELLS: { mood: Mood; label: string; talk?: number; big?: number }[] = [
   { mood: "happy", label: "HAPPY" }, { mood: "laugh", label: "LAUGH" }, { mood: "shock", label: "SHOCK" },
   { mood: "smug", label: "SMUG" }, { mood: "angry", label: "ANGRY" }, { mood: "sad", label: "SAD" },
   { mood: "dizzy", label: "DIZZY" }, { mood: "love", label: "LOVE" }, { mood: "star", label: "STAR" },
   { mood: "bored", label: "BORED" }, { mood: "wink", label: "WINK" }, { mood: "happy", label: "GIANT MOUTH", talk: 0.9, big: 1.9 },
 ];
 const ACC = ["#ff4fd8", "#2fe6ff", "#ffd23f", "#ff6a3d"];
-const INFO: Record<Who, { name: string; tag: string; rim: string; dx: number; dy: number; s: number }> = {
+export const INFO: Record<Who, { name: string; tag: string; rim: string; dx: number; dy: number; s: number }> = {
   pucky: { name: "PUCKY", tag: "COCKY HYPE KID", rim: "#ff6a3d", dx: -18, dy: 0, s: 0.6 },
   zam: { name: "ZAM", tag: "GOOFY ICE MACHINE", rim: "#2fe6ff", dx: 0, dy: 10, s: 0.6 },
   biscuit: { name: "BISCUIT", tag: "SARCASTIC WALRUS GOALIE", rim: "#ffc23d", dx: 0, dy: -8, s: 0.6 },

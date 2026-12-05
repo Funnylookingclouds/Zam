@@ -27,6 +27,7 @@ import { HeadsCupDay, HEADS_CUPDAY_FRAMES } from "./episodes/heads_cupday";
 import { HeadsCupDayNeon, HEADS_CUPDAY_NEON_FRAMES } from "./episodes/heads_cupday_neon";
 import { HeadsCupDayDog, HEADS_CUPDOG_FRAMES } from "./episodes/heads_cupday_dog";
 import { CastSheet, PuckySheet } from "./episodes/pucky_sheet";
+import { RetroSheet } from "./episodes/retro_sheet";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
 import { HockeyLife01, HL01_FRAMES } from "./episodes/hockey_life_01";
 import { HockeyLifeRef, HLREF_FRAMES } from "./episodes/hockey_life_ref";
@@ -127,6 +128,12 @@ export const Root: React.FC = () => (
     <Composition id="HeadsCupDayNeon" component={HeadsCupDayNeon} durationInFrames={HEADS_CUPDAY_NEON_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDayDog" component={HeadsCupDayDog} durationInFrames={HEADS_CUPDOG_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HeadsSheet" component={HeadsSheet} width={1080} height={1920} />
+    <Still id="Retro-pucky" component={RetroSheet} defaultProps={{ who: "pucky" as const }} width={1080} height={1920} />
+    <Still id="Retro-zam" component={RetroSheet} defaultProps={{ who: "zam" as const }} width={1080} height={1920} />
+    <Still id="Retro-biscuit" component={RetroSheet} defaultProps={{ who: "biscuit" as const }} width={1080} height={1920} />
+    <Still id="Retro-helmy" component={RetroSheet} defaultProps={{ who: "helmy" as const }} width={1080} height={1920} />
+    <Still id="Retro-clubby" component={RetroSheet} defaultProps={{ who: "clubby" as const }} width={1080} height={1920} />
+    <Still id="Retro-agenty" component={RetroSheet} defaultProps={{ who: "agenty" as const }} width={1080} height={1920} />
     <Still id="PuckySheet" component={PuckySheet} width={1080} height={1920} />
     <Still id="Sheet-zam" component={CastSheet} defaultProps={{ who: "zam" as const }} width={1080} height={1920} />
     <Still id="Sheet-biscuit" component={CastSheet} defaultProps={{ who: "biscuit" as const }} width={1080} height={1920} />
