@@ -1,13 +1,13 @@
 // "ZAM Heads"-style cast for AI Bounce ("Crazy Idea or Life Changer?"): Gary (70s salesman), Bouncy (AI Bounce ball),
 // Snarky (deadpan cat) and Rocky (the Pet Rock). Same rules as Heads.tsx: drawn around (0,0), radius ≈ 160.
 import React from "react";
-import { BallG, Brows, HeadP, INK, KEye, KMouth, shade } from "./Heads";
+import { BallG, Brows, HeadP, INK, KEye, KMouth, RetroCtx, shade } from "./Heads";
 
 const SW = 10;
-const Cheeks: React.FC<{ y: number; gap: number; o?: number }> = ({ y, gap, o = 0.42 }) => (
+const Cheeks: React.FC<{ y: number; gap: number; o?: number }> = ({ y, gap, o = 0.42 }) => React.useContext(RetroCtx) ? null : (
   <g opacity={o}><ellipse cx={-gap} cy={y} rx={26} ry={15} fill="#ff7aa2" /><ellipse cx={gap} cy={y} rx={26} ry={15} fill="#ff7aa2" /></g>
 );
-const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: number }> = ({ x, y, rx, ry, rot = -25 }) => (
+const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: number }> = ({ x, y, rx, ry, rot = -25 }) => React.useContext(RetroCtx) ? null : (
   <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#fff" opacity={0.35} transform={`rotate(${rot} ${x} ${y})`} />
 );
 
