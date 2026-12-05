@@ -8,8 +8,14 @@ import { DRAW, Mood, mouthOpen } from "../mascots/Gang";
 import { W, clamp, ease } from "./heads_cupday";
 import { FilmOverlay, RetroDefs } from "./retro_sheet";
 
-const FPS = 60, O = 1.1;
-const WORDS = (WORDS_RAW as W[]).map((w) => ({ ...w, start: w.start + O, end: w.end + O }));
+// v2 "hook" cut (Shorts tips): cold-open teaser with the shocking fact (108.8 mph) in the first 3.5 s,
+// loud SFX, bold top text, arrow, reaction "meme" close-up → "REWIND TO 5:00 AM" intertitle → the day (intro line cut).
+const FPS = 60, TZ = 3.5, REW_END = 4.05;
+const RAW = WORDS_RAW as W[];
+const SH_A = 0.1 - 23.38, SH_B = 2.5 - 28.38, D = 4.15 - 5.07; // teaser snippets + main VO shift (mp3 time → video time)
+const tease = (lo: number, hi: number, sh: number, id: string) => RAW.filter((w) => w.segment === "p_game" && w.start >= lo && w.end <= hi).map((w) => ({ ...w, segment: id, start: w.start + sh, end: w.end + sh }));
+const WORDS = [...tease(23.3, 25.7, SH_A, "p_teaseA"), ...tease(28.3, 29.3, SH_B, "p_teaseB"),
+  ...RAW.filter((w) => w.segment !== "z_intro").map((w) => ({ ...w, start: w.start + D, end: w.end + D }))];
 const seg = (id: string) => WORDS.find((w) => w.segment === id)!.start;
 const segEnd = (id: string) => WORDS.filter((w) => w.segment === id).slice(-1)[0].end;
 const wIn = (id: string, d: string) => WORDS.find((w) => w.segment === id && w.display.toLowerCase().replace(/[^a-z0-9']/g, "").startsWith(d))!.start;
@@ -22,7 +28,7 @@ const CODE: Record<string, "zam" | "pucky" | "helmy" | "clubby" | "biscuit"> = {
 const rnd = (k: number) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
 const T = {
-  intro: seg("z_intro"), wake: seg("p_wake"), wakeW: wIn("p_wake", "wake"), minus: wIn("p_wake", "minus"), cozy: wIn("p_wake", "cozy"),
+  wake: seg("p_wake"), wakeW: wIn("p_wake", "wake"), minus: wIn("p_wake", "minus"), cozy: wIn("p_wake", "cozy"),
   bounce: seg("h_bounce"), warm: seg("p_warm"), slaps: wIn("p_warm", "slaps"), fine: wIn("p_warm", "it's"), partners: seg("c_partners"),
   game: seg("p_game"), hardest: wIn("p_game", "hardest"), mph: wIn("p_game", "1088"), chara: wIn("p_game", "zdeno"), felt: wIn("p_game", "i"),
   mask: seg("b_mask"), every: wIn("b_mask", "every"), single: wIn("b_mask", "single"), day: wIn("b_mask", "day"),
@@ -130,8 +136,9 @@ const Glove: React.FC<{ x: number; y: number; rot?: number }> = ({ x, y, rot = 0
 type Cast = { who: "zam" | "pucky" | "helmy" | "clubby" | "biscuit"; x: number; y: number; s?: number; mood?: Mood; flip?: boolean; shades?: boolean; rot?: number; hop?: number };
 type Shot = { from: number; bg: Bg; cam: [number, number, number]; chapter?: [string, string] };
 const SHOTS: Shot[] = [
-  { from: 0, bg: "stage", cam: [540, 1150, 1.0] },
-  { from: T.intro + 2.2, bg: "stage", cam: [540, 1200, 1.2] },
+  { from: 0, bg: "rink", cam: [540, 1180, 1.0] },
+  { from: 1.25, bg: "rink", cam: [600, 1240, 1.3] },
+  { from: 2.45, bg: "rink", cam: [700, 1290, 1.8] },
   { from: T.wake - 0.25, bg: "freezer", cam: [540, 1200, 1.0], chapter: ["5:00 AM", "WAKE UP"] },
   { from: T.minus - 0.05, bg: "freezer", cam: [560, 1180, 1.3] },
   { from: T.cozy - 0.05, bg: "freezer", cam: [540, 1250, 1.45] },
@@ -146,7 +153,9 @@ const SHOTS: Shot[] = [
   { from: T.mask - 0.1, bg: "rink", cam: [620, 1200, 1.3] },
   { from: T.every - 0.05, bg: "rink", cam: [600, 1180, 1.3] },
   { from: T.swap - 0.2, bg: "rink", cam: [540, 1250, 1.05], chapter: ["7:12 PM", "SWAP!"] },
+  { from: T.swapsW + 0.3, bg: "rink", cam: [720, 1250, 1.3] },
   { from: T.colour - 0.15, bg: "board", cam: [540, 1000, 1.0] },
+  { from: T.colour + 1.7, bg: "board", cam: [545, 620, 1.6] },
   { from: T.cool - 0.2, bg: "freezer", cam: [540, 1220, 1.1], chapter: ["10:00 PM", "BACK TO BED"] },
   { from: T.coolW - 0.3, bg: "freezer", cam: [540, 1200, 1.35] },
 ];
@@ -176,11 +185,17 @@ export const RetroPuckyDay: React.FC = () => {
   // ---------- cast per scene ----------
   const cast: Cast[] = [];
   let props: React.ReactNode = null;
-  if (S.bg === "stage") {
-    cast.push({ who: "zam", x: 720, y: 1280, s: 1.1, mood: "talk" });
-    const pIn = tq > T.intro + 2.8;
-    cast.push({ who: "pucky", x: 270, y: pIn ? 1320 : 1500, s: 0.95, mood: pIn ? "proud" : "sleep", hop: pIn ? ease((tq - T.intro - 2.8) / 0.3, 2) * 30 : 0 });
-    props = !pIn ? <text x={200} y={1250} fontFamily={KID_FONT} fontWeight={700} fontSize={64} fill={INK}>z z z</text> : <Word x={540} y={700} age={tq - T.intro - 2.9} text="A DAY AT WORK!" size={96} />;
+  if (tq < TZ) {
+    // cold open: Pucky rockets across the rink, then the "I felt that." reaction close-up
+    const hitT = 2.45, hit = tq >= hitT;
+    const px = hit ? 700 : 330 + ease(tq / 2.4, 1.3) * 340;
+    const wob = hit ? Math.sin((tq - hitT) * 30) * Math.exp(-(tq - hitT) * 4) : 0;
+    cast.push({ who: "pucky", x: px, y: 1310, s: hit ? 1.0 : 0.95, mood: hit ? "dizzy" : "scared", rot: hit ? wob * 14 : Math.sin(tq * 40) * 5 });
+    props = <g>
+      {!hit && [0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${px - 190 - i * 40} ${1230 + i * 34} h${-300 - i * 60}`} stroke={INK} strokeWidth={9} strokeLinecap="round" opacity={1 - i * 0.15} />)}
+      {hit && [0, 1, 2].map((i) => { const a = tq * 5 + i * 2.1; return <text key={i} x={700 + Math.cos(a) * 150} y={1080 + Math.sin(a) * 34} fontSize={64} fontFamily={KID_FONT} fontWeight={700} fill={INK} textAnchor="middle">★</text>; })}
+      <Word x={720} y={1160} age={tq - hitT - 0.05} text="OUCH!" size={110} rot={6} />
+    </g>;
   } else if (S.bg === "freezer" && tq < T.bounce) {
     const awake = tq >= T.wakeW;
     cast.push({ who: "pucky", x: 540, y: 1300, s: 1.15, mood: !awake ? "sleep" : tq < T.minus ? "shock" : tq < T.cozy ? "sweat" : "bliss", rot: awake ? 0 : 6 });
@@ -240,9 +255,9 @@ export const RetroPuckyDay: React.FC = () => {
     const k = clamp((tq - T.colour - 0.8) / 1.2);
     props = <g>
       <text x={540} y={390} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={50} fill="#efe9dc">NHL TEST: COLOUR-CHANGE PUCK</text>
-      <g transform="translate(330,680)"><PlainPuck s={1.1} shade="#2b2b2b" label="COLD" /></g>
+      <g transform="translate(330,680)"><PlainPuck s={1.1} shade="#b8b0c4" label="COLD" /></g>
       <path d="M470 680 h120 l-24 -18 M590 680 l-24 18" stroke="#efe9dc" strokeWidth={8} fill="none" strokeLinecap="round" />
-      <g transform="translate(760,680)"><PlainPuck s={1.1} shade={k < 0.5 ? "#2b2b2b" : "#8a8a8a"} label="WARM" /></g>
+      <g transform="translate(760,680)"><PlainPuck s={1.1} shade={k < 0.5 ? "#b8b0c4" : "#2b2b2b"} label="WARM" /></g>
     </g>;
   } else {
     const shades = tq >= T.coolW - 0.15;
@@ -265,15 +280,24 @@ export const RetroPuckyDay: React.FC = () => {
     </g>;
   };
 
-  const iris = tq < 0.35 ? interpolate(tq, [0, 0.35], [0, 1400]) : tq < IRIS ? 1400 : interpolate(tq, [IRIS, IRIS + 0.5], [1400, 0], { extrapolateRight: "clamp" });
-  const title = tq < 1.15;
+  const iris = tq < IRIS ? 1400 : interpolate(tq, [IRIS, IRIS + 0.5], [1400, 0], { extrapolateRight: "clamp" });
+  const title = tq >= TZ && tq < REW_END; // "REWIND" intertitle
   const flick = 0.05 + rnd(ffr * 3) * 0.08;
   const chunk = CHUNKS.find((c, k) => t >= c[0].start - 0.04 && t < (CHUNKS[k + 1]?.[0].start ?? 99) - 0.04 && t <= c[c.length - 1].end + 0.4);
   const outro = tq >= END;
 
   return (
     <AbsoluteFill style={{ background: "#0b0805", overflow: "hidden" }}>
-      <Sequence from={Math.round(O * FPS)}><Audio src={staticFile("ep/pucky_day_retro.mp3")} /></Sequence>
+      <Sequence from={Math.round((4.95 + D) * FPS)}><Audio src={staticFile("ep/pucky_day_retro.mp3")} startFrom={Math.round(4.95 * FPS)} /></Sequence>
+      <Sequence from={Math.round((23.38 + SH_A) * FPS)}><Audio src={staticFile("ep/pucky_day_retro.mp3")} startFrom={Math.round(23.38 * FPS)} endAt={Math.round(25.66 * FPS)} /></Sequence>
+      <Sequence from={Math.round((28.38 + SH_B) * FPS)}><Audio src={staticFile("ep/pucky_day_retro.mp3")} startFrom={Math.round(28.38 * FPS)} endAt={Math.round(29.28 * FPS)} /></Sequence>
+      {/* loud SFX hook at frame 0 */}
+      <Audio src={staticFile("brand/impact.wav")} volume={0.9} />
+      <Sequence from={3} durationInFrames={40}><Audio src={staticFile("whoosh.wav")} volume={0.6} /></Sequence>
+      <Sequence from={Math.round(0.2 * FPS)} durationInFrames={150}><Audio src={staticFile("sfx/crowd.wav")} volume={0.35} /></Sequence>
+      <Sequence from={Math.round(2.45 * FPS)} durationInFrames={40}><Audio src={staticFile("brand/impact.wav")} volume={0.7} /></Sequence>
+      <Sequence from={Math.round(2.55 * FPS)} durationInFrames={40}><Audio src={staticFile("sfx/boing.wav")} volume={0.45} /></Sequence>
+      <Sequence from={Math.round(TZ * FPS)} durationInFrames={40}><Audio src={staticFile("sfx/scrape.wav")} volume={0.35} /></Sequence>
       <Audio src={staticFile("music_retro_long.mp3")} volume={(f) => (f / FPS < END ? 0.14 : 0.35)} />
       <Audio src={staticFile("sfx/film_crackle_long.wav")} volume={0.3} />
       {SHOTS.slice(1).map((s) => <Sequence key={s.from} from={Math.round(s.from * FPS)} durationInFrames={30}><Audio src={staticFile(s.chapter ? "whoosh.wav" : "pop.wav")} volume={s.chapter ? 0.35 : 0.2} /></Sequence>)}
@@ -299,18 +323,37 @@ export const RetroPuckyDay: React.FC = () => {
         </svg>
       </RetroCtx.Provider>
 
-      {!title && !outro && chapter && <div style={{ position: "absolute", left: 50, top: 120, display: "flex", gap: 12, alignItems: "center", fontFamily: KID_FONT, fontWeight: 700 }}>
+      {tq >= REW_END && !outro && chapter && <div style={{ position: "absolute", left: 50, top: 120, display: "flex", gap: 12, alignItems: "center", fontFamily: KID_FONT, fontWeight: 700 }}>
         <div style={{ padding: "6px 16px", background: "#1a130b", color: "#efe4cc", fontSize: 40, borderRadius: 10, border: "4px solid #efe4cc" }}>{chapter[0]}</div>
         <div style={{ padding: "4px 12px", background: "#efe4cc", color: INK, fontSize: 28, border: `4px solid ${INK}` }}>{chapter[1]}</div></div>}
       {!title && chunk && tq < IRIS && <div style={{ position: "absolute", top: 1560, left: 60, right: 170, textAlign: "center" }}>
-        <span style={{ display: "inline-block", padding: "10px 26px", background: "#1a130b", border: "5px solid #efe4cc", borderRadius: 16, fontFamily: KID_FONT, fontWeight: 700, fontSize: 64, color: chunk.some((w) => w.keyword) ? "#fff3c4" : "#efe4cc", letterSpacing: 2 }}>
-          {chunk.map((w) => w.display.replace(/^…/, "")).join(" ").toUpperCase()}</span></div>}
+        <span style={{ display: "inline-block", padding: "12px 28px", background: "#1a130b", border: "6px solid #efe4cc", borderRadius: 18, fontFamily: KID_FONT, fontWeight: 700, fontSize: 80, lineHeight: 1.1, color: "#efe4cc", letterSpacing: 2, transform: `scale(${t - chunk[0].start < 0.08 ? 0.9 + (t - chunk[0].start) * 1.25 : 1})` }}>
+          {chunk.map((w, k) => <span key={k} style={{ color: w.keyword || /\d/.test(w.display) ? "#f5c542" : undefined }}>{(k ? " " : "") + w.display.replace(/^…/, "").toUpperCase()}</span>)}</span></div>}
+
+      {/* cold-open hook graphics: bold top text, 108.8 card, arrow */}
+      {tq < TZ && <div style={{ position: "absolute", top: 150, left: 50, right: 50, textAlign: "center", fontFamily: KID_FONT, fontWeight: 700 }}>
+        <div style={{ display: "inline-block", padding: "14px 30px", background: "#efe4cc", color: INK, border: `8px solid ${INK}`, borderRadius: 20, fontSize: 84, lineHeight: 1.05, transform: "rotate(-2deg)", boxShadow: `10px 10px 0 ${INK}` }}>POV: YOU'RE A<br />HOCKEY PUCK</div></div>}
+      {tq < 2.45 && <div style={{ position: "absolute", top: 520, left: 0, right: 0, display: "flex", justifyContent: "center", fontFamily: KID_FONT, fontWeight: 700 }}>
+        <div style={{ transform: `scale(${0.85 + 0.15 * ease(tq / 0.2, 2.2)}) rotate(3deg)`, padding: "10px 40px 16px", background: "#1a130b", color: "#efe4cc", border: "8px solid #efe4cc", borderRadius: 24, textAlign: "center" }}>
+          <div style={{ fontSize: 150, lineHeight: 1, color: "#f5c542" }}>108.8 MPH</div>
+          <div style={{ fontSize: 42, letterSpacing: 3 }}>HARDEST SHOT EVER</div>
+          <div style={{ fontSize: 26, color: "#bfae8a" }}>source: NHL.com</div></div></div>}
+      {tq < 2.45 && (() => {
+        const [scx, scy, scz] = S.cam; const cxx = Math.min(Math.max(scx, 540 / scz), 1080 - 540 / scz), cyy = Math.min(Math.max(scy, 960 / scz), 1920 - 960 / scz);
+        const pxw = 330 + ease(tq / 2.4, 1.3) * 340; const tx = 540 + (pxw - cxx) * scz, ty = 960 + (1215 - cyy) * scz;
+        return <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <path d={`M900 930 Q${(900 + tx) / 2 + 120} ${(930 + ty) / 2 - 40} ${tx + 30} ${ty - 30}`} stroke={INK} strokeWidth={26} fill="none" strokeLinecap="round" />
+          <path d={`M900 930 Q${(900 + tx) / 2 + 120} ${(930 + ty) / 2 - 40} ${tx + 30} ${ty - 30}`} stroke="#f5c542" strokeWidth={12} fill="none" strokeLinecap="round" />
+          <g transform={`translate(${tx + 30},${ty - 30}) rotate(${Math.atan2(ty - 30 - (930 + ty) / 2 + 40, tx + 30 - (900 + tx) / 2 - 120) * 180 / Math.PI})`}><path d="M10 0 L-50 -36 L-38 0 L-50 36 Z" fill="#f5c542" stroke={INK} strokeWidth={8} strokeLinejoin="round" /></g>
+          <text x={880} y={905} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={60} fill="#efe4cc" stroke={INK} strokeWidth={12} paintOrder="stroke" transform="rotate(-6 880 905)">POOR PUCKY!</text>
+        </svg>;
+      })()}
 
       {title && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(#efe4cc, #b9a681)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: KID_FONT, fontWeight: 700, color: INK }}>
         <div style={{ border: `10px double ${INK}`, borderRadius: 40, padding: "40px 40px", margin: "0 60px", textAlign: "center" }}>
-          <div style={{ fontSize: 64, letterSpacing: 6 }}>ZAM presents</div>
-          <div style={{ fontSize: 108, lineHeight: 1.05 }}>"A DAY WITH PUCKY"</div>
-          <div style={{ fontSize: 50, marginTop: 18, letterSpacing: 8 }}>· BEHIND THE SCENES ·</div>
+          <div style={{ fontSize: 60, letterSpacing: 8 }}>◀◀ REWIND ◀◀</div>
+          <div style={{ fontSize: 130, lineHeight: 1.05 }}>5:00 AM</div>
+          <div style={{ fontSize: 50, marginTop: 14, letterSpacing: 6 }}>· THAT MORNING ·</div>
         </div></div>}
 
       <FilmOverlay seed={ffr} />
