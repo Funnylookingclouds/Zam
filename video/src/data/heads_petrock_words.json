@@ -1,0 +1,426 @@
+[
+ {
+  "word": "wait",
+  "display": "Wait.",
+  "start": 0.0,
+  "end": 0.356,
+  "segment": "y_rock",
+  "keyword": false
+ },
+ {
+  "word": "that's",
+  "display": "That's",
+  "start": 0.386,
+  "end": 0.656,
+  "segment": "y_rock",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 0.686,
+  "end": 0.785,
+  "segment": "y_rock",
+  "keyword": false
+ },
+ {
+  "word": "rock",
+  "display": "rock.",
+  "start": 0.815,
+  "end": 1.171,
+  "segment": "y_rock",
+  "keyword": true
+ },
+ {
+  "word": "not",
+  "display": "Not",
+  "start": 1.381,
+  "end": 1.544,
+  "segment": "g_pet",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.574,
+  "end": 1.661,
+  "segment": "g_pet",
+  "keyword": false
+ },
+ {
+  "word": "rock",
+  "display": "rock.",
+  "start": 1.691,
+  "end": 2.009,
+  "segment": "g_pet",
+  "keyword": true
+ },
+ {
+  "word": "a",
+  "display": "A",
+  "start": 2.039,
+  "end": 2.125,
+  "segment": "g_pet",
+  "keyword": false
+ },
+ {
+  "word": "pet",
+  "display": "pet.",
+  "start": 2.155,
+  "end": 2.435,
+  "segment": "g_pet",
+  "keyword": true
+ },
+ {
+  "word": "it's",
+  "display": "It's",
+  "start": 2.795,
+  "end": 3.05,
+  "segment": "s_rock",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 3.08,
+  "end": 3.221,
+  "segment": "s_rock",
+  "keyword": false
+ },
+ {
+  "word": "rock",
+  "display": "rock,",
+  "start": 3.251,
+  "end": 3.735,
+  "segment": "s_rock",
+  "keyword": true
+ },
+ {
+  "word": "gary",
+  "display": "Gary.",
+  "start": 3.765,
+  "end": 4.249,
+  "segment": "s_rock",
+  "keyword": false
+ },
+ {
+  "word": "1975",
+  "display": "1975.",
+  "start": 4.459,
+  "end": 5.098,
+  "segment": "g_holes",
+  "keyword": true
+ },
+ {
+  "word": "395",
+  "display": "$3.95.",
+  "start": 5.128,
+  "end": 5.693,
+  "segment": "g_holes",
+  "keyword": false
+ },
+ {
+  "word": "comes",
+  "display": "Comes",
+  "start": 5.723,
+  "end": 6.214,
+  "segment": "g_holes",
+  "keyword": false
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 6.244,
+  "end": 6.66,
+  "segment": "g_holes",
+  "keyword": false
+ },
+ {
+  "word": "breathing",
+  "display": "breathing",
+  "start": 6.69,
+  "end": 7.478,
+  "segment": "g_holes",
+  "keyword": true
+ },
+ {
+  "word": "holes",
+  "display": "holes!",
+  "start": 7.508,
+  "end": 8.222,
+  "segment": "g_holes",
+  "keyword": false
+ },
+ {
+  "word": "for",
+  "display": "For\u2026",
+  "start": 8.632,
+  "end": 8.961,
+  "segment": "s_for",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 8.991,
+  "end": 9.177,
+  "segment": "s_for",
+  "keyword": false
+ },
+ {
+  "word": "rock",
+  "display": "rock.",
+  "start": 9.207,
+  "end": 9.823,
+  "segment": "s_for",
+  "keyword": true
+ },
+ {
+  "word": "watch",
+  "display": "Watch.",
+  "start": 10.033,
+  "end": 10.332,
+  "segment": "g_sit",
+  "keyword": false
+ },
+ {
+  "word": "rocky",
+  "display": "Rocky.",
+  "start": 10.362,
+  "end": 10.66,
+  "segment": "g_sit",
+  "keyword": false
+ },
+ {
+  "word": "sit",
+  "display": "Sit!",
+  "start": 10.69,
+  "end": 10.923,
+  "segment": "g_sit",
+  "keyword": true
+ },
+ {
+  "word": "he",
+  "display": "He",
+  "start": 11.583,
+  "end": 11.796,
+  "segment": "y_sat",
+  "keyword": false
+ },
+ {
+  "word": "sat",
+  "display": "sat!",
+  "start": 11.826,
+  "end": 12.28,
+  "segment": "y_sat",
+  "keyword": false
+ },
+ {
+  "word": "he",
+  "display": "He",
+  "start": 12.49,
+  "end": 12.645,
+  "segment": "s_already",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 12.675,
+  "end": 12.875,
+  "segment": "s_already",
+  "keyword": false
+ },
+ {
+  "word": "already",
+  "display": "already",
+  "start": 12.905,
+  "end": 13.289,
+  "segment": "s_already",
+  "keyword": false
+ },
+ {
+  "word": "sitting",
+  "display": "sitting.",
+  "start": 13.319,
+  "end": 13.841,
+  "segment": "s_already",
+  "keyword": false
+ },
+ {
+  "word": "stay",
+  "display": "Stay!",
+  "start": 14.051,
+  "end": 14.501,
+  "segment": "g_stay",
+  "keyword": true
+ },
+ {
+  "word": "he's",
+  "display": "He's",
+  "start": 15.061,
+  "end": 15.322,
+  "segment": "y_good",
+  "keyword": false
+ },
+ {
+  "word": "so",
+  "display": "so",
+  "start": 15.352,
+  "end": 15.555,
+  "segment": "y_good",
+  "keyword": false
+ },
+ {
+  "word": "good",
+  "display": "good!",
+  "start": 15.585,
+  "end": 16.079,
+  "segment": "y_good",
+  "keyword": false
+ },
+ {
+  "word": "play",
+  "display": "Play",
+  "start": 16.289,
+  "end": 16.497,
+  "segment": "g_dead",
+  "keyword": false
+ },
+ {
+  "word": "dead",
+  "display": "dead!",
+  "start": 16.527,
+  "end": 16.854,
+  "segment": "g_dead",
+  "keyword": true
+ },
+ {
+  "word": "best",
+  "display": "Best.",
+  "start": 17.464,
+  "end": 17.872,
+  "segment": "y_best",
+  "keyword": false
+ },
+ {
+  "word": "pet",
+  "display": "Pet.",
+  "start": 17.902,
+  "end": 18.261,
+  "segment": "y_best",
+  "keyword": true
+ },
+ {
+  "word": "ever",
+  "display": "Ever!",
+  "start": 18.291,
+  "end": 18.698,
+  "segment": "y_best",
+  "keyword": true
+ },
+ {
+  "word": "about",
+  "display": "About",
+  "start": 18.908,
+  "end": 19.262,
+  "segment": "g_million",
+  "keyword": false
+ },
+ {
+  "word": "15",
+  "display": "1.5",
+  "start": 19.292,
+  "end": 19.482,
+  "segment": "g_million",
+  "keyword": false
+ },
+ {
+  "word": "million",
+  "display": "million",
+  "start": 19.512,
+  "end": 19.976,
+  "segment": "g_million",
+  "keyword": true
+ },
+ {
+  "word": "sold",
+  "display": "sold!",
+  "start": 20.006,
+  "end": 20.469,
+  "segment": "g_million",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "In",
+  "start": 20.679,
+  "end": 20.776,
+  "segment": "g_rich",
+  "keyword": false
+ },
+ {
+  "word": "months",
+  "display": "months!",
+  "start": 20.806,
+  "end": 21.125,
+  "segment": "g_rich",
+  "keyword": false
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 21.155,
+  "end": 21.252,
+  "segment": "g_rich",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 21.282,
+  "end": 21.347,
+  "segment": "g_rich",
+  "keyword": false
+ },
+ {
+  "word": "millionaire",
+  "display": "millionaire!",
+  "start": 21.377,
+  "end": 21.854,
+  "segment": "g_rich",
+  "keyword": true
+ },
+ {
+  "word": "fine",
+  "display": "\u2026Fine.",
+  "start": 22.464,
+  "end": 22.968,
+  "segment": "s_want",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 22.998,
+  "end": 23.146,
+  "segment": "s_want",
+  "keyword": false
+ },
+ {
+  "word": "want",
+  "display": "want",
+  "start": 23.176,
+  "end": 23.502,
+  "segment": "s_want",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one.",
+  "start": 23.532,
+  "end": 23.977,
+  "segment": "s_want",
+  "keyword": true
+ }
+]

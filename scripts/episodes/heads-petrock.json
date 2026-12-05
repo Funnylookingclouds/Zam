@@ -1,0 +1,27 @@
+{
+ "id": "heads-petrock",
+ "gap": 0.18,
+ "cast": {
+  "g": {"voice": "am_fenrir", "speed": 1.15, "pitch": 1},
+  "y": {"voice": "am_echo", "speed": 1.12, "pitch": 5},
+  "s": {"voice": "bm_george", "speed": 0.95, "pitch": -2}
+ },
+ "keywords": ["rock", "pet", "$3.95", "1975", "breathing", "sit", "stay", "dead", "ever", "million", "millionaire", "one"],
+ "segments": [
+  {"id": "y_rock", "text": "Wait. That's a rock."},
+  {"id": "g_pet", "text": "Not a rock. A pet."},
+  {"id": "s_rock", "text": "It's a rock, Gary.", "pause_before": 0.15},
+  {"id": "g_holes", "text": "1975. Three ninety-five. Comes with breathing holes!", "display": "1975. $3.95. Comes with breathing holes!"},
+  {"id": "s_for", "text": "For. A rock.", "display": "For… a rock.", "pause_before": 0.2},
+  {"id": "g_sit", "text": "Watch. Rocky. Sit!"},
+  {"id": "y_sat", "text": "He sat!", "pause_before": 0.45},
+  {"id": "s_already", "text": "He was already sitting."},
+  {"id": "g_stay", "text": "Stay!"},
+  {"id": "y_good", "text": "He's so good!", "pause_before": 0.35},
+  {"id": "g_dead", "text": "Play dead!"},
+  {"id": "y_best", "text": "Best. Pet. Ever!", "pause_before": 0.4},
+  {"id": "g_million", "text": "About one and a half million sold!", "display": "About 1.5 million sold!"},
+  {"id": "g_rich", "text": "In months! I'm a millionaire!"},
+  {"id": "s_want", "text": "Fine. I want one.", "display": "…Fine. I want one.", "pause_before": 0.4}
+ ]
+}
