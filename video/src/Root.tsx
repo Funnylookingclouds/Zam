@@ -27,7 +27,7 @@ import { HeadsCupDay, HEADS_CUPDAY_FRAMES } from "./episodes/heads_cupday";
 import { HeadsCupDayNeon, HEADS_CUPDAY_NEON_FRAMES } from "./episodes/heads_cupday_neon";
 import { HeadsCupDayDog, HEADS_CUPDOG_FRAMES } from "./episodes/heads_cupday_dog";
 import { CastSheet, PuckySheet } from "./episodes/pucky_sheet";
-import { RetroSheet } from "./episodes/retro_sheet";
+import { RetroGangSheet, RetroSheet } from "./episodes/retro_sheet";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
 import { HockeyLife01, HL01_FRAMES } from "./episodes/hockey_life_01";
 import { HockeyLifeRef, HLREF_FRAMES } from "./episodes/hockey_life_ref";
@@ -134,6 +134,12 @@ export const Root: React.FC = () => (
     <Still id="Retro-helmy" component={RetroSheet} defaultProps={{ who: "helmy" as const }} width={1080} height={1920} />
     <Still id="Retro-clubby" component={RetroSheet} defaultProps={{ who: "clubby" as const }} width={1080} height={1920} />
     <Still id="Retro-agenty" component={RetroSheet} defaultProps={{ who: "agenty" as const }} width={1080} height={1920} />
+    <Still id="RetroGang-pucky" component={RetroGangSheet} defaultProps={{ who: "pucky" as const }} width={1080} height={1920} />
+    <Still id="RetroGang-zam" component={RetroGangSheet} defaultProps={{ who: "zam" as const }} width={1080} height={1920} />
+    <Still id="RetroGang-biscuit" component={RetroGangSheet} defaultProps={{ who: "biscuit" as const }} width={1080} height={1920} />
+    <Still id="RetroGang-helmy" component={RetroGangSheet} defaultProps={{ who: "helmy" as const }} width={1080} height={1920} />
+    <Still id="RetroGang-clubby" component={RetroGangSheet} defaultProps={{ who: "clubby" as const }} width={1080} height={1920} />
+    <Still id="RetroGang-agenty" component={RetroGangSheet} defaultProps={{ who: "agenty" as const }} width={1080} height={1920} />
     <Still id="PuckySheet" component={PuckySheet} width={1080} height={1920} />
     <Still id="Sheet-zam" component={CastSheet} defaultProps={{ who: "zam" as const }} width={1080} height={1920} />
     <Still id="Sheet-biscuit" component={CastSheet} defaultProps={{ who: "biscuit" as const }} width={1080} height={1920} />

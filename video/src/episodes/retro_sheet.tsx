@@ -66,3 +66,46 @@ export const RetroSheet: React.FC<{ who: Who }> = ({ who }) => {
     </AbsoluteFill>
   );
 };
+
+// ---- v2: the ORIGINAL ZAM gang designs (mascots/Gang.tsx – Zam = ice machine on wheels, Agenty = clipboard …) in the retro look
+import { DRAW, Mood as GMood, Who as GWho } from "../mascots/Gang";
+const GCELLS: { label: string; mood: GMood; open?: number }[] = [
+  { label: "HAPPY", mood: "talk" }, { label: "LAUGH", mood: "bliss", open: 0.75 }, { label: "SHOCK", mood: "shock" },
+  { label: "SMUG", mood: "smug" }, { label: "ANGRY", mood: "angry" }, { label: "SAD", mood: "sad" },
+  { label: "DIZZY", mood: "dizzy" }, { label: "LOVE", mood: "love" }, { label: "STAR", mood: "starry" },
+  { label: "BORED", mood: "tired" }, { label: "WINK", mood: "wink" }, { label: "GIANT MOUTH", mood: "giant", open: 1 },
+];
+const GINFO: Record<GWho, { name: string; s: number; dy: number }> = {
+  pucky: { name: "PUCKY", s: 0.82, dy: 6 }, zam: { name: "ZAM", s: 0.8, dy: 6 }, biscuit: { name: "BISCUIT", s: 0.88, dy: 0 },
+  helmy: { name: "HELMY", s: 0.82, dy: -6 }, clubby: { name: "CLUBBY", s: 0.82, dy: 4 }, agenty: { name: "AGENTY", s: 0.68, dy: 6 },
+};
+export const RetroGangSheet: React.FC<{ who: GWho }> = ({ who }) => {
+  useKidFont();
+  const D = DRAW[who]; const I = GINFO[who];
+  const ink = "#2a2119";
+  return (
+    <AbsoluteFill style={{ background: "#0b0805" }}>
+      <RetroCtx.Provider value={true}>
+        <div style={{ position: "absolute", left: 24, top: 150, width: 1032, height: 1620, borderRadius: 60, background: "radial-gradient(ellipse at 50% 40%, #efe6d3, #cfc2a6)" }} />
+        <div style={{ position: "absolute", top: 205, width: 1080, textAlign: "center", fontFamily: KID_FONT, fontWeight: 700, color: ink }}>
+          <div style={{ fontSize: 120, letterSpacing: 4 }}>{I.name}</div>
+          <div style={{ fontSize: 44, letterSpacing: 3, marginTop: -4 }}>ALL THE FACES • ZAM</div>
+        </div>
+        <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+          <RetroDefs />
+          {GCELLS.map((c, i) => {
+            const col = i % 3, row = Math.floor(i / 3), x = 205 + col * 335, y = 560 + row * 330;
+            return <g key={i}>
+              <rect x={x - 150} y={y - 140} width={300} height={305} rx={30} fill="#e7dcc6" stroke={ink} strokeWidth={5} />
+              <g transform={`translate(${x},${y - 6 + I.dy}) scale(${I.s})`} filter="url(#retroInk)">
+                <D p={{ open: c.open ?? 0, blink: false, look: 0, arm: i % 2 ? 10 : -6, mood: c.mood, t: 1.3 + i * 0.4 }} />
+              </g>
+              <text x={x} y={y + 140} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={36} fill={ink}>{c.label}</text>
+            </g>;
+          })}
+        </svg>
+        <FilmOverlay seed={who.length + 3} />
+      </RetroCtx.Provider>
+    </AbsoluteFill>
+  );
+};

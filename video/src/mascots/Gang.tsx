@@ -6,9 +6,10 @@
 import React from "react";
 import { random, useCurrentFrame } from "remotion";
 import { P, onTwos } from "../presenter/kit";
+import { RetroCtx } from "../heads/Heads";
 
 export type Who = "zam" | "pucky" | "biscuit" | "helmy" | "clubby" | "agenty";
-export type Mood = "talk" | "wow" | "laugh" | "grumpy" | "smug" | "bliss" | "sleep" | "scared" | "dizzy" | "sweat" | "determined" | "sad" | "tired" | "starry" | "love" | "angry" | "shock" | "proud";
+export type Mood = "talk" | "wow" | "laugh" | "grumpy" | "smug" | "bliss" | "sleep" | "scared" | "dizzy" | "sweat" | "determined" | "sad" | "tired" | "starry" | "love" | "angry" | "shock" | "proud" | "wink" | "giant";
 export type Pose = { open: number; blink: boolean; look: number; arm: number; mood: Mood; shades?: boolean; baby?: boolean; lookY?: number; vis?: "A" | "E" | "O" | "M"; t?: number };
 
 export const GANG: Record<Who, { name: string; role: string; accent: string; voice: string }> = {
@@ -32,11 +33,31 @@ const Eyes: React.FC<{ y: number; gap?: number; r?: number; p: Pose; brow?: "ang
   const squint = m === "smug" || m === "proud" ? 0.45 : m === "angry" ? 0.35 : m === "grumpy" ? 0.3 : 0;
   const wide = m === "wow" || m === "shock" ? 1.25 : 1;
   const tt = p.t ?? 0;
+  const retro = React.useContext(RetroCtx);
   return (
   <>
     {p.baby && [-1, 1].map((sgn) => <ellipse key={`ck${sgn}`} cx={sgn * (gap + r * 0.9)} cy={y + r * 1.75} rx={r * 0.7} ry={r * 0.42} fill="#f9a8d4" opacity={0.85} />)}
     {[-gap, gap].map((x, i) => {
+      if (m === "wink" && i === 1) return <path key={x} d={`M${x - r} ${y + 4} Q${x} ${y - r * 1.3} ${x + r} ${y + 4}`} stroke={bc === "#fff" ? "#fff" : INK} strokeWidth={6} fill="none" strokeLinecap="round" />;
       const ry = p.blink ? 3 : r * 1.22 * wide;
+      if (retro && !p.blink && m !== "love") {
+        const pw = r * wide * (m === "wow" || m === "shock" ? 0.42 : 0.62), ph = ry * (m === "wow" || m === "shock" ? 0.5 : 0.78);
+        const px = x + p.look * 0.6, py = y + ry * 0.14;
+        return <g key={x}>
+          <defs><clipPath id={`rc${x}${y}${r}`}><ellipse cx={x} cy={y} rx={r * wide} ry={ry} /></clipPath></defs>
+          <ellipse cx={x} cy={y} rx={r * wide} ry={ry} fill="#fff" stroke={INK} strokeWidth={5} />
+          <g clipPath={`url(#rc${x}${y}${r})`}>
+            <ellipse cx={px} cy={py} rx={pw} ry={ph} fill="#111" />
+            <path d={`M${px} ${py - ph * 0.15} L${px + pw * 1.15} ${py - ph * 0.8} L${px + pw * 1.15} ${py - ph * 0.15} Z`} fill="#fff" />
+            {squint > 0 && <rect x={x - r * 1.4} y={y - ry - 2} width={r * 2.8} height={ry * 2 * squint} fill={INK} opacity={0.95} />}
+          </g>
+          {brow === "angry" && <path d={i === 0 ? `M${x - 20} ${y - 34 - (wide - 1) * 20} L${x + 16} ${y - 22}` : `M${x + 20} ${y - 34 - (wide - 1) * 20} L${x - 16} ${y - 22}`} stroke={bc} strokeWidth={8} strokeLinecap="round" />}
+          {brow === "up" && <path d={`M${x - 16} ${y - 36 - (wide - 1) * 30} Q${x} ${y - 48 - (wide - 1) * 30} ${x + 16} ${y - 36 - (wide - 1) * 30}`} stroke={bc} strokeWidth={6} fill="none" strokeLinecap="round" />}
+          {brow === "worried" && <path d={i === 0 ? `M${x - 18} ${y - 28} L${x + 16} ${y - 40}` : `M${x + 18} ${y - 28} L${x - 16} ${y - 40}`} stroke={bc} strokeWidth={7} strokeLinecap="round" />}
+          {brow === "raised" && (i === 1 ? <path d={`M${x - 16} ${y - 44} Q${x} ${y - 54} ${x + 16} ${y - 44}`} stroke={bc} strokeWidth={6} fill="none" strokeLinecap="round" /> : <path d={`M${x - 18} ${y - 26} L${x + 16} ${y - 28}`} stroke={bc} strokeWidth={7} strokeLinecap="round" />)}
+          {brow === "none" && <path d={`M${x - (i ? -1 : 1) * r * 0.5} ${y - ry - 2} l${(i ? 1 : -1) * 6} -12`} stroke={bc} strokeWidth={4} strokeLinecap="round" />}
+        </g>;
+      }
       return (
       <g key={x}>
         <defs><clipPath id={`ec${x}${y}${r}`}><ellipse cx={x} cy={y} rx={r * wide} ry={ry} /></clipPath></defs>
@@ -60,6 +81,27 @@ const Eyes: React.FC<{ y: number; gap?: number; r?: number; p: Pose; brow?: "ang
 
 /** D-shaped mouth that opens with speech; closed = smile/frown line. */
 const Mouth: React.FC<{ y: number; w: number; open: number; smile?: number; tooth?: boolean; fill?: string; vis?: "A" | "E" | "O" | "M"; mood?: Mood }> = ({ y, w, open, smile = 1, tooth, fill = "#7f1d1d", vis = "A", mood }) => {
+  const retro = React.useContext(RetroCtx);
+  if (retro) {
+    if (mood === "giant" || open >= 0.12) {
+      const g = mood === "giant" ? 1.4 : 1, ww = w * g * 1.05, dd = (6 + Math.max(open, 0.6) * 34) * g;
+      const sh = `M${-ww} ${y} Q0 ${y + 6} ${ww} ${y} Q${ww * 0.85} ${y + dd * 1.5} 0 ${y + dd * 1.55} Q${-ww * 0.85} ${y + dd * 1.5} ${-ww} ${y} Z`;
+      const id = `grm${Math.round(y)}${Math.round(w)}`; const n = mood === "giant" ? 6 : 4;
+      return <g><path d={sh} fill="#1a1414" /><clipPath id={id}><path d={sh} /></clipPath>
+        <g clipPath={`url(#${id})`}>
+          <ellipse cx={0} cy={y + dd * 1.4} rx={ww * 0.5} ry={dd * 0.35} fill="#8a8079" stroke={INK} strokeWidth={3} />
+          <rect x={-ww} y={y - 4} width={ww * 2} height={dd * 0.42} fill="#fff" />
+          {mood === "giant" && <rect x={-ww} y={y + dd * 1.12} width={ww * 2} height={dd * 0.5} fill="#fff" />}
+          <path d={Array.from({ length: n }, (_, i) => { const k = ((i + 1) / (n + 1) - 0.5) * 2 * ww; return `M${k} ${y - 4} L${k} ${y + dd * 0.42}` + (mood === "giant" ? ` M${k} ${y + dd * 1.12} L${k} ${y + dd * 1.7}` : ""); }).join(" ")} stroke={INK} strokeWidth={3} />
+        </g><path d={sh} fill="none" stroke={INK} strokeWidth={5} strokeLinejoin="round" /></g>;
+    }
+    if (mood === "love" || mood === "dizzy") return <text x={0} y={y + 22} textAnchor="middle" fontFamily="Georgia, serif" fontWeight={700} fontSize={Math.max(30, w * 1.1)} fill={INK}>3</text>;
+    if (mood === "angry" || mood === "grumpy") { const ww = w * 1.5, hh = Math.max(16, w * 0.55); return <g><rect x={-ww / 2} y={y - 2} width={ww} height={hh} rx={hh * 0.45} fill="#fff" stroke={INK} strokeWidth={4} /><path d={`M${-ww / 2} ${y - 2 + hh / 2} H${ww / 2} ${[-0.25, 0, 0.25].map((k) => `M${ww * k} ${y - 2} V${y - 2 + hh}`).join(" ")}`} stroke={INK} strokeWidth={3} /></g>; }
+    if (mood === "talk" || mood === "laugh") { const ww = w * 1.15, hh = Math.max(18, w * 0.6);
+      return <g><path d={`M${-ww} ${y - 2} Q0 ${y + 6} ${ww} ${y - 2} Q${ww * 0.8} ${y + hh} 0 ${y + hh} Q${-ww * 0.8} ${y + hh} ${-ww} ${y - 2} Z`} fill="#fff" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+        <path d={`M${-ww * 0.9} ${y + hh * 0.42} Q0 ${y + hh * 0.55} ${ww * 0.9} ${y + hh * 0.42} ${[-0.55, -0.2, 0.2, 0.55].map((k) => `M${ww * k} ${y} V${y + hh * 0.92}`).join(" ")}`} fill="none" stroke={INK} strokeWidth={3} /></g>; }
+    if (mood === "wink") return <path d={`M${-w} ${y + 4} Q${w * 0.2} ${y + 14} ${w} ${y - 10}`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  }
   if (open < 0.12) {
     if (mood === "laugh" || mood === "love" || mood === "proud") return <g><path d={`M${-w * 1.1} ${y - 2} Q0 ${y + 26 * Math.max(1, smile)} ${w * 1.1} ${y - 2} Q0 ${y + 10} ${-w * 1.1} ${y - 2} Z`} fill={fill} stroke={INK} strokeWidth={5} strokeLinejoin="round" />{tooth && <rect x={-8} y={y + 1} width={11} height={10} fill="#fff" stroke={INK} strokeWidth={2} />}</g>;
     if (mood === "angry" || mood === "grumpy") return <path d={`M${-w} ${y + 8} Q0 ${y - 12} ${w} ${y + 8}`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />;
@@ -137,6 +179,8 @@ const FaceEyes: React.FC<{ p: Pose; y?: number; line?: string; lid?: string }> =
 };
 const PuckyMouth: React.FC<{ p: Pose }> = ({ p }) => {
   const m = p.mood;
+  const retro = React.useContext(RetroCtx);
+  if (retro && p.open < 0.12 && (m === "dizzy" || m === "bliss")) return <Mouth y={26} w={40} open={0} mood={m === "dizzy" ? "dizzy" : "talk"} />;
   if (p.open < 0.12) {
     if (m === "sleep") return <ellipse cx={0} cy={32} rx={8} ry={6} fill="#7f1d1d" stroke={INK} strokeWidth={3} />;
     if (m === "scared") return <ellipse cx={0} cy={34} rx={12} ry={14} fill="#7f1d1d" stroke={INK} strokeWidth={4} />;
@@ -233,7 +277,7 @@ const Agenty: React.FC<{ p: Pose }> = ({ p }) => (
   </g>
 );
 
-const DRAW: Record<Who, React.FC<{ p: Pose }>> = { zam: Zam, pucky: Pucky, biscuit: Biscuit, helmy: Helmy, clubby: Clubby, agenty: Agenty };
+export const DRAW: Record<Who, React.FC<{ p: Pose }>> = { zam: Zam, pucky: Pucky, biscuit: Biscuit, helmy: Helmy, clubby: Clubby, agenty: Agenty };
 
 /** 0..1 mouth opening from word timings (syllable-ish flapping inside each word). */
 export const mouthOpen = (words: { start: number; end: number; word: string }[], t: number) => {
