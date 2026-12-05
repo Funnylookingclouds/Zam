@@ -28,6 +28,7 @@ import { HeadsCupDayNeon, HEADS_CUPDAY_NEON_FRAMES } from "./episodes/heads_cupd
 import { HeadsCupDayDog, HEADS_CUPDOG_FRAMES } from "./episodes/heads_cupday_dog";
 import { CastSheet, PuckySheet } from "./episodes/pucky_sheet";
 import { RetroGangSheet, RetroSheet } from "./episodes/retro_sheet";
+import { RetroTinyCup, RETRO_TINYCUP_FRAMES } from "./episodes/retro_tinycup";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
 import { HockeyLife01, HL01_FRAMES } from "./episodes/hockey_life_01";
 import { HockeyLifeRef, HLREF_FRAMES } from "./episodes/hockey_life_ref";
@@ -126,6 +127,7 @@ export const Root: React.FC = () => (
     <Composition id="HeadsFrozen" component={HeadsFrozen} durationInFrames={HEADS_FROZEN_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDay" component={HeadsCupDay} durationInFrames={HEADS_CUPDAY_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDayNeon" component={HeadsCupDayNeon} durationInFrames={HEADS_CUPDAY_NEON_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="RetroTinyCup" component={RetroTinyCup} durationInFrames={RETRO_TINYCUP_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDayDog" component={HeadsCupDayDog} durationInFrames={HEADS_CUPDOG_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HeadsSheet" component={HeadsSheet} width={1080} height={1920} />
     <Still id="Retro-pucky" component={RetroSheet} defaultProps={{ who: "pucky" as const }} width={1080} height={1920} />

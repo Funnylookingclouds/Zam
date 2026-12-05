@@ -1,0 +1,16 @@
+{
+ "id": "retro-tinycup",
+ "gap": 0.2,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1}
+ },
+ "keywords": ["1892", "tiny", "cereal-bowl", "fit"],
+ "segments": [
+  {"id": "p_tiny", "text": "In 1892, the Stanley Cup was tiny!", "tts": "In eighteen ninety-two, the Stanley Cup was tiny!"},
+  {"id": "z_how", "text": "How tiny?"},
+  {"id": "b_bowl", "text": "Cereal-bowl tiny.", "tts": "Cereal bowl tiny."},
+  {"id": "p_fit", "text": "I still fit!", "display": "…I still fit!", "pause_before": 0.3}
+ ]
+}

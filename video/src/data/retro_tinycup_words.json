@@ -1,0 +1,114 @@
+[
+ {
+  "word": "in",
+  "display": "In",
+  "start": 0.0,
+  "end": 0.25,
+  "segment": "p_tiny",
+  "keyword": false
+ },
+ {
+  "word": "1892",
+  "display": "1892,",
+  "start": 0.28,
+  "end": 0.88,
+  "segment": "p_tiny",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 0.91,
+  "end": 1.23,
+  "segment": "p_tiny",
+  "keyword": false
+ },
+ {
+  "word": "stanley",
+  "display": "Stanley",
+  "start": 1.26,
+  "end": 1.861,
+  "segment": "p_tiny",
+  "keyword": false
+ },
+ {
+  "word": "cup",
+  "display": "Cup",
+  "start": 1.891,
+  "end": 2.211,
+  "segment": "p_tiny",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 2.241,
+  "end": 2.561,
+  "segment": "p_tiny",
+  "keyword": false
+ },
+ {
+  "word": "tiny",
+  "display": "tiny!",
+  "start": 2.591,
+  "end": 3.191,
+  "segment": "p_tiny",
+  "keyword": true
+ },
+ {
+  "word": "how",
+  "display": "How",
+  "start": 3.421,
+  "end": 3.685,
+  "segment": "z_how",
+  "keyword": false
+ },
+ {
+  "word": "tiny",
+  "display": "tiny?",
+  "start": 3.715,
+  "end": 4.214,
+  "segment": "z_how",
+  "keyword": true
+ },
+ {
+  "word": "cerealbowl",
+  "display": "Cereal-bowl",
+  "start": 4.444,
+  "end": 5.14,
+  "segment": "b_bowl",
+  "keyword": false
+ },
+ {
+  "word": "tiny",
+  "display": "tiny.",
+  "start": 5.17,
+  "end": 5.684,
+  "segment": "b_bowl",
+  "keyword": true
+ },
+ {
+  "word": "i",
+  "display": "\u2026I",
+  "start": 6.214,
+  "end": 6.308,
+  "segment": "p_fit",
+  "keyword": false
+ },
+ {
+  "word": "still",
+  "display": "still",
+  "start": 6.338,
+  "end": 6.595,
+  "segment": "p_fit",
+  "keyword": false
+ },
+ {
+  "word": "fit",
+  "display": "fit!",
+  "start": 6.625,
+  "end": 6.924,
+  "segment": "p_fit",
+  "keyword": true
+ }
+]
