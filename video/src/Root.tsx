@@ -31,6 +31,7 @@ import { RetroGangSheet, RetroSheet } from "./episodes/retro_sheet";
 import { RetroTinyCup, RETRO_TINYCUP_FRAMES } from "./episodes/retro_tinycup";
 import { RetroPuckyDay, RETRO_PUCKYDAY_FRAMES } from "./episodes/retro_puckyday";
 import { RetroZamNight, RETRO_ZAMNIGHT_FRAMES } from "./episodes/retro_zamnight";
+import { RetroPuckyBounce, RETRO_PUCKY_BOUNCE_FRAMES } from "./episodes/retro_pucky_bounce";
 import { HeadsPetRock, HEADS_PETROCK_FRAMES } from "./episodes/heads_petrock";
 import { HeadsPetRockRetro, HEADS_PETROCK_RETRO_FRAMES } from "./episodes/heads_petrock_retro";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
@@ -133,6 +134,7 @@ export const Root: React.FC = () => (
     <Composition id="HeadsCupDayNeon" component={HeadsCupDayNeon} durationInFrames={HEADS_CUPDAY_NEON_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroPuckyDay" component={RetroPuckyDay} durationInFrames={RETRO_PUCKYDAY_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroZamNight" component={RetroZamNight} durationInFrames={RETRO_ZAMNIGHT_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="RetroPuckyBounce" component={RetroPuckyBounce} durationInFrames={RETRO_PUCKY_BOUNCE_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsPetRock" component={HeadsPetRock} durationInFrames={HEADS_PETROCK_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsPetRockRetro" component={HeadsPetRockRetro} durationInFrames={HEADS_PETROCK_RETRO_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroTinyCup" component={RetroTinyCup} durationInFrames={RETRO_TINYCUP_FRAMES} fps={60} width={1080} height={1920} />

@@ -1,0 +1,154 @@
+[
+ {
+  "word": "boing",
+  "display": "Boing!",
+  "start": 0.0,
+  "end": 0.41,
+  "segment": "p_boing",
+  "keyword": true
+ },
+ {
+  "word": "boing",
+  "display": "Boing!",
+  "start": 0.74,
+  "end": 1.151,
+  "segment": "p_boing2",
+  "keyword": true
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 1.481,
+  "end": 1.594,
+  "segment": "p_watch",
+  "keyword": false
+ },
+ {
+  "word": "pucky",
+  "display": "Pucky,",
+  "start": 1.624,
+  "end": 1.953,
+  "segment": "p_watch",
+  "keyword": true
+ },
+ {
+  "word": "watch",
+  "display": "watch",
+  "start": 1.983,
+  "end": 2.204,
+  "segment": "p_watch",
+  "keyword": false
+ },
+ {
+  "word": "me",
+  "display": "me",
+  "start": 2.234,
+  "end": 2.347,
+  "segment": "p_watch",
+  "keyword": false
+ },
+ {
+  "word": "bounce",
+  "display": "bounce!",
+  "start": 2.377,
+  "end": 2.742,
+  "segment": "p_watch",
+  "keyword": true
+ },
+ {
+  "word": "real",
+  "display": "Real",
+  "start": 3.072,
+  "end": 3.338,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "pucks",
+  "display": "pucks",
+  "start": 3.368,
+  "end": 3.684,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "get",
+  "display": "get",
+  "start": 3.714,
+  "end": 3.931,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "frozen",
+  "display": "frozen.",
+  "start": 3.961,
+  "end": 4.475,
+  "segment": "c_frozen",
+  "keyword": true
+ },
+ {
+  "word": "so",
+  "display": "So",
+  "start": 4.505,
+  "end": 4.673,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 4.703,
+  "end": 4.969,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "don't",
+  "display": "DON'T",
+  "start": 4.999,
+  "end": 5.266,
+  "segment": "c_frozen",
+  "keyword": true
+ },
+ {
+  "word": "bounce",
+  "display": "bounce.",
+  "start": 5.296,
+  "end": 5.809,
+  "segment": "c_frozen",
+  "keyword": true
+ },
+ {
+  "word": "frozen",
+  "display": "Frozen?",
+  "start": 6.139,
+  "end": 6.672,
+  "segment": "p_frozen",
+  "keyword": true
+ },
+ {
+  "word": "i'm",
+  "display": "\u2026I'm",
+  "start": 7.002,
+  "end": 7.136,
+  "segment": "p_cool",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 7.166,
+  "end": 7.383,
+  "segment": "p_cool",
+  "keyword": false
+ },
+ {
+  "word": "cool",
+  "display": "COOL.",
+  "start": 7.413,
+  "end": 7.752,
+  "segment": "p_cool",
+  "keyword": true
+ }
+]

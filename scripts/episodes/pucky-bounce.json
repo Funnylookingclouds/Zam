@@ -1,0 +1,52 @@
+{
+ "id": "pucky-bounce",
+ "gap": 0.3,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  }
+ },
+ "keywords": [
+  "boing",
+  "pucky",
+  "bounce",
+  "frozen",
+  "don't",
+  "cool"
+ ],
+ "segments": [
+  {
+   "id": "p_boing",
+   "text": "Boing!"
+  },
+  {
+   "id": "p_boing2",
+   "text": "Boing!"
+  },
+  {
+   "id": "p_watch",
+   "text": "I'm Pucky, watch me bounce!"
+  },
+  {
+   "id": "c_frozen",
+   "text": "Real pucks get frozen. So they don't bounce.",
+   "display": "Real pucks get frozen. So they DON'T bounce."
+  },
+  {
+   "id": "p_frozen",
+   "text": "Frozen?"
+  },
+  {
+   "id": "p_cool",
+   "text": "I'm just cool.",
+   "display": "\u2026I'm just COOL."
+  }
+ ]
+}
