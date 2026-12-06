@@ -39,6 +39,8 @@ import { RetroPuckyMade, RETRO_PUCKY_MADE_FRAMES } from "./episodes/retro_pucky_
 import { PilotCupStyles, PILOT_CUP_STYLES_FRAMES } from "./episodes/pilot_cup_styles";
 import { PilotCupStyles2, PILOT_CUP_STYLES2_FRAMES } from "./episodes/pilot_cup_styles2";
 import { CupEp0, CUP_EP0_FRAMES } from "./episodes/cup/ep0";
+import { CupEp5, CUP_EP5_FRAMES } from "./episodes/cup/ep5";
+import { CupEp4, CUP_EP4_FRAMES } from "./episodes/cup/ep4";
 import { CupEp3, CUP_EP3_FRAMES } from "./episodes/cup/ep3";
 import { CupEp2, CUP_EP2_FRAMES } from "./episodes/cup/ep2";
 import { CupEp1, CUP_EP1_FRAMES } from "./episodes/cup/ep1";
@@ -152,6 +154,8 @@ export const Root: React.FC = () => (
     <Composition id="PilotCupStyles" component={PilotCupStyles} durationInFrames={PILOT_CUP_STYLES_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles2" component={PilotCupStyles2} durationInFrames={PILOT_CUP_STYLES2_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp0" component={CupEp0} durationInFrames={CUP_EP0_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="CupEp5" component={CupEp5} durationInFrames={CUP_EP5_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="CupEp4" component={CupEp4} durationInFrames={CUP_EP4_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp3" component={CupEp3} durationInFrames={CUP_EP3_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp2" component={CupEp2} durationInFrames={CUP_EP2_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp1" component={CupEp1} durationInFrames={CUP_EP1_FRAMES} fps={60} width={1080} height={1920} />
