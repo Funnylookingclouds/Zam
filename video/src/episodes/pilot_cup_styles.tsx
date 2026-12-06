@@ -42,18 +42,18 @@ const STYLE_NAME: Record<St, string> = { arena: "", scratch: "SCRATCH FILM", eng
 
 // ---------------- shared bits ----------------
 type Cast = { who: Who; x: number; y: number; s?: number; mood?: Mood; flip?: boolean; rot?: number; hop?: number };
-const Big: React.FC<{ x: number; y: number; text: string; size: number; fill: string; stroke?: string; rot?: number; sc?: number; sw?: number; font?: string; ls?: number }> = ({ x, y, text, size, fill, stroke = INK, rot = 0, sc = 1, sw = 14, font = KID_FONT, ls = 0 }) => (
+export const Big: React.FC<{ x: number; y: number; text: string; size: number; fill: string; stroke?: string; rot?: number; sc?: number; sw?: number; font?: string; ls?: number }> = ({ x, y, text, size, fill, stroke = INK, rot = 0, sc = 1, sw = 14, font = KID_FONT, ls = 0 }) => (
   <text x={0} y={0} textAnchor="middle" fontFamily={font} fontWeight={700} fontSize={size} fill={fill} stroke={stroke} strokeWidth={sw} paintOrder="stroke" letterSpacing={ls} transform={`translate(${x},${y}) rotate(${rot}) scale(${sc})`}>{text}</text>
 );
-const pop = (age: number, b = 2.2) => (age < 0 ? 0 : ease(age / 0.2, b));
-const Burst: React.FC<{ x: number; y: number; r: number; fill: string; n?: number; rot?: number }> = ({ x, y, r, fill, n = 14, rot = 0 }) => (
+export const pop = (age: number, b = 2.2) => (age < 0 ? 0 : ease(age / 0.2, b));
+export const Burst: React.FC<{ x: number; y: number; r: number; fill: string; n?: number; rot?: number }> = ({ x, y, r, fill, n = 14, rot = 0 }) => (
   <path transform={`translate(${x},${y}) rotate(${rot})`} fill={fill} stroke={INK} strokeWidth={10} strokeLinejoin="round"
     d={Array.from({ length: n * 2 }).map((_, i) => { const a = (i / (n * 2)) * Math.PI * 2, rr = i % 2 ? r * 0.62 : r * (0.95 + rnd(i) * 0.1); return `${i ? "L" : "M"}${Math.cos(a) * rr} ${Math.sin(a) * rr * 0.8}`; }).join(" ") + "Z"} />
 );
 
 // ---------------- 3D effects ----------------
 /** time-portal tunnel: rings rushing toward the camera in perspective + star streaks. k = strength 0..1 */
-const Vortex: React.FC<{ t: number; k: number }> = ({ t, k }) => {
+export const Vortex: React.FC<{ t: number; k: number }> = ({ t, k }) => {
   const C = ["#ff3fa4", "#3ad7ff", "#ffd23f", "#7cdc5a", "#b26bff"];
   return <g opacity={Math.min(1, k * 1.4)}>
     <rect width={1080} height={1920} fill="#0a0420" opacity={k * 0.85} />
@@ -68,11 +68,11 @@ const Vortex: React.FC<{ t: number; k: number }> = ({ t, k }) => {
   </g>;
 };
 /** foreground depth bokeh (moves faster than the set = parallax) */
-const Bokeh: React.FC<{ t: number; seed: number; c: string[] }> = ({ t, seed, c }) => <g>
+export const Bokeh: React.FC<{ t: number; seed: number; c: string[] }> = ({ t, seed, c }) => <g>
   {Array.from({ length: 9 }).map((_, i) => { const x = ((rnd(i + seed) * 1400 + t * (80 + rnd(i) * 160)) % 1400) - 160, y = 300 + rnd(i * 3 + seed) * 1300, r = 30 + rnd(i * 5) * 70; return <circle key={i} cx={x} cy={y} r={r} fill={c[i % c.length]} opacity={0.18} />; })}
 </g>;
 /** extruded 3D type */
-const Extrude: React.FC<{ x: number; y: number; text: string; size: number; fill: string; side: string; depth?: number; ang?: number; sc?: number }> = ({ x, y, text, size, fill, side, depth = 14, ang = 0, sc = 1 }) => {
+export const Extrude: React.FC<{ x: number; y: number; text: string; size: number; fill: string; side: string; depth?: number; ang?: number; sc?: number }> = ({ x, y, text, size, fill, side, depth = 14, ang = 0, sc = 1 }) => {
   const dx = Math.cos(ang) * 1.0, dy = 1.2;
   return <g transform={`translate(${x},${y}) scale(${sc})`}>
     {Array.from({ length: depth }).map((_, i) => <text key={i} x={(depth - i) * dx} y={(depth - i) * dy} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={size} fill={side} stroke={side} strokeWidth={14}>{text}</text>)}
@@ -80,13 +80,13 @@ const Extrude: React.FC<{ x: number; y: number; text: string; size: number; fill
   </g>;
 };
 /** 3D-spin glints over the (symmetric) Cup: highlights orbit around the tiers */
-const SpinCup: React.FC<{ t: number; spin: number }> = ({ t, spin }) => <g>
+export const SpinCup: React.FC<{ t: number; spin: number }> = ({ t, spin }) => <g>
   <Cup t={t} />
   {[[-400, 110], [-245, 60], [-200, 120], [-154, 104], [-108, 96], [-62, 88]].map(([y, w], i) => [0, 2.1, 4.2].map((ph, k) => { const a = spin + ph + i * 0.3, c = Math.cos(a); return c > 0.1 ? <rect key={`${i}-${k}`} x={Math.sin(a) * w - 5} y={y - 18} width={10 + c * 8} height={36} rx={5} fill="#fff" opacity={c * 0.85} /> : null; }))}
 </g>;
 
 // ---------------- sets ----------------
-const NeonArena: React.FC<{ t: number; spot: number }> = ({ t, spot }) => <g>
+export const NeonArena: React.FC<{ t: number; spot: number }> = ({ t, spot }) => <g>
   <defs>
     <linearGradient id="naSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#120a2e" /><stop offset="0.6" stopColor="#2a1258" /><stop offset="1" stopColor="#0b0620" /></linearGradient>
     <radialGradient id="naSpot" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#fff6c8" stopOpacity={0.55} /><stop offset="1" stopColor="#fff6c8" stopOpacity={0} /></radialGradient>
@@ -100,7 +100,7 @@ const NeonArena: React.FC<{ t: number; spot: number }> = ({ t, spot }) => <g>
   <path d={`M${spot - 80} 0 L${spot - 420} 1420 L${spot + 420} 1420 L${spot + 80} 0 Z`} fill="#fff6c8" opacity={0.08} />
 </g>;
 // cross-section pool tank (arena cold open)
-const PoolTank: React.FC<{ t: number; sink: number }> = ({ t, sink }) => <g>
+export const PoolTank: React.FC<{ t: number; sink: number }> = ({ t, sink }) => <g>
   <rect x={100} y={1180} width={880} height={360} rx={30} fill="#1f8fe0" stroke={INK} strokeWidth={10} />
   <rect x={110} y={1190} width={860} height={50} fill="#7fd0ff" opacity={0.6} />
   {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M${140 + i * 140} ${1215 + Math.sin(t * 5 + i) * 6} q35 -14 70 0`} stroke="#fff" strokeWidth={6} fill="none" opacity={0.7} />)}
