@@ -35,6 +35,7 @@ import { RetroPuckyBounce, RETRO_PUCKY_BOUNCE_FRAMES } from "./episodes/retro_pu
 import { RetroPuckySlapShot, RETRO_PUCKY_SLAPSHOT_FRAMES } from "./episodes/retro_pucky_slapshot";
 import { RetroPuckyIron, RETRO_PUCKY_IRON_FRAMES } from "./episodes/retro_pucky_iron";
 import { RetroZamDrift, RETRO_ZAM_DRIFT_FRAMES } from "./episodes/retro_zam_drift";
+import { RetroPuckyMade, RETRO_PUCKY_MADE_FRAMES } from "./episodes/retro_pucky_made";
 import { HeadsPetRock, HEADS_PETROCK_FRAMES } from "./episodes/heads_petrock";
 import { HeadsPetRockRetro, HEADS_PETROCK_RETRO_FRAMES } from "./episodes/heads_petrock_retro";
 import { PuckyCam360 } from "./hl3d/PuckyCam360";
@@ -141,6 +142,7 @@ export const Root: React.FC = () => (
     <Composition id="RetroPuckySlapShot" component={RetroPuckySlapShot} durationInFrames={RETRO_PUCKY_SLAPSHOT_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroPuckyIron" component={RetroPuckyIron} durationInFrames={RETRO_PUCKY_IRON_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroZamDrift" component={RetroZamDrift} durationInFrames={RETRO_ZAM_DRIFT_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="RetroPuckyMade" component={RetroPuckyMade} durationInFrames={RETRO_PUCKY_MADE_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsPetRock" component={HeadsPetRock} durationInFrames={HEADS_PETROCK_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsPetRockRetro" component={HeadsPetRockRetro} durationInFrames={HEADS_PETROCK_RETRO_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroTinyCup" component={RetroTinyCup} durationInFrames={RETRO_TINYCUP_FRAMES} fps={60} width={1080} height={1920} />

@@ -1,0 +1,18 @@
+{
+ "id": "pucky-made",
+ "gap": 0.3,
+ "cast": {
+  "c": {"voice": "am_santa", "speed": 1.08, "pitch": -1},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4}
+ },
+ "keywords": ["rubber", "coal", "dust", "hot", "mold", "done", "logo", "official", "slap-shot", "best", "day", "ever"],
+ "segments": [
+  {"id": "c_step1", "text": "Step one: rubber, plus black coal dust!", "display": "Step one: rubber… plus black coal dust!"},
+  {"id": "c_step2", "text": "Step two: squish it in a hot mold!", "display": "Step two: squish it in a HOT mold!"},
+  {"id": "p_done", "text": "Am I... done?", "display": "Am I… done?"},
+  {"id": "c_step3", "text": "Not yet. Step three: the logo!", "display": "Not yet. Step three: the LOGO!"},
+  {"id": "p_official", "text": "I'm official!", "display": "I'm OFFICIAL!"},
+  {"id": "c_great", "text": "Great. Now you get slap shot.", "display": "Great. Now you get slap-shot."},
+  {"id": "p_best", "text": "Best. Day. Ever!", "display": "BEST. DAY. EVER!"}
+ ]
+}

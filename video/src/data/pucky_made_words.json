@@ -1,0 +1,274 @@
+[
+ {
+  "word": "step",
+  "display": "Step",
+  "start": 0.0,
+  "end": 0.318,
+  "segment": "c_step1",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one:",
+  "start": 0.348,
+  "end": 0.608,
+  "segment": "c_step1",
+  "keyword": false
+ },
+ {
+  "word": "rubber",
+  "display": "rubber\u2026",
+  "start": 0.638,
+  "end": 1.071,
+  "segment": "c_step1",
+  "keyword": true
+ },
+ {
+  "word": "plus",
+  "display": "plus",
+  "start": 1.101,
+  "end": 1.419,
+  "segment": "c_step1",
+  "keyword": false
+ },
+ {
+  "word": "black",
+  "display": "black",
+  "start": 1.449,
+  "end": 1.825,
+  "segment": "c_step1",
+  "keyword": false
+ },
+ {
+  "word": "coal",
+  "display": "coal",
+  "start": 1.855,
+  "end": 2.173,
+  "segment": "c_step1",
+  "keyword": true
+ },
+ {
+  "word": "dust",
+  "display": "dust!",
+  "start": 2.203,
+  "end": 2.695,
+  "segment": "c_step1",
+  "keyword": true
+ },
+ {
+  "word": "step",
+  "display": "Step",
+  "start": 3.025,
+  "end": 3.303,
+  "segment": "c_step2",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two:",
+  "start": 3.333,
+  "end": 3.56,
+  "segment": "c_step2",
+  "keyword": false
+ },
+ {
+  "word": "squish",
+  "display": "squish",
+  "start": 3.59,
+  "end": 3.971,
+  "segment": "c_step2",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 4.001,
+  "end": 4.176,
+  "segment": "c_step2",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 4.206,
+  "end": 4.382,
+  "segment": "c_step2",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 4.412,
+  "end": 4.536,
+  "segment": "c_step2",
+  "keyword": false
+ },
+ {
+  "word": "hot",
+  "display": "HOT",
+  "start": 4.566,
+  "end": 4.793,
+  "segment": "c_step2",
+  "keyword": true
+ },
+ {
+  "word": "mold",
+  "display": "mold!",
+  "start": 4.823,
+  "end": 5.255,
+  "segment": "c_step2",
+  "keyword": true
+ },
+ {
+  "word": "am",
+  "display": "Am",
+  "start": 5.585,
+  "end": 5.739,
+  "segment": "p_done",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I\u2026",
+  "start": 5.769,
+  "end": 5.877,
+  "segment": "p_done",
+  "keyword": false
+ },
+ {
+  "word": "done",
+  "display": "done?",
+  "start": 5.907,
+  "end": 6.292,
+  "segment": "p_done",
+  "keyword": true
+ },
+ {
+  "word": "not",
+  "display": "Not",
+  "start": 6.622,
+  "end": 6.863,
+  "segment": "c_step3",
+  "keyword": false
+ },
+ {
+  "word": "yet",
+  "display": "yet.",
+  "start": 6.893,
+  "end": 7.298,
+  "segment": "c_step3",
+  "keyword": false
+ },
+ {
+  "word": "step",
+  "display": "Step",
+  "start": 7.328,
+  "end": 7.623,
+  "segment": "c_step3",
+  "keyword": false
+ },
+ {
+  "word": "three",
+  "display": "three:",
+  "start": 7.653,
+  "end": 8.004,
+  "segment": "c_step3",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 8.034,
+  "end": 8.275,
+  "segment": "c_step3",
+  "keyword": false
+ },
+ {
+  "word": "logo",
+  "display": "LOGO!",
+  "start": 8.305,
+  "end": 8.764,
+  "segment": "c_step3",
+  "keyword": true
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 9.094,
+  "end": 9.229,
+  "segment": "p_official",
+  "keyword": false
+ },
+ {
+  "word": "official",
+  "display": "OFFICIAL!",
+  "start": 9.259,
+  "end": 9.766,
+  "segment": "p_official",
+  "keyword": true
+ },
+ {
+  "word": "great",
+  "display": "Great.",
+  "start": 10.096,
+  "end": 10.569,
+  "segment": "c_great",
+  "keyword": false
+ },
+ {
+  "word": "now",
+  "display": "Now",
+  "start": 10.599,
+  "end": 10.82,
+  "segment": "c_great",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 10.85,
+  "end": 11.071,
+  "segment": "c_great",
+  "keyword": false
+ },
+ {
+  "word": "get",
+  "display": "get",
+  "start": 11.101,
+  "end": 11.322,
+  "segment": "c_great",
+  "keyword": false
+ },
+ {
+  "word": "slapshot",
+  "display": "slap-shot.",
+  "start": 11.352,
+  "end": 11.975,
+  "segment": "c_great",
+  "keyword": false
+ },
+ {
+  "word": "best",
+  "display": "BEST.",
+  "start": 12.305,
+  "end": 12.575,
+  "segment": "p_best",
+  "keyword": true
+ },
+ {
+  "word": "day",
+  "display": "DAY.",
+  "start": 12.605,
+  "end": 12.841,
+  "segment": "p_best",
+  "keyword": true
+ },
+ {
+  "word": "ever",
+  "display": "EVER!",
+  "start": 12.871,
+  "end": 13.141,
+  "segment": "p_best",
+  "keyword": true
+ }
+]
