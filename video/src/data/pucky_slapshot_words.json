@@ -1,0 +1,146 @@
+[
+ {
+  "word": "there's",
+  "display": "There's",
+  "start": 0.0,
+  "end": 0.351,
+  "segment": "c_real",
+  "keyword": false
+ },
+ {
+  "word": "nothing",
+  "display": "nothing",
+  "start": 0.381,
+  "end": 0.78,
+  "segment": "c_real",
+  "keyword": false
+ },
+ {
+  "word": "like",
+  "display": "like",
+  "start": 0.81,
+  "end": 1.065,
+  "segment": "c_real",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.095,
+  "end": 1.208,
+  "segment": "c_real",
+  "keyword": false
+ },
+ {
+  "word": "real",
+  "display": "real",
+  "start": 1.238,
+  "end": 1.494,
+  "segment": "c_real",
+  "keyword": true
+ },
+ {
+  "word": "slap",
+  "display": "slap",
+  "start": 1.524,
+  "end": 1.78,
+  "segment": "c_real",
+  "keyword": true
+ },
+ {
+  "word": "shot",
+  "display": "shot!",
+  "start": 1.81,
+  "end": 2.209,
+  "segment": "c_real",
+  "keyword": true
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 2.538,
+  "end": 2.656,
+  "segment": "c_love",
+  "keyword": false
+ },
+ {
+  "word": "love",
+  "display": "LOVE",
+  "start": 2.686,
+  "end": 2.952,
+  "segment": "c_love",
+  "keyword": true
+ },
+ {
+  "word": "slap",
+  "display": "slap",
+  "start": 2.982,
+  "end": 3.248,
+  "segment": "c_love",
+  "keyword": true
+ },
+ {
+  "word": "shots",
+  "display": "shots!",
+  "start": 3.278,
+  "end": 3.741,
+  "segment": "c_love",
+  "keyword": true
+ },
+ {
+  "word": "me",
+  "display": "Me",
+  "start": 4.071,
+  "end": 4.173,
+  "segment": "p_do",
+  "keyword": false
+ },
+ {
+  "word": "too",
+  "display": "too!",
+  "start": 4.203,
+  "end": 4.437,
+  "segment": "p_do",
+  "keyword": false
+ },
+ {
+  "word": "do",
+  "display": "Do",
+  "start": 4.467,
+  "end": 4.569,
+  "segment": "p_do",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it!",
+  "start": 4.599,
+  "end": 4.8,
+  "segment": "p_do",
+  "keyword": false
+ },
+ {
+  "word": "wheeeee",
+  "display": "WHEEEEE!",
+  "start": 5.13,
+  "end": 5.642,
+  "segment": "p_whee",
+  "keyword": true
+ },
+ {
+  "word": "again",
+  "display": "Again!",
+  "start": 5.972,
+  "end": 6.314,
+  "segment": "p_again",
+  "keyword": true
+ },
+ {
+  "word": "again",
+  "display": "AGAIN!",
+  "start": 6.344,
+  "end": 6.686,
+  "segment": "p_again",
+  "keyword": true
+ }
+]

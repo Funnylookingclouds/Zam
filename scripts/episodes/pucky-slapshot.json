@@ -1,0 +1,16 @@
+{
+ "id": "pucky-slapshot",
+ "gap": 0.3,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1}
+ },
+ "keywords": ["real", "slap", "shot", "love", "shots", "do", "again", "wheeeee"],
+ "segments": [
+  {"id": "c_real", "text": "There's nothing like a real slap shot!"},
+  {"id": "c_love", "text": "I love slap shots!", "display": "I LOVE slap shots!"},
+  {"id": "p_do", "text": "Me too! Do it!"},
+  {"id": "p_whee", "text": "Wheeeeeee!", "display": "WHEEEEE!"},
+  {"id": "p_again", "text": "Again! Again!", "display": "Again! AGAIN!"}
+ ]
+}
