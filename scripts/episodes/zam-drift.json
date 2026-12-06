@@ -1,0 +1,17 @@
+{
+ "id": "zam-drift",
+ "gap": 0.3,
+ "cast": {
+  "z": {"voice": "am_michael", "speed": 1.1, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4}
+ },
+ "keywords": ["vroom", "drift", "sparkling", "dave", "ayres", "goalie", "won", "save"],
+ "segments": [
+  {"id": "z_vroom", "text": "Vroom vroom! Ha ha ha! Drift time!", "display": "Vroom vroom! Ha-ha-ha! DRIFT TIME!"},
+  {"id": "b_sparkle", "text": "Huh. The ice is... sparkling.", "display": "Huh. The ice is… sparkling."},
+  {"id": "b_ayres", "text": "The most famous ice driver? Dave Ayres. He played goalie in the NHL. And won.", "display": "The most famous ice driver? Dave Ayres. He played goalie in the NHL. And WON."},
+  {"id": "z_goalie", "text": "Wait. I can be a goalie?!", "display": "Wait… I can be a GOALIE?!"},
+  {"id": "z_save", "text": "Save! Ha ha ha!", "display": "SAVE! Ha-ha-ha!"}
+ ]
+}

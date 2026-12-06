@@ -1,0 +1,266 @@
+[
+ {
+  "word": "vroom",
+  "display": "Vroom",
+  "start": 0.0,
+  "end": 0.313,
+  "segment": "z_vroom",
+  "keyword": true
+ },
+ {
+  "word": "vroom",
+  "display": "vroom!",
+  "start": 0.343,
+  "end": 0.802,
+  "segment": "z_vroom",
+  "keyword": true
+ },
+ {
+  "word": "hahaha",
+  "display": "Ha-ha-ha!",
+  "start": 0.832,
+  "end": 1.341,
+  "segment": "z_vroom",
+  "keyword": false
+ },
+ {
+  "word": "drift",
+  "display": "DRIFT",
+  "start": 1.371,
+  "end": 1.684,
+  "segment": "z_vroom",
+  "keyword": true
+ },
+ {
+  "word": "time",
+  "display": "TIME!",
+  "start": 1.714,
+  "end": 2.125,
+  "segment": "z_vroom",
+  "keyword": false
+ },
+ {
+  "word": "huh",
+  "display": "Huh.",
+  "start": 2.455,
+  "end": 2.868,
+  "segment": "b_sparkle",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "The",
+  "start": 2.898,
+  "end": 3.145,
+  "segment": "b_sparkle",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "ice",
+  "start": 3.175,
+  "end": 3.422,
+  "segment": "b_sparkle",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is\u2026",
+  "start": 3.452,
+  "end": 3.643,
+  "segment": "b_sparkle",
+  "keyword": false
+ },
+ {
+  "word": "sparkling",
+  "display": "sparkling.",
+  "start": 3.673,
+  "end": 4.419,
+  "segment": "b_sparkle",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "The",
+  "start": 4.749,
+  "end": 4.996,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "most",
+  "display": "most",
+  "start": 5.026,
+  "end": 5.329,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "famous",
+  "display": "famous",
+  "start": 5.359,
+  "end": 5.773,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "ice",
+  "start": 5.803,
+  "end": 6.051,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "driver",
+  "display": "driver?",
+  "start": 6.081,
+  "end": 6.661,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "dave",
+  "display": "Dave",
+  "start": 6.691,
+  "end": 6.994,
+  "segment": "b_ayres",
+  "keyword": true
+ },
+ {
+  "word": "ayres",
+  "display": "Ayres.",
+  "start": 7.024,
+  "end": 7.549,
+  "segment": "b_ayres",
+  "keyword": true
+ },
+ {
+  "word": "he",
+  "display": "He",
+  "start": 7.579,
+  "end": 7.771,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "played",
+  "display": "played",
+  "start": 7.801,
+  "end": 8.215,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 8.245,
+  "end": 8.659,
+  "segment": "b_ayres",
+  "keyword": true
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 8.689,
+  "end": 8.881,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 8.911,
+  "end": 9.159,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "nhl",
+  "display": "NHL.",
+  "start": 9.189,
+  "end": 9.603,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "And",
+  "start": 9.633,
+  "end": 9.88,
+  "segment": "b_ayres",
+  "keyword": false
+ },
+ {
+  "word": "won",
+  "display": "WON.",
+  "start": 9.91,
+  "end": 10.324,
+  "segment": "b_ayres",
+  "keyword": true
+ },
+ {
+  "word": "wait",
+  "display": "Wait\u2026",
+  "start": 10.654,
+  "end": 10.881,
+  "segment": "z_goalie",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 10.911,
+  "end": 11.009,
+  "segment": "z_goalie",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 11.039,
+  "end": 11.223,
+  "segment": "z_goalie",
+  "keyword": false
+ },
+ {
+  "word": "be",
+  "display": "be",
+  "start": 11.253,
+  "end": 11.394,
+  "segment": "z_goalie",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 11.424,
+  "end": 11.522,
+  "segment": "z_goalie",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "GOALIE?!",
+  "start": 11.552,
+  "end": 11.992,
+  "segment": "z_goalie",
+  "keyword": true
+ },
+ {
+  "word": "save",
+  "display": "SAVE!",
+  "start": 12.322,
+  "end": 12.755,
+  "segment": "z_save",
+  "keyword": true
+ },
+ {
+  "word": "hahaha",
+  "display": "Ha-ha-ha!",
+  "start": 12.785,
+  "end": 13.32,
+  "segment": "z_save",
+  "keyword": false
+ }
+]

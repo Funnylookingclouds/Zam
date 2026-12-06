@@ -1,7 +1,7 @@
 """'Pucky's Bounce' – original 1930s-style ragtime/swing romp (130 BPM, C major), synthesised with numpy (no samples).
 Oom-pah stride piano, syncopated melody on a honky 'clarinet', brushes + woodblock on the bounces. ~12.5 s."""
-import numpy as np, subprocess, wave, os
-SR = 44100; BPM = 130; B = 60 / BPM; BAR = 4 * B; BARS = 7
+import numpy as np, subprocess, wave, os  # PB_BARS / PB_OUT env vars make longer versions
+SR = 44100; BPM = 130; B = 60 / BPM; BAR = 4 * B; BARS = int(os.environ.get('PB_BARS', 7)); OUT = os.environ.get('PB_OUT', 'video/public/music_pucky_bounce.mp3')
 N = int(SR * (BARS * BAR + 1.2)); L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(11)
 def add(sig, t, pan=0.0, g=1.0):
@@ -45,8 +45,8 @@ MEL = [[(0, 76, .5), (.5, 79, .5), (1, 84, .75), (1.75, 79, .25), (2, 81, .5), (
        [(0, 77, .5), (.5, 74, .5), (1, 79, .5), (1.5, 77, .5), (2, 74, .5), (2.5, 71, .5), (3, 74, 1)],
        [(0, 84, 1.5), (2, 79, .25), (2.5, 84, .5)]]
 for bar in range(BARS):
-    t0 = bar * BAR; root, chord = CH[bar]
     last = bar == BARS - 1
+    t0 = bar * BAR; root, chord = CH[6 if last else bar % 6]
     for b in range(4):
         tb = t0 + b * B
         if last and b > 2: break
@@ -57,7 +57,7 @@ for bar in range(BARS):
             for m in chord: add(piano(m - 12, B * 0.45), tb, 0.2)
         add(brush(1.0 if b % 2 else 0.6), tb, 0.3); add(brush(0.5), tb + B * 0.66, 0.3)
         if b % 2 == 0: add(block(), tb, -0.4, 0.7)
-    for (bt, m, ln) in MEL[bar]: add(clar(m, ln * B * 0.95), t0 + bt * B, 0.1)
+    for (bt, m, ln) in MEL[6 if last else bar % 6]: add(clar(m, ln * B * 0.95), t0 + bt * B, 0.1)
     if last:  # final 'ta-DA' stab
         for m in [48, 60, 64, 67, 72]: add(piano(m, 1.2, 1.4), t0 + 2.5 * B)
 mix = np.stack([L, R], 1); mix /= np.abs(mix).max() * 1.05
@@ -67,5 +67,5 @@ def wav(path, x):
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 os.makedirs("temp", exist_ok=True); wav("temp/pucky_bounce.wav", mix)
 # old-record EQ so it sits in the 1930s world
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "temp/pucky_bounce.wav", "-af", "highpass=f=90,lowpass=f=6500,loudnorm=I=-16:TP=-1.5", "-b:a", "192k", "video/public/music_pucky_bounce.mp3"], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "temp/pucky_bounce.wav", "-af", "highpass=f=90,lowpass=f=6500,loudnorm=I=-16:TP=-1.5", "-b:a", "192k", OUT], check=True)
 print("ok", BARS * BAR, "beat", B)
