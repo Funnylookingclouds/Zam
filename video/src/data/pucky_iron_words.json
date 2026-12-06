@@ -1,0 +1,146 @@
+[
+ {
+  "word": "look",
+  "display": "Look",
+  "start": 0.0,
+  "end": 0.161,
+  "segment": "p_muscles",
+  "keyword": false
+ },
+ {
+  "word": "at",
+  "display": "at",
+  "start": 0.191,
+  "end": 0.288,
+  "segment": "p_muscles",
+  "keyword": false
+ },
+ {
+  "word": "these",
+  "display": "these",
+  "start": 0.318,
+  "end": 0.51,
+  "segment": "p_muscles",
+  "keyword": false
+ },
+ {
+  "word": "muscles",
+  "display": "muscles!",
+  "start": 0.54,
+  "end": 0.891,
+  "segment": "p_muscles",
+  "keyword": true
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 0.921,
+  "end": 1.018,
+  "segment": "p_muscles",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.048,
+  "end": 1.114,
+  "segment": "p_muscles",
+  "keyword": false
+ },
+ {
+  "word": "heavyweight",
+  "display": "HEAVYWEIGHT!",
+  "start": 1.144,
+  "end": 1.622,
+  "segment": "p_muscles",
+  "keyword": true
+ },
+ {
+  "word": "you",
+  "display": "You",
+  "start": 1.952,
+  "end": 2.161,
+  "segment": "b_six",
+  "keyword": false
+ },
+ {
+  "word": "weigh",
+  "display": "weigh",
+  "start": 2.191,
+  "end": 2.494,
+  "segment": "b_six",
+  "keyword": false
+ },
+ {
+  "word": "six",
+  "display": "six",
+  "start": 2.524,
+  "end": 2.733,
+  "segment": "b_six",
+  "keyword": true
+ },
+ {
+  "word": "ounces",
+  "display": "ounces.",
+  "start": 2.763,
+  "end": 3.257,
+  "segment": "b_six",
+  "keyword": true
+ },
+ {
+  "word": "six",
+  "display": "\u2026Six",
+  "start": 3.587,
+  "end": 3.767,
+  "segment": "p_heavy",
+  "keyword": true
+ },
+ {
+  "word": "heavy",
+  "display": "HEAVY",
+  "start": 3.797,
+  "end": 4.062,
+  "segment": "p_heavy",
+  "keyword": true
+ },
+ {
+  "word": "ounces",
+  "display": "ounces.",
+  "start": 4.092,
+  "end": 4.524,
+  "segment": "p_heavy",
+  "keyword": true
+ },
+ {
+  "word": "ah",
+  "display": "Ah\u2026",
+  "start": 4.854,
+  "end": 5.144,
+  "segment": "b_achoo",
+  "keyword": false
+ },
+ {
+  "word": "ah",
+  "display": "ah\u2026",
+  "start": 5.174,
+  "end": 5.465,
+  "segment": "b_achoo",
+  "keyword": false
+ },
+ {
+  "word": "achoo",
+  "display": "ACHOO!",
+  "start": 5.495,
+  "end": 6.266,
+  "segment": "b_achoo",
+  "keyword": true
+ },
+ {
+  "word": "wheeeee",
+  "display": "WHEEEEE!",
+  "start": 6.596,
+  "end": 7.108,
+  "segment": "p_whee",
+  "keyword": true
+ }
+]

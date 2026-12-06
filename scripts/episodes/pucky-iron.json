@@ -1,0 +1,16 @@
+{
+ "id": "pucky-iron",
+ "gap": 0.3,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1}
+ },
+ "keywords": ["muscles", "heavyweight", "six", "ounces", "heavy", "achoo", "wheeeee"],
+ "segments": [
+  {"id": "p_muscles", "text": "Look at these muscles! I'm a heavyweight!", "display": "Look at these muscles! I'm a HEAVYWEIGHT!"},
+  {"id": "b_six", "text": "You weigh six ounces."},
+  {"id": "p_heavy", "text": "Six heavy ounces.", "display": "…Six HEAVY ounces."},
+  {"id": "b_achoo", "text": "Ah... ah... achoo!", "display": "Ah… ah… ACHOO!"},
+  {"id": "p_whee", "text": "Wheeeeeee!", "display": "WHEEEEE!"}
+ ]
+}
