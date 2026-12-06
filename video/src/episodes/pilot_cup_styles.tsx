@@ -51,6 +51,40 @@ const Burst: React.FC<{ x: number; y: number; r: number; fill: string; n?: numbe
     d={Array.from({ length: n * 2 }).map((_, i) => { const a = (i / (n * 2)) * Math.PI * 2, rr = i % 2 ? r * 0.62 : r * (0.95 + rnd(i) * 0.1); return `${i ? "L" : "M"}${Math.cos(a) * rr} ${Math.sin(a) * rr * 0.8}`; }).join(" ") + "Z"} />
 );
 
+// ---------------- 3D effects ----------------
+/** time-portal tunnel: rings rushing toward the camera in perspective + star streaks. k = strength 0..1 */
+const Vortex: React.FC<{ t: number; k: number }> = ({ t, k }) => {
+  const C = ["#ff3fa4", "#3ad7ff", "#ffd23f", "#7cdc5a", "#b26bff"];
+  return <g opacity={Math.min(1, k * 1.4)}>
+    <rect width={1080} height={1920} fill="#0a0420" opacity={k * 0.85} />
+    {Array.from({ length: 18 }).map((_, i) => {
+      const z = 1 - ((i / 18 + t * 1.6) % 1); // 1 far .. 0 near
+      const r = 40 / (z + 0.04);
+      const cx = 540 + Math.sin(t * 3 + z * 4) * 120 * z, cy = 900 + Math.cos(t * 2.4 + z * 4) * 160 * z;
+      return <ellipse key={i} cx={cx} cy={cy} rx={r} ry={r * 1.25} fill="none" stroke={C[i % 5]} strokeWidth={Math.max(2, 26 * (1 - z))} opacity={Math.min(1, (1 - z) * 1.6)} strokeDasharray={`${r * 0.9} ${r * 0.35}`} transform={`rotate(${t * 220 * (i % 2 ? 1 : -1) + i * 20} ${cx} ${cy})`} />;
+    })}
+    {Array.from({ length: 40 }).map((_, i) => { const a = rnd(i) * Math.PI * 2, z = (rnd(i + 7) + t * 2.2) % 1, r0 = 60 + z * z * 1300; return <path key={`s${i}`} d={`M${540 + Math.cos(a) * r0} ${900 + Math.sin(a) * r0} l${Math.cos(a) * 140 * z} ${Math.sin(a) * 140 * z}`} stroke="#fff" strokeWidth={2 + z * 6} strokeLinecap="round" opacity={z} />; })}
+    <circle cx={540} cy={900} r={90 + Math.sin(t * 20) * 10} fill="#fff" opacity={0.85 * k} />
+  </g>;
+};
+/** foreground depth bokeh (moves faster than the set = parallax) */
+const Bokeh: React.FC<{ t: number; seed: number; c: string[] }> = ({ t, seed, c }) => <g>
+  {Array.from({ length: 9 }).map((_, i) => { const x = ((rnd(i + seed) * 1400 + t * (80 + rnd(i) * 160)) % 1400) - 160, y = 300 + rnd(i * 3 + seed) * 1300, r = 30 + rnd(i * 5) * 70; return <circle key={i} cx={x} cy={y} r={r} fill={c[i % c.length]} opacity={0.18} />; })}
+</g>;
+/** extruded 3D type */
+const Extrude: React.FC<{ x: number; y: number; text: string; size: number; fill: string; side: string; depth?: number; ang?: number; sc?: number }> = ({ x, y, text, size, fill, side, depth = 14, ang = 0, sc = 1 }) => {
+  const dx = Math.cos(ang) * 1.0, dy = 1.2;
+  return <g transform={`translate(${x},${y}) scale(${sc})`}>
+    {Array.from({ length: depth }).map((_, i) => <text key={i} x={(depth - i) * dx} y={(depth - i) * dy} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={size} fill={side} stroke={side} strokeWidth={14}>{text}</text>)}
+    <text x={0} y={0} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={size} fill={fill} stroke={INK} strokeWidth={12} paintOrder="stroke">{text}</text>
+  </g>;
+};
+/** 3D-spin glints over the (symmetric) Cup: highlights orbit around the tiers */
+const SpinCup: React.FC<{ t: number; spin: number }> = ({ t, spin }) => <g>
+  <Cup t={t} />
+  {[[-400, 110], [-245, 60], [-200, 120], [-154, 104], [-108, 96], [-62, 88]].map(([y, w], i) => [0, 2.1, 4.2].map((ph, k) => { const a = spin + ph + i * 0.3, c = Math.cos(a); return c > 0.1 ? <rect key={`${i}-${k}`} x={Math.sin(a) * w - 5} y={y - 18} width={10 + c * 8} height={36} rx={5} fill="#fff" opacity={c * 0.85} /> : null; }))}
+</g>;
+
 // ---------------- sets ----------------
 const NeonArena: React.FC<{ t: number; spot: number }> = ({ t, spot }) => <g>
   <defs>
@@ -106,21 +140,20 @@ export const PilotCupStyles: React.FC = () => {
     </g>;
   };
 
-  // camera per station (simple push / punch)
+  const build = (S: (typeof ST)[number], sa: number) => {
   let scene: React.ReactNode = null;
-  let over: React.ReactNode = null; // screen-space overlays drawn after the scene (inside svg)
-  let capStyle: React.CSSProperties = {};
-
+  let over: React.ReactNode = null;
   if (S.st === "arena") {
     const sink = clamp((t - 0.15) / 2.2);
     const z = 1 + 0.08 * ease(sa / 2.4, 0);
     scene = <g transform={`translate(540,1100) scale(${z}) translate(-540,-1100)`}>
       <NeonArena t={tq} spot={330} />
       <PoolTank t={tq} sink={sink} />
-      <g transform={`translate(640,${1150 + sink * 330}) rotate(${sink * 25}) scale(0.5)`}><Cup t={tq} /></g>
+      <g transform={`translate(640,${1150 + sink * 330}) rotate(${sink * 25}) scale(0.5)`}><SpinCup t={tq} spin={t * 7} /></g>
       <g transform={`translate(640,${1250 + sink * 280})`}><Bubbles a={(t * 0.9) % 1.2} /></g>
       <g transform="translate(960,1500)"><Octo t={tq} s={0.45} /></g>
       {draw({ who: "pucky", x: 400, y: 1010, s: 1.0, mood: t > 1.1 ? "shock" : "wow", hop: t < 0.5 ? Math.sin(Math.PI * clamp(t / 0.5)) * 60 : 0 })}
+      <Bokeh t={t} seed={3} c={["#ff3fa4", "#3ad7ff", "#ffd23f"]} />
     </g>;
     over = <g><Big x={720} y={1060} text="PLASK!" size={130} fill="#7fd0ff" rot={-8} sc={pop(t - 0.15)} />
       {t < 2.3 && <g><rect x={170} y={240} width={740} height={160} rx={26} fill="#ffd23f" stroke={INK} strokeWidth={10} transform={`rotate(-2 540 320) scale(${pop(t - 0.05)})`} style={{ transformOrigin: "540px 320px" }} />
@@ -358,6 +391,8 @@ export const PilotCupStyles: React.FC = () => {
         {Array.from({ length: 6 }).map((_, i) => <rect key={i} x={200} y={800 + i * 42} width={680} height={8 + i * 4} fill="#c2368f" />)}
         {[[120, 1100, 1], [960, 1060, -1]].map(([x, y, f], i) => <g key={i} transform={`translate(${x},${y}) scale(${f},1)`}><path d="M0 0 q20 -300 60 -560" stroke="#1a0a2e" strokeWidth={30} fill="none" />{[0, 1, 2, 3, 4].map((k) => <path key={k} d={`M60 -560 q${-160 + k * 80} ${-40 + Math.abs(k - 2) * 40} ${-220 + k * 110} ${80 + Math.abs(k - 2) * 50}`} stroke="#1a0a2e" strokeWidth={26} fill="none" strokeLinecap="round" />)}</g>)}
         <path d="M0 1100 H1080 V1920 H0 Z" fill="#1a0a2e" />
+        {Array.from({ length: 14 }).map((_, i) => { const z = i + 1 - ((t * 3) % 1); const y = 1100 + 820 / z; return y < 1925 ? <path key={i} d={`M0 ${y} H1080`} stroke="#ff4fd8" strokeWidth={Math.max(1.5, 8 / z)} opacity={Math.min(1, 2.5 / z)} /> : null; })}
+        {Array.from({ length: 21 }).map((_, i) => <path key={`v${i}`} d={`M540 1100 L${540 + (i - 10) * 260} 1920`} stroke="#ff4fd8" strokeWidth={3} opacity={0.8} />)}
         <path d="M140 1180 H940 L1040 1520 H40 Z" fill="#20d0ff" stroke="#fff" strokeWidth={8} />
         {Array.from({ length: 5 }).map((_, i) => <path key={i} d={`M${200 + i * 160} ${1260 + (i % 2) * 120} q40 -12 80 0`} stroke="#fff" strokeWidth={6} fill="none" opacity={0.8} />)}
         {t < splash ? <g transform={`translate(540,${interpolate(t, [14.0, splash], [600, 1300])}) rotate(${(t - 14) * 200}) scale(0.5)`}><Cup t={tq} /></g>
@@ -389,19 +424,21 @@ export const PilotCupStyles: React.FC = () => {
       <NeonArena t={tq} spot={oops ? 540 : 540 + Math.sin(t * 2) * 120} />
       <rect x={430} y={1240} width={220} height={150} rx={14} fill="#3a2a6e" stroke={INK} strokeWidth={8} />
       {oops && <Big x={540} y={1210} text="?" size={140} fill="#ffd23f" sc={pop(t - at("z_oops"))} />}
-      {!oops && <g transform="translate(540,1240) scale(0.5)"><Cup t={tq} /></g>}
+      {!oops && <g transform={`translate(540,${1240 - Math.sin(t * 3) * 14}) scale(0.5)`}><SpinCup t={tq} spin={t * 5} /></g>}
       {draw({ who: "helmy", x: 170, y: 1180, s: 0.72, mood: oops ? "shock" : "laugh", hop: !oops ? Math.abs(Math.sin(t * 7)) * 40 : 0 })}
       {draw({ who: "biscuit", x: 910, y: 1180, s: 0.72, mood: oops ? "grumpy" : "laugh", hop: !oops ? Math.abs(Math.sin(t * 7 + 1)) * 40 : 0 })}
       {draw({ who: "pucky", x: 330, y: 1380, s: 0.9, mood: oops ? "shock" : "laugh", hop: !oops ? Math.abs(Math.sin(t * 7 + 2)) * 60 : 0 })}
       {draw({ who: "zam", x: 720, y: 1380, s: 0.95, mood: oops ? "sweat" : "laugh", hop: !oops ? Math.abs(Math.sin(t * 7 + 3)) * 60 : 0 })}
+      <Bokeh t={t} seed={11} c={["#ff3fa4", "#3ad7ff", "#ffd23f", "#7cdc5a"]} />
       {octo && <g transform={`translate(965,${1480 - pop(t - at("z_oops") - 0.55) * 60})`}><g transform={`translate(-30,-70) rotate(${Math.sin(t * 6) * 8}) scale(0.36)`}><Cup t={tq} /></g><Octo t={tq} s={0.85} /></g>}
     </g>;
     const C = ["#e63946", "#f5b700", "#3ad7ff", "#7cdc5a", "#ff7ac8"];
     over = <g>
       {ta < 1.6 && <g opacity={ta < 1.2 ? 1 : 1 - (ta - 1.2) / 0.4}>{Array.from({ length: 16 }).map((_, i) => { const a = i * 0.3927 + ta; return <path key={i} d={`M540 520 L${540 + Math.cos(a) * 1500} ${520 + Math.sin(a) * 1500} L${540 + Math.cos(a + 0.16) * 1500} ${520 + Math.sin(a + 0.16) * 1500} Z`} fill={C[i % 5]} opacity={0.25} />; })}</g>}
       <g transform={`translate(540,${interpolate(ta, [0, 0.25], [-300, 0], { extrapolateRight: "clamp" })}) rotate(${-3 + Math.sin(t * 3) * 1.5})`}>
-        <Big x={0} y={380} text="ZAM LOST THE" size={90} fill="#fff" sw={14} />
-        <Big x={0} y={530} text="STANLEY CUP!" size={150} fill="#ffd23f" sw={18} sc={1 + Math.sin(t * 6) * 0.02} />
+        <Extrude x={0} y={380} text="ZAM LOST THE" size={90} fill="#fff" side="#7a2d8f" depth={10} />
+        <Extrude x={0} y={530} text="STANLEY CUP!" size={136} fill="#ffd23f" side="#c2368f" depth={18} sc={1 + Math.sin(t * 6) * 0.02} />
+        {(() => { const sw = ((t - 16.6) * 1.1) % 2.2 - 0.6; return <g opacity={0.9}><ellipse cx={sw * 700} cy={480} rx={60} ry={220} fill="#fff" opacity={0.25} transform={`rotate(20 ${sw * 700} 480)`} /><circle cx={sw * 700} cy={470} r={22} fill="#fff" /><path d={`M${sw * 700 - 140} 470 H${sw * 700 + 140} M${sw * 700} 360 V580`} stroke="#fff" strokeWidth={4} opacity={0.8} /></g>; })()}
       </g>
       {ta < 2.2 && Array.from({ length: 40 }).map((_, i) => { const a = i * 2.4, sp = 300 + rnd(i) * 600, g = Math.min(ta, 2.2); const x = 540 + Math.cos(a) * sp * g, y = 520 + Math.sin(a) * sp * g * 0.7 + 400 * g * g; return <rect key={i} x={x} y={y} width={18} height={30} fill={C[i % 5]} stroke={INK} strokeWidth={3} transform={`rotate(${ta * 400 + i * 30} ${x} ${y})`} />; })}
       {t >= at("z_oops") - 0.05 && t < at("z_oops") + 0.6 && <Big x={540} y={1150} text="ZOING!" size={110} fill="#3ad7ff" rot={-8} sc={pop(t - at("z_oops") + 0.05)} />}
@@ -412,11 +449,56 @@ export const PilotCupStyles: React.FC = () => {
       {ta < 0.12 && <rect width={1080} height={1920} fill="#fff" opacity={1 - ta / 0.12} />}
     </g>;
   }
+  return { scene, over };
+  };
 
   const chunk = CHUNKS.find((c, k) => t >= c[0].start - 0.04 && t < (CHUNKS[k + 1]?.[0].start ?? 99) - 0.04 && t <= c[c.length - 1].end + 0.4);
   const capFont = S.st === "engrave" ? { fontFamily: "Georgia, serif", color: "#2b1d12", WebkitTextStroke: "0px", textShadow: "none" } : {};
-  void capStyle; void sq12;
-  const retroLook = S.st === "news";
+  void sq12;
+  // ---------- 2.5D station cameras + 3D transitions ----------
+  const TABLE: Partial<Record<St, string>> = { engrave: "#5a3b22", comic: "#3b2a4a", pop: "#e9e2d0" };
+  const cam3d = (st: St, a: number): string => {
+    switch (st) {
+      case "arena": return `rotateX(${5 - a * 2.2}deg) rotateY(${-7 + a * 5}deg) translateZ(${a * 60}px) scale(1.14)`;
+      case "scratch": return `rotateZ(${(rnd(ffr) - 0.5) * 1.2}deg) translateZ(${a * 120}px) scale(1.06)`;
+      case "engrave": return `translateY(30px) rotateX(${16 - a * 5}deg) rotateZ(${-2 + a * 0.8}deg) scale(${0.9 + a * 0.02})`;
+      case "news": return `rotateY(${3 - a * 2}deg) translateZ(${a * 50}px) scale(1.08)`;
+      case "comic": return `translateY(20px) rotateX(${14 - a * 4}deg) rotateZ(${-3 + a}deg) scale(0.93)`;
+      case "pop": return `rotateY(${Math.sin(a * 1.6) * 14}deg) rotateX(${4}deg) scale(${0.9 + a * 0.03})`;
+      case "anime": return `rotateX(${a * 3}deg) translateZ(${a * 90}px) scale(1.06)`;
+      default: return `rotateX(${Math.max(0, 10 - a * 12)}deg) translateZ(${Math.max(0, 1 - a * 1.5) * -300}px) scale(1.06)`;
+    }
+  };
+  const TR = 0.34;
+  const inT = si > 0 && sa < TR;
+  const kk = ease(clamp(sa / TR), 0);
+  const TT: Record<number, "tunnel" | "flipX" | "cube" | "page" | "zoom"> = { 1: "tunnel", 2: "flipX", 3: "cube", 4: "page", 5: "cube", 6: "zoom", 7: "tunnel" };
+  const tt = TT[si];
+  let outStyle: React.CSSProperties = {}, inStyle: React.CSSProperties = {};
+  if (inT) {
+    if (tt === "cube") { outStyle = { transform: `translateZ(-540px) rotateY(${-90 * kk}deg) translateZ(540px)` }; inStyle = { transform: `translateZ(-540px) rotateY(${90 * (1 - kk)}deg) translateZ(540px)` }; }
+    else if (tt === "flipX") { outStyle = { transformOrigin: "50% 100%", transform: `rotateX(${88 * kk}deg)` }; inStyle = { transformOrigin: "50% 0%", transform: `rotateX(${-88 * (1 - kk)}deg)` }; }
+    else if (tt === "page") { outStyle = { transformOrigin: "0% 50%", transform: `rotateY(${-150 * kk}deg)`, zIndex: 2 }; inStyle = { filter: `brightness(${0.5 + 0.5 * kk})` }; }
+    else if (tt === "tunnel") { outStyle = { transform: `translateZ(${kk * 1300}px)`, opacity: 1 - kk }; inStyle = { transform: `translateZ(${-1500 * (1 - kk)}px) rotateZ(${(1 - kk) * 40}deg)` }; }
+    else { outStyle = { transform: `scale(${1 + kk * 0.8})`, opacity: 1 - kk }; inStyle = { transform: `scale(${1.3 - 0.3 * kk})` }; }
+  }
+  const tunnelK = (() => { for (const i of [1, 7]) { const d = t - ST[i].from; if (d > -0.3 && d < 0.5) return d < 0 ? (d + 0.3) / 0.3 : 1 - d / 0.5; } return 0; })();
+  const face = (i: number, style: React.CSSProperties, out: boolean) => {
+    const St0 = ST[i];
+    const a = t - St0.from;
+    const { scene, over } = build(St0, a);
+    return <div key={`f${i}`} style={{ position: "absolute", inset: 0, backfaceVisibility: "hidden", background: TABLE[St0.st] ?? "#000", zIndex: out ? 1 : 0, ...style }}>
+      {TABLE[St0.st] && <div style={{ position: "absolute", inset: 0, background: St0.st === "pop" ? "repeating-linear-gradient(90deg,#e9e2d0 0 60px,#ded6c2 60px 62px)" : `repeating-linear-gradient(${St0.st === "comic" ? 0 : 90}deg, ${TABLE[St0.st]} 0 38px, #00000022 38px 42px)` }} />}
+      <div style={{ position: "absolute", inset: 0, transform: `perspective(1400px) ${cam3d(St0.st, a)}`, boxShadow: TABLE[St0.st] ? "0 40px 60px #000000aa" : undefined }}>
+        <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+          <RetroDefs />
+          {scene}
+          {over}
+        </svg>
+        {St0.st === "news" && <FilmOverlay seed={ffr} />}
+      </div>
+    </div>;
+  };
   const musicVol = (f: number) => { const tt = f / FPS; return tt > 18.1 && tt < 18.9 ? 0 : spk ? 0.32 : 0.55; };
   const meterX = (i: number) => 60 + i * 92;
 
@@ -445,12 +527,11 @@ export const PilotCupStyles: React.FC = () => {
       <Sequence from={Math.round((at("z_oops") + 0.55) * FPS)} durationInFrames={40}><Audio src={staticFile("sfx/boing.wav")} volume={0.5} /></Sequence>
       <Sequence from={Math.round((at("z_oops") + 0.75) * FPS)} durationInFrames={80}><Audio src={staticFile("sfx/crowd.wav")} volume={0.35} /></Sequence>
 
-      <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-        <RetroDefs />
-        {scene}
-        {over}
-      </svg>
-      {retroLook && <FilmOverlay seed={ffr} />}
+      <div style={{ position: "absolute", inset: 0, perspective: 1500, perspectiveOrigin: "50% 45%" }}>
+        {face(si, inStyle, false)}
+        {inT && face(si - 1, outStyle, true)}
+      </div>
+      {tunnelK > 0 && <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Vortex t={t} k={tunnelK} /></svg>}
 
       {chunk && <div style={{ position: "absolute", top: 1560, left: 60, right: 170, textAlign: "center", fontFamily: KID_FONT, fontWeight: 700, fontSize: 78, lineHeight: 1.1, color: "#fff", WebkitTextStroke: "14px #1a0f1f", paintOrder: "stroke fill", letterSpacing: 1, transform: `scale(${t - chunk[0].start < 0.08 ? 0.9 + (t - chunk[0].start) * 1.25 : 1})`, ...capFont }}>
         {chunk.map((w, k) => <span key={k} style={{ color: w.keyword ? (S.st === "engrave" ? "#9a3b1c" : "#ffd23f") : undefined }}>{(k ? " " : "") + w.display.replace(/^…/, "").toUpperCase()}</span>)}</div>}
