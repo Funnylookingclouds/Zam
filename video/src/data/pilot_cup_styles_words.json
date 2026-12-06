@@ -1,0 +1,306 @@
+[
+ {
+  "word": "the",
+  "display": "The",
+  "start": 0.0,
+  "end": 0.136,
+  "segment": "p_pool",
+  "keyword": false
+ },
+ {
+  "word": "stanley",
+  "display": "Stanley",
+  "start": 0.166,
+  "end": 0.434,
+  "segment": "p_pool",
+  "keyword": true
+ },
+ {
+  "word": "cup",
+  "display": "Cup\u2026",
+  "start": 0.464,
+  "end": 0.6,
+  "segment": "p_pool",
+  "keyword": true
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 0.63,
+  "end": 0.732,
+  "segment": "p_pool",
+  "keyword": false
+ },
+ {
+  "word": "at",
+  "display": "at",
+  "start": 0.762,
+  "end": 0.865,
+  "segment": "p_pool",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 0.895,
+  "end": 1.03,
+  "segment": "p_pool",
+  "keyword": false
+ },
+ {
+  "word": "bottom",
+  "display": "BOTTOM",
+  "start": 1.06,
+  "end": 1.295,
+  "segment": "p_pool",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 1.325,
+  "end": 1.428,
+  "segment": "p_pool",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.458,
+  "end": 1.527,
+  "segment": "p_pool",
+  "keyword": false
+ },
+ {
+  "word": "pool",
+  "display": "POOL?!",
+  "start": 1.557,
+  "end": 1.825,
+  "segment": "p_pool",
+  "keyword": true
+ },
+ {
+  "word": "how",
+  "display": "How",
+  "start": 2.155,
+  "end": 2.331,
+  "segment": "b_how",
+  "keyword": false
+ },
+ {
+  "word": "did",
+  "display": "did",
+  "start": 2.361,
+  "end": 2.536,
+  "segment": "b_how",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 2.566,
+  "end": 2.701,
+  "segment": "b_how",
+  "keyword": false
+ },
+ {
+  "word": "get",
+  "display": "get",
+  "start": 2.731,
+  "end": 2.906,
+  "segment": "b_how",
+  "keyword": false
+ },
+ {
+  "word": "here",
+  "display": "here?",
+  "start": 2.936,
+  "end": 3.276,
+  "segment": "b_how",
+  "keyword": true
+ },
+ {
+  "word": "10",
+  "display": "10",
+  "start": 3.606,
+  "end": 3.828,
+  "segment": "h_fifty",
+  "keyword": false
+ },
+ {
+  "word": "guineas",
+  "display": "guineas.",
+  "start": 3.858,
+  "end": 4.584,
+  "segment": "h_fifty",
+  "keyword": true
+ },
+ {
+  "word": "about",
+  "display": "About",
+  "start": 4.614,
+  "end": 5.026,
+  "segment": "h_fifty",
+  "keyword": false
+ },
+ {
+  "word": "50",
+  "display": "$50!",
+  "start": 5.056,
+  "end": 5.467,
+  "segment": "h_fifty",
+  "keyword": true
+ },
+ {
+  "word": "don't",
+  "display": "Don't",
+  "start": 5.797,
+  "end": 6.017,
+  "segment": "z_ice",
+  "keyword": false
+ },
+ {
+  "word": "worry",
+  "display": "worry!",
+  "start": 6.047,
+  "end": 6.434,
+  "segment": "z_ice",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "Ice",
+  "start": 6.464,
+  "end": 6.642,
+  "segment": "z_ice",
+  "keyword": true
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 6.672,
+  "end": 6.809,
+  "segment": "z_ice",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "MY",
+  "start": 6.839,
+  "end": 6.976,
+  "segment": "z_ice",
+  "keyword": true
+ },
+ {
+  "word": "thing",
+  "display": "thing!",
+  "start": 7.006,
+  "end": 7.392,
+  "segment": "z_ice",
+  "keyword": false
+ },
+ {
+  "word": "flat",
+  "display": "Flat",
+  "start": 7.722,
+  "end": 8.029,
+  "segment": "b_tire",
+  "keyword": true
+ },
+ {
+  "word": "tire",
+  "display": "tire.",
+  "start": 8.059,
+  "end": 8.533,
+  "segment": "b_tire",
+  "keyword": false
+ },
+ {
+  "word": "classic",
+  "display": "Classic.",
+  "start": 8.563,
+  "end": 9.205,
+  "segment": "b_tire",
+  "keyword": true
+ },
+ {
+  "word": "boston",
+  "display": "BOSTON\u2026",
+  "start": 9.535,
+  "end": 9.917,
+  "segment": "p_q",
+  "keyword": true
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 9.947,
+  "end": 10.225,
+  "segment": "p_q",
+  "keyword": false
+ },
+ {
+  "word": "q's",
+  "display": "Q's?!",
+  "start": 10.255,
+  "end": 10.585,
+  "segment": "p_q",
+  "keyword": true
+ },
+ {
+  "word": "nope",
+  "display": "Nope.",
+  "start": 10.915,
+  "end": 11.27,
+  "segment": "z_rock",
+  "keyword": true
+ },
+ {
+  "word": "it's",
+  "display": "It's",
+  "start": 11.3,
+  "end": 11.484,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 11.514,
+  "end": 11.613,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "rock",
+  "display": "rock",
+  "start": 11.643,
+  "end": 11.87,
+  "segment": "z_rock",
+  "keyword": true
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 11.9,
+  "end": 12.126,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "handles",
+  "display": "handles.",
+  "start": 12.156,
+  "end": 12.64,
+  "segment": "z_rock",
+  "keyword": true
+ },
+ {
+  "word": "oops",
+  "display": "\u2026Oops.",
+  "start": 12.97,
+  "end": 13.48,
+  "segment": "z_oops",
+  "keyword": true
+ }
+]

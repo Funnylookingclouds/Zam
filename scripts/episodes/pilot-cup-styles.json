@@ -1,0 +1,21 @@
+{
+ "id": "pilot-cup-styles",
+ "gap": 0.3,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.15, "pitch": 4},
+  "b": {"voice": "bm_lewis", "speed": 1.05, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.15, "pitch": 2},
+  "z": {"voice": "am_michael", "speed": 1.1, "pitch": 3}
+ },
+ "keywords": ["stanley", "cup", "bottom", "pool", "here", "guineas", "fifty", "50", "ice", "my", "flat", "classic", "boston", "q's", "nope", "rock", "handles", "oops"],
+ "segments": [
+  {"id": "p_pool", "text": "The Stanley Cup is at the bottom of a pool?!", "display": "The Stanley Cup… is at the BOTTOM of a POOL?!"},
+  {"id": "b_how", "text": "How did we get here?"},
+  {"id": "h_fifty", "text": "Ten guineas. About fifty dollars!", "display": "10 guineas. About $50!"},
+  {"id": "z_ice", "text": "Don't worry! Ice is my thing!", "display": "Don't worry! Ice is MY thing!"},
+  {"id": "b_tire", "text": "Flat tire. Classic."},
+  {"id": "p_q", "text": "Boston... with cues?!", "display": "BOSTON… with Q's?!"},
+  {"id": "z_rock", "text": "Nope. It's a rock with handles."},
+  {"id": "z_oops", "text": "Oops.", "display": "…Oops."}
+ ]
+}
