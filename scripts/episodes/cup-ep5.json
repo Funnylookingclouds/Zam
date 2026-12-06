@@ -1,0 +1,155 @@
+{
+ "id": "cup-ep5",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "p_poolparty",
+   "text": "A pool party! With the Cup!",
+   "display": "A pool party! With the CUP!",
+   "pause_before": 1.6
+  },
+  {
+   "id": "h_float",
+   "text": "One player wanted to know: can it float?",
+   "display": "One player wanted to know: can it FLOAT?",
+   "pause_before": 0.2
+  },
+  {
+   "id": "z_rock",
+   "text": "Nope. It's a rock with handles.",
+   "pause_before": 4.0
+  },
+  {
+   "id": "h_sank",
+   "text": "It sank to the bottom of the pool!",
+   "pause_before": 0.2
+  },
+  {
+   "id": "b_here",
+   "text": "So that's how we got here.",
+   "display": "So THAT'S how we got here.",
+   "pause_before": 0.3
+  },
+  {
+   "id": "p_get",
+   "text": "I'll get it!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "p_sink",
+   "text": "Wait... pucks sink too!",
+   "display": "Wait\u2026 pucks SINK too!",
+   "pause_before": 1.2
+  },
+  {
+   "id": "c_snacks",
+   "text": "I was there! I brought the snacks!",
+   "display": "I was THERE! I brought the snacks!",
+   "pause_before": 0.6
+  },
+  {
+   "id": "b_goalie",
+   "text": "Fine. Goalie time.",
+   "pause_before": 0.2
+  },
+  {
+   "id": "h_new",
+   "text": "Nineteen ninety-five! Something new is starting!",
+   "display": "1995! Something NEW is starting!",
+   "pause_before": 1.6
+  }
+ ]
+}

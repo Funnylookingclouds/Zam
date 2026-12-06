@@ -1,0 +1,149 @@
+{
+ "id": "cup-ep7",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "a_where",
+   "text": "Where. Is. The. Cup?",
+   "pause_before": 1.8
+  },
+  {
+   "id": "z_got",
+   "text": "I got it! I got it!",
+   "pause_before": 1.2
+  },
+  {
+   "id": "z_polish",
+   "text": "One last polish...",
+   "display": "One last polish\u2026",
+   "pause_before": 1.2
+  },
+  {
+   "id": "a_perfect",
+   "text": "Perfect. Don't touch it again.",
+   "pause_before": 1.0
+  },
+  {
+   "id": "z_dream",
+   "text": "Wouldn't dream of it!",
+   "pause_before": 0.2
+  },
+  {
+   "id": "h_kicked",
+   "text": "So: kicked, left on a road, misspelled...",
+   "display": "So: kicked, left on a road, misspelled\u2026",
+   "pause_before": 0.4
+  },
+  {
+   "id": "b_dunked",
+   "text": "and dunked in a pool. Some trophy.",
+   "display": "\u2026and dunked in a pool. Some trophy.",
+   "pause_before": 0.1
+  },
+  {
+   "id": "p_best",
+   "text": "Best. Trophy. Ever!",
+   "display": "BEST. TROPHY. EVER!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "x_octo",
+   "text": "The octopus?!",
+   "display": "THE OCTOPUS?!",
+   "pause_before": 2.2
+  }
+ ]
+}

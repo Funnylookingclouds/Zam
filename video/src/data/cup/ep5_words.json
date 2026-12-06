@@ -1,0 +1,450 @@
+[
+ {
+  "word": "a",
+  "display": "A",
+  "start": 1.6,
+  "end": 1.669,
+  "segment": "p_poolparty",
+  "keyword": false
+ },
+ {
+  "word": "pool",
+  "display": "pool",
+  "start": 1.699,
+  "end": 1.866,
+  "segment": "p_poolparty",
+  "keyword": true
+ },
+ {
+  "word": "party",
+  "display": "party!",
+  "start": 1.896,
+  "end": 2.194,
+  "segment": "p_poolparty",
+  "keyword": true
+ },
+ {
+  "word": "with",
+  "display": "With",
+  "start": 2.224,
+  "end": 2.391,
+  "segment": "p_poolparty",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 2.421,
+  "end": 2.556,
+  "segment": "p_poolparty",
+  "keyword": false
+ },
+ {
+  "word": "cup",
+  "display": "CUP!",
+  "start": 2.586,
+  "end": 2.819,
+  "segment": "p_poolparty",
+  "keyword": true
+ },
+ {
+  "word": "one",
+  "display": "One",
+  "start": 3.369,
+  "end": 3.55,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "player",
+  "display": "player",
+  "start": 3.58,
+  "end": 3.89,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "wanted",
+  "display": "wanted",
+  "start": 3.92,
+  "end": 4.229,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 4.259,
+  "end": 4.398,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "know",
+  "display": "know:",
+  "start": 4.428,
+  "end": 4.653,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 4.683,
+  "end": 4.865,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 4.895,
+  "end": 5.034,
+  "segment": "h_float",
+  "keyword": false
+ },
+ {
+  "word": "float",
+  "display": "FLOAT?",
+  "start": 5.064,
+  "end": 5.458,
+  "segment": "h_float",
+  "keyword": true
+ },
+ {
+  "word": "nope",
+  "display": "Nope.",
+  "start": 9.808,
+  "end": 10.176,
+  "segment": "z_rock",
+  "keyword": true
+ },
+ {
+  "word": "it's",
+  "display": "It's",
+  "start": 10.206,
+  "end": 10.397,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 10.427,
+  "end": 10.529,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "rock",
+  "display": "rock",
+  "start": 10.559,
+  "end": 10.795,
+  "segment": "z_rock",
+  "keyword": true
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 10.825,
+  "end": 11.06,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "handles",
+  "display": "handles.",
+  "start": 11.09,
+  "end": 11.59,
+  "segment": "z_rock",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "It",
+  "start": 12.14,
+  "end": 12.294,
+  "segment": "h_sank",
+  "keyword": false
+ },
+ {
+  "word": "sank",
+  "display": "sank",
+  "start": 12.324,
+  "end": 12.569,
+  "segment": "h_sank",
+  "keyword": true
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 12.599,
+  "end": 12.753,
+  "segment": "h_sank",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 12.783,
+  "end": 12.983,
+  "segment": "h_sank",
+  "keyword": false
+ },
+ {
+  "word": "bottom",
+  "display": "bottom",
+  "start": 13.013,
+  "end": 13.35,
+  "segment": "h_sank",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 13.38,
+  "end": 13.534,
+  "segment": "h_sank",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 13.564,
+  "end": 13.764,
+  "segment": "h_sank",
+  "keyword": false
+ },
+ {
+  "word": "pool",
+  "display": "pool!",
+  "start": 13.794,
+  "end": 14.177,
+  "segment": "h_sank",
+  "keyword": true
+ },
+ {
+  "word": "so",
+  "display": "So",
+  "start": 14.827,
+  "end": 14.99,
+  "segment": "b_here",
+  "keyword": false
+ },
+ {
+  "word": "that's",
+  "display": "THAT'S",
+  "start": 15.02,
+  "end": 15.326,
+  "segment": "b_here",
+  "keyword": false
+ },
+ {
+  "word": "how",
+  "display": "how",
+  "start": 15.356,
+  "end": 15.566,
+  "segment": "b_here",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 15.596,
+  "end": 15.759,
+  "segment": "b_here",
+  "keyword": false
+ },
+ {
+  "word": "got",
+  "display": "got",
+  "start": 15.789,
+  "end": 15.999,
+  "segment": "b_here",
+  "keyword": false
+ },
+ {
+  "word": "here",
+  "display": "here.",
+  "start": 16.029,
+  "end": 16.432,
+  "segment": "b_here",
+  "keyword": false
+ },
+ {
+  "word": "i'll",
+  "display": "I'll",
+  "start": 17.082,
+  "end": 17.244,
+  "segment": "p_get",
+  "keyword": false
+ },
+ {
+  "word": "get",
+  "display": "get",
+  "start": 17.274,
+  "end": 17.436,
+  "segment": "p_get",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it!",
+  "start": 17.466,
+  "end": 17.705,
+  "segment": "p_get",
+  "keyword": false
+ },
+ {
+  "word": "wait",
+  "display": "Wait\u2026",
+  "start": 19.255,
+  "end": 19.5,
+  "segment": "p_sink",
+  "keyword": false
+ },
+ {
+  "word": "pucks",
+  "display": "pucks",
+  "start": 19.53,
+  "end": 19.821,
+  "segment": "p_sink",
+  "keyword": false
+ },
+ {
+  "word": "sink",
+  "display": "SINK",
+  "start": 19.851,
+  "end": 20.096,
+  "segment": "p_sink",
+  "keyword": true
+ },
+ {
+  "word": "too",
+  "display": "too!",
+  "start": 20.126,
+  "end": 20.463,
+  "segment": "p_sink",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 21.413,
+  "end": 21.524,
+  "segment": "c_snacks",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 21.554,
+  "end": 21.76,
+  "segment": "c_snacks",
+  "keyword": false
+ },
+ {
+  "word": "there",
+  "display": "THERE!",
+  "start": 21.79,
+  "end": 22.233,
+  "segment": "c_snacks",
+  "keyword": true
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 22.263,
+  "end": 22.374,
+  "segment": "c_snacks",
+  "keyword": false
+ },
+ {
+  "word": "brought",
+  "display": "brought",
+  "start": 22.404,
+  "end": 22.799,
+  "segment": "c_snacks",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 22.829,
+  "end": 23.035,
+  "segment": "c_snacks",
+  "keyword": false
+ },
+ {
+  "word": "snacks",
+  "display": "snacks!",
+  "start": 23.065,
+  "end": 23.555,
+  "segment": "c_snacks",
+  "keyword": true
+ },
+ {
+  "word": "fine",
+  "display": "Fine.",
+  "start": 24.105,
+  "end": 24.548,
+  "segment": "b_goalie",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "Goalie",
+  "start": 24.578,
+  "end": 24.968,
+  "segment": "b_goalie",
+  "keyword": false
+ },
+ {
+  "word": "time",
+  "display": "time.",
+  "start": 24.998,
+  "end": 25.441,
+  "segment": "b_goalie",
+  "keyword": false
+ },
+ {
+  "word": "1995",
+  "display": "1995!",
+  "start": 27.391,
+  "end": 27.97,
+  "segment": "h_new",
+  "keyword": true
+ },
+ {
+  "word": "something",
+  "display": "Something",
+  "start": 28.0,
+  "end": 28.714,
+  "segment": "h_new",
+  "keyword": false
+ },
+ {
+  "word": "new",
+  "display": "NEW",
+  "start": 28.744,
+  "end": 29.052,
+  "segment": "h_new",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 29.082,
+  "end": 29.323,
+  "segment": "h_new",
+  "keyword": false
+ },
+ {
+  "word": "starting",
+  "display": "starting!",
+  "start": 29.353,
+  "end": 30.202,
+  "segment": "h_new",
+  "keyword": false
+ }
+]

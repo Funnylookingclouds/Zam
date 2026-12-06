@@ -1,0 +1,147 @@
+{
+ "id": "cup-ep0",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "p_pool",
+   "text": "The Stanley Cup is at the bottom of a pool?!",
+   "display": "The Stanley Cup\u2026 is at the BOTTOM of a POOL?!",
+   "pause_before": 1.4
+  },
+  {
+   "id": "b_how",
+   "text": "How did we get here?"
+  },
+  {
+   "id": "z_night",
+   "text": "Night shift! Time to polish the big one!",
+   "pause_before": 2.0
+  },
+  {
+   "id": "a_final",
+   "text": "Final's tomorrow. Polish it. Do not lose it.",
+   "display": "Final's tomorrow. Polish it. Do NOT lose it.",
+   "pause_before": 0.3
+  },
+  {
+   "id": "z_lose",
+   "text": "Lose it? Ha! What could go wrong?",
+   "pause_before": 0.2
+  },
+  {
+   "id": "h_portal",
+   "text": "That's a time portal! It's going back... to eighteen ninety-two!",
+   "display": "That's a TIME portal! It's going back\u2026 to 1892!",
+   "pause_before": 1.8
+  },
+  {
+   "id": "c_back",
+   "text": "Eighteen ninety-two? Back in my day... I was there!",
+   "display": "1892? Back in my day\u2026 I was THERE!"
+  },
+  {
+   "id": "p_lever",
+   "text": "Zam! What does this lever do?",
+   "display": "Zam! What does THIS lever do?",
+   "pause_before": 0.3
+  },
+  {
+   "id": "z_dont",
+   "text": "Don't pull th\u2014",
+   "display": "Don't pull th\u2014"
+  }
+ ]
+}

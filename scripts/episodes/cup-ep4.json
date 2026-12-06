@@ -1,0 +1,161 @@
+{
+ "id": "cup-ep4",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "h_carve",
+   "text": "Every winning team gets their names carved in.",
+   "pause_before": 1.6
+  },
+  {
+   "id": "h_hand",
+   "text": "By hand! Letter... by... letter.",
+   "display": "By hand! Letter\u2026 by\u2026 letter.",
+   "pause_before": 0.2
+  },
+  {
+   "id": "b_wrong",
+   "text": "What could go wrong?",
+   "pause_before": 0.4
+  },
+  {
+   "id": "p_q",
+   "text": "Boston... with cues?!",
+   "display": "BOSTON\u2026 with Q's?!",
+   "pause_before": 3.0
+  },
+  {
+   "id": "h_leaes",
+   "text": "And Toronto Maple Lee-ess! And New York Ill-landers!",
+   "display": "And Toronto Maple LEAES! And New York ILANDERS!",
+   "pause_before": 0.4
+  },
+  {
+   "id": "h_plante",
+   "text": "One goalie had his name spelled five different ways!",
+   "pause_before": 0.4
+  },
+  {
+   "id": "z_five",
+   "text": "Five? I can't even spell one!",
+   "display": "Five? I can't even spell ONE!",
+   "pause_before": 0.2
+  },
+  {
+   "id": "c_carved",
+   "text": "I was there! I carved Clubby!",
+   "display": "I was THERE! I carved 'CLUBBY'!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "a_twoy",
+   "text": "Two wise. Classic.",
+   "display": "Two Y's. Classic.",
+   "pause_before": 0.6
+  },
+  {
+   "id": "p_grab",
+   "text": "Grab it!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "h_splash",
+   "text": "Early nineteen nineties! Pittsburgh! I hear... splashing?",
+   "display": "Early 1990s! Pittsburgh! I hear\u2026 splashing?",
+   "pause_before": 1.0
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "cup-ep6",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "h_day",
+   "text": "Since nineteen ninety-five, every player gets the Cup for a day!",
+   "display": "Since 1995, every player gets the Cup for a day!",
+   "pause_before": 1.6
+  },
+  {
+   "id": "p_whole",
+   "text": "A whole day? What do they do with it?",
+   "display": "A WHOLE day? What do they DO with it?",
+   "pause_before": 0.2
+  },
+  {
+   "id": "a_safe",
+   "text": "Who keeps it safe?! Who's in charge?!",
+   "display": "Who keeps it safe?! Who's in CHARGE?!",
+   "pause_before": 3.6
+  },
+  {
+   "id": "h_keeper",
+   "text": "The Keeper of the Cup! He wears white gloves!",
+   "pause_before": 0.2
+  },
+  {
+   "id": "z_gloves",
+   "text": "White gloves? I've got ice-machine gloves!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "b_mess",
+   "text": "That's how we got into this mess.",
+   "pause_before": 0.6
+  },
+  {
+   "id": "c_invent",
+   "text": "I was there! I invented gloves!",
+   "display": "I was THERE! I invented gloves!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "x_no",
+   "text": "No you didn't!",
+   "display": "NO YOU DIDN'T!",
+   "pause_before": 0.1
+  },
+  {
+   "id": "h_hour",
+   "text": "The final is in one hour!",
+   "display": "The final is in ONE HOUR!",
+   "pause_before": 1.0
+  },
+  {
+   "id": "p_home",
+   "text": "Zam! Pull the lever! Take us home!",
+   "display": "Zam! Pull the lever! Take us HOME!",
+   "pause_before": 0.2
+  }
+ ]
+}

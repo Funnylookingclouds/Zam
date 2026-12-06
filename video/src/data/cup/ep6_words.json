@@ -1,0 +1,562 @@
+[
+ {
+  "word": "since",
+  "display": "Since",
+  "start": 1.6,
+  "end": 1.92,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "1995",
+  "display": "1995,",
+  "start": 1.95,
+  "end": 2.37,
+  "segment": "h_day",
+  "keyword": true
+ },
+ {
+  "word": "every",
+  "display": "every",
+  "start": 2.4,
+  "end": 2.72,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "player",
+  "display": "player",
+  "start": 2.75,
+  "end": 3.12,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "gets",
+  "display": "gets",
+  "start": 3.15,
+  "end": 3.42,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 3.45,
+  "end": 3.67,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "cup",
+  "display": "Cup",
+  "start": 3.7,
+  "end": 3.919,
+  "segment": "h_day",
+  "keyword": true
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 3.949,
+  "end": 4.169,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 4.199,
+  "end": 4.319,
+  "segment": "h_day",
+  "keyword": false
+ },
+ {
+  "word": "day",
+  "display": "day!",
+  "start": 4.349,
+  "end": 4.719,
+  "segment": "h_day",
+  "keyword": true
+ },
+ {
+  "word": "a",
+  "display": "A",
+  "start": 5.269,
+  "end": 5.329,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "whole",
+  "display": "WHOLE",
+  "start": 5.359,
+  "end": 5.537,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "day",
+  "display": "day?",
+  "start": 5.567,
+  "end": 5.775,
+  "segment": "p_whole",
+  "keyword": true
+ },
+ {
+  "word": "what",
+  "display": "What",
+  "start": 5.805,
+  "end": 5.953,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "do",
+  "display": "do",
+  "start": 5.983,
+  "end": 6.072,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 6.102,
+  "end": 6.251,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "do",
+  "display": "DO",
+  "start": 6.281,
+  "end": 6.37,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 6.4,
+  "end": 6.548,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it?",
+  "start": 6.578,
+  "end": 6.757,
+  "segment": "p_whole",
+  "keyword": false
+ },
+ {
+  "word": "who",
+  "display": "Who",
+  "start": 10.707,
+  "end": 10.855,
+  "segment": "a_safe",
+  "keyword": false
+ },
+ {
+  "word": "keeps",
+  "display": "keeps",
+  "start": 10.885,
+  "end": 11.106,
+  "segment": "a_safe",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 11.136,
+  "end": 11.249,
+  "segment": "a_safe",
+  "keyword": false
+ },
+ {
+  "word": "safe",
+  "display": "safe?!",
+  "start": 11.279,
+  "end": 11.571,
+  "segment": "a_safe",
+  "keyword": true
+ },
+ {
+  "word": "who's",
+  "display": "Who's",
+  "start": 11.601,
+  "end": 11.785,
+  "segment": "a_safe",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 11.815,
+  "end": 11.928,
+  "segment": "a_safe",
+  "keyword": false
+ },
+ {
+  "word": "charge",
+  "display": "CHARGE?!",
+  "start": 11.958,
+  "end": 12.322,
+  "segment": "a_safe",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "The",
+  "start": 12.872,
+  "end": 13.068,
+  "segment": "h_keeper",
+  "keyword": false
+ },
+ {
+  "word": "keeper",
+  "display": "Keeper",
+  "start": 13.098,
+  "end": 13.43,
+  "segment": "h_keeper",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 13.46,
+  "end": 13.611,
+  "segment": "h_keeper",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 13.641,
+  "end": 13.837,
+  "segment": "h_keeper",
+  "keyword": false
+ },
+ {
+  "word": "cup",
+  "display": "Cup!",
+  "start": 13.867,
+  "end": 14.199,
+  "segment": "h_keeper",
+  "keyword": true
+ },
+ {
+  "word": "he",
+  "display": "He",
+  "start": 14.229,
+  "end": 14.38,
+  "segment": "h_keeper",
+  "keyword": false
+ },
+ {
+  "word": "wears",
+  "display": "wears",
+  "start": 14.41,
+  "end": 14.697,
+  "segment": "h_keeper",
+  "keyword": false
+ },
+ {
+  "word": "white",
+  "display": "white",
+  "start": 14.727,
+  "end": 15.014,
+  "segment": "h_keeper",
+  "keyword": false
+ },
+ {
+  "word": "gloves",
+  "display": "gloves!",
+  "start": 15.044,
+  "end": 15.511,
+  "segment": "h_keeper",
+  "keyword": true
+ },
+ {
+  "word": "white",
+  "display": "White",
+  "start": 16.161,
+  "end": 16.482,
+  "segment": "z_gloves",
+  "keyword": false
+ },
+ {
+  "word": "gloves",
+  "display": "gloves?",
+  "start": 16.512,
+  "end": 17.034,
+  "segment": "z_gloves",
+  "keyword": true
+ },
+ {
+  "word": "i've",
+  "display": "I've",
+  "start": 17.064,
+  "end": 17.285,
+  "segment": "z_gloves",
+  "keyword": false
+ },
+ {
+  "word": "got",
+  "display": "got",
+  "start": 17.315,
+  "end": 17.536,
+  "segment": "z_gloves",
+  "keyword": false
+ },
+ {
+  "word": "icemachine",
+  "display": "ice-machine",
+  "start": 17.566,
+  "end": 18.138,
+  "segment": "z_gloves",
+  "keyword": false
+ },
+ {
+  "word": "gloves",
+  "display": "gloves!",
+  "start": 18.168,
+  "end": 18.69,
+  "segment": "z_gloves",
+  "keyword": true
+ },
+ {
+  "word": "that's",
+  "display": "That's",
+  "start": 19.64,
+  "end": 19.907,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "how",
+  "display": "how",
+  "start": 19.937,
+  "end": 20.119,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 20.149,
+  "end": 20.289,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "got",
+  "display": "got",
+  "start": 20.319,
+  "end": 20.501,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "into",
+  "display": "into",
+  "start": 20.531,
+  "end": 20.756,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "this",
+  "display": "this",
+  "start": 20.786,
+  "end": 21.011,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "mess",
+  "display": "mess.",
+  "start": 21.041,
+  "end": 21.393,
+  "segment": "b_mess",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 22.043,
+  "end": 22.174,
+  "segment": "c_invent",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 22.204,
+  "end": 22.443,
+  "segment": "c_invent",
+  "keyword": false
+ },
+ {
+  "word": "there",
+  "display": "THERE!",
+  "start": 22.473,
+  "end": 22.98,
+  "segment": "c_invent",
+  "keyword": true
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 23.01,
+  "end": 23.141,
+  "segment": "c_invent",
+  "keyword": false
+ },
+ {
+  "word": "invented",
+  "display": "invented",
+  "start": 23.171,
+  "end": 23.679,
+  "segment": "c_invent",
+  "keyword": false
+ },
+ {
+  "word": "gloves",
+  "display": "gloves!",
+  "start": 23.709,
+  "end": 24.27,
+  "segment": "c_invent",
+  "keyword": true
+ },
+ {
+  "word": "no",
+  "display": "NO",
+  "start": 24.72,
+  "end": 24.899,
+  "segment": "x_no",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "YOU",
+  "start": 24.929,
+  "end": 25.16,
+  "segment": "x_no",
+  "keyword": false
+ },
+ {
+  "word": "didn't",
+  "display": "DIDN'T!",
+  "start": 25.19,
+  "end": 25.682,
+  "segment": "x_no",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "The",
+  "start": 27.032,
+  "end": 27.216,
+  "segment": "h_hour",
+  "keyword": false
+ },
+ {
+  "word": "final",
+  "display": "final",
+  "start": 27.246,
+  "end": 27.515,
+  "segment": "h_hour",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 27.545,
+  "end": 27.686,
+  "segment": "h_hour",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 27.716,
+  "end": 27.857,
+  "segment": "h_hour",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "ONE",
+  "start": 27.887,
+  "end": 28.07,
+  "segment": "h_hour",
+  "keyword": false
+ },
+ {
+  "word": "hour",
+  "display": "HOUR!",
+  "start": 28.1,
+  "end": 28.455,
+  "segment": "h_hour",
+  "keyword": true
+ },
+ {
+  "word": "zam",
+  "display": "Zam!",
+  "start": 29.005,
+  "end": 29.213,
+  "segment": "p_home",
+  "keyword": false
+ },
+ {
+  "word": "pull",
+  "display": "Pull",
+  "start": 29.243,
+  "end": 29.392,
+  "segment": "p_home",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 29.422,
+  "end": 29.541,
+  "segment": "p_home",
+  "keyword": false
+ },
+ {
+  "word": "lever",
+  "display": "lever!",
+  "start": 29.571,
+  "end": 29.839,
+  "segment": "p_home",
+  "keyword": true
+ },
+ {
+  "word": "take",
+  "display": "Take",
+  "start": 29.869,
+  "end": 30.018,
+  "segment": "p_home",
+  "keyword": false
+ },
+ {
+  "word": "us",
+  "display": "us",
+  "start": 30.048,
+  "end": 30.138,
+  "segment": "p_home",
+  "keyword": false
+ },
+ {
+  "word": "home",
+  "display": "HOME!",
+  "start": 30.168,
+  "end": 30.406,
+  "segment": "p_home",
+  "keyword": true
+ }
+]

@@ -1,0 +1,159 @@
+{
+ "id": "cup-ep3",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "p_car",
+   "text": "A car full of champions! Going to a party!",
+   "pause_before": 1.6
+  },
+  {
+   "id": "b_flat",
+   "text": "Flat tire. Classic.",
+   "pause_before": 1.1
+  },
+  {
+   "id": "h_spare",
+   "text": "They took the Cup out... to reach the spare.",
+   "display": "They took the Cup out\u2026 to reach the spare.",
+   "pause_before": 0.2
+  },
+  {
+   "id": "z_nope",
+   "text": "Nope!",
+   "pause_before": 3.0
+  },
+  {
+   "id": "h_left",
+   "text": "They drove off and left it on the road!",
+   "pause_before": 1.0
+  },
+  {
+   "id": "a_zero",
+   "text": "Unbelievable! Zero security!",
+   "pause_before": 0.2
+  },
+  {
+   "id": "c_tire",
+   "text": "I was there! I fixed the tire!",
+   "display": "I was THERE! I fixed the tire!",
+   "pause_before": 0.2
+  },
+  {
+   "id": "b_stick",
+   "text": "You're a hockey stick.",
+   "pause_before": 0.1
+  },
+  {
+   "id": "h_back",
+   "text": "And when they came back... it was still there!",
+   "display": "And when they came back\u2026 it was still there!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "z_slow",
+   "text": "Okay, Cup. Nice and slow...",
+   "display": "Okay, Cup. Nice and slow\u2026",
+   "pause_before": 0.3
+  },
+  {
+   "id": "p_nooo",
+   "text": "Nooo! Where'd it go?!",
+   "display": "NOOO! Where'd it go?!",
+   "pause_before": 0.8
+  }
+ ]
+}

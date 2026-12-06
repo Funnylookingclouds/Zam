@@ -1,0 +1,156 @@
+{
+ "id": "cup-ep2",
+ "gap": 0.32,
+ "cast": {
+  "p": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 4
+  },
+  "b": {
+   "voice": "bm_lewis",
+   "speed": 1.02,
+   "pitch": -1
+  },
+  "h": {
+   "voice": "bm_fable",
+   "speed": 1.12,
+   "pitch": 2
+  },
+  "z": {
+   "voice": "am_michael",
+   "speed": 1.08,
+   "pitch": 3
+  },
+  "a": {
+   "voice": "am_fenrir",
+   "speed": 1.2,
+   "pitch": 2
+  },
+  "c": {
+   "voice": "am_santa",
+   "speed": 1.05,
+   "pitch": -1
+  },
+  "x": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pitch": 1
+  }
+ },
+ "keywords": [
+  "stanley",
+  "cup",
+  "pool",
+  "bottom",
+  "tiny",
+  "bowl",
+  "fifty",
+  "50",
+  "$50",
+  "million",
+  "guineas",
+  "canal",
+  "rideau",
+  "legend",
+  "ice",
+  "flat",
+  "classic",
+  "nope",
+  "road",
+  "there",
+  "q's",
+  "leaes",
+  "ilanders",
+  "five",
+  "clubby",
+  "y's",
+  "float",
+  "rock",
+  "sank",
+  "sink",
+  "snacks",
+  "1995",
+  "day",
+  "keeper",
+  "gloves",
+  "didn't",
+  "hour",
+  "home",
+  "lose",
+  "portal",
+  "1892",
+  "1905",
+  "1924",
+  "1990s",
+  "party",
+  "perfect",
+  "ever",
+  "octopus",
+  "trophy",
+  "safe",
+  "security",
+  "stick",
+  "lever",
+  "night"
+ ],
+ "segments": [
+  {
+   "id": "p_party",
+   "text": "A party! The team just won the Cup!",
+   "pause_before": 1.6
+  },
+  {
+   "id": "b_out",
+   "text": "And they're... carrying it outside?",
+   "display": "And they're\u2026 carrying it outside?",
+   "pause_before": 0.2
+  },
+  {
+   "id": "h_legend",
+   "text": "Legend says one player kicked it...",
+   "display": "Legend says one player kicked it\u2026",
+   "pause_before": 0.2
+  },
+  {
+   "id": "h_canal",
+   "text": "onto the frozen Rideau Canal!",
+   "display": "\u2026onto the frozen Rideau Canal!",
+   "pause_before": 3.0
+  },
+  {
+   "id": "z_ice",
+   "text": "Don't worry! Ice is my thing!",
+   "display": "Don't worry! Ice is MY thing!",
+   "pause_before": 0.6
+  },
+  {
+   "id": "h_found",
+   "text": "Legend says they found it the next day!",
+   "pause_before": 1.6
+  },
+  {
+   "id": "c_kick",
+   "text": "I was there! I kicked it... no I didn't.",
+   "display": "I was THERE! I kicked it\u2026 no I didn't.",
+   "pause_before": 0.2
+  },
+  {
+   "id": "p_gotcha",
+   "text": "Gotcha!",
+   "pause_before": 0.3
+  },
+  {
+   "id": "a_where",
+   "text": "Where now?!",
+   "display": "Where NOW?!",
+   "pause_before": 1.0
+  },
+  {
+   "id": "h_road",
+   "text": "Nineteen twenty-four. Somewhere... on the side of a road.",
+   "display": "1924. Somewhere\u2026 on the side of a road.",
+   "pause_before": 0.1
+  }
+ ]
+}
