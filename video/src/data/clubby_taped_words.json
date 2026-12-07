@@ -1,0 +1,290 @@
+[
+ {
+  "word": "ow",
+  "display": "OW!",
+  "start": 0.0,
+  "end": 0.301,
+  "segment": "c_crack",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "My",
+  "start": 0.331,
+  "end": 0.489,
+  "segment": "c_crack",
+  "keyword": false
+ },
+ {
+  "word": "blade",
+  "display": "blade",
+  "start": 0.519,
+  "end": 0.82,
+  "segment": "c_crack",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 0.85,
+  "end": 1.009,
+  "segment": "c_crack",
+  "keyword": false
+ },
+ {
+  "word": "cracking",
+  "display": "CRACKING!",
+  "start": 1.039,
+  "end": 1.623,
+  "segment": "c_crack",
+  "keyword": true
+ },
+ {
+  "word": "early",
+  "display": "Early",
+  "start": 1.953,
+  "end": 2.42,
+  "segment": "h_tape",
+  "keyword": false
+ },
+ {
+  "word": "1900s",
+  "display": "1900s",
+  "start": 2.45,
+  "end": 2.918,
+  "segment": "h_tape",
+  "keyword": true
+ },
+ {
+  "word": "fix",
+  "display": "fix:",
+  "start": 2.948,
+  "end": 3.274,
+  "segment": "h_tape",
+  "keyword": false
+ },
+ {
+  "word": "black",
+  "display": "black",
+  "start": 3.304,
+  "end": 3.772,
+  "segment": "h_tape",
+  "keyword": true
+ },
+ {
+  "word": "electrical",
+  "display": "electrical",
+  "start": 3.802,
+  "end": 4.626,
+  "segment": "h_tape",
+  "keyword": true
+ },
+ {
+  "word": "tape",
+  "display": "tape!",
+  "start": 4.656,
+  "end": 5.266,
+  "segment": "h_tape",
+  "keyword": true
+ },
+ {
+  "word": "ahhh",
+  "display": "Ahhh\u2026",
+  "start": 5.996,
+  "end": 6.261,
+  "segment": "c_ahh",
+  "keyword": false
+ },
+ {
+  "word": "finally",
+  "display": "finally",
+  "start": 6.291,
+  "end": 6.705,
+  "segment": "c_ahh",
+  "keyword": false
+ },
+ {
+  "word": "some",
+  "display": "some",
+  "start": 6.735,
+  "end": 7.0,
+  "segment": "c_ahh",
+  "keyword": false
+ },
+ {
+  "word": "bounce",
+  "display": "bounce",
+  "start": 7.03,
+  "end": 7.395,
+  "segment": "c_ahh",
+  "keyword": true
+ },
+ {
+  "word": "protection",
+  "display": "protection!",
+  "start": 7.425,
+  "end": 8.134,
+  "segment": "c_ahh",
+  "keyword": true
+ },
+ {
+  "word": "now",
+  "display": "Now",
+  "start": 8.464,
+  "end": 8.68,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 8.71,
+  "end": 8.827,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 8.857,
+  "end": 9.074,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "shoot",
+  "display": "shoot",
+  "start": 9.104,
+  "end": 9.418,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "slap",
+  "display": "slap",
+  "start": 9.448,
+  "end": 9.714,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "shots",
+  "display": "shots",
+  "start": 9.744,
+  "end": 10.058,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "even",
+  "display": "even",
+  "start": 10.088,
+  "end": 10.354,
+  "segment": "c_harder",
+  "keyword": false
+ },
+ {
+  "word": "harder",
+  "display": "HARDER!",
+  "start": 10.384,
+  "end": 10.895,
+  "segment": "c_harder",
+  "keyword": true
+ },
+ {
+  "word": "wait",
+  "display": "Wait\u2026",
+  "start": 11.225,
+  "end": 11.399,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "who",
+  "display": "who",
+  "start": 11.429,
+  "end": 11.569,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "are",
+  "display": "are",
+  "start": 11.599,
+  "end": 11.738,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 11.768,
+  "end": 11.908,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "shooting",
+  "display": "shooting?",
+  "start": 11.938,
+  "end": 12.349,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "hey",
+  "display": "Hey!",
+  "start": 13.579,
+  "end": 13.831,
+  "segment": "p_stuck",
+  "keyword": false
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 13.861,
+  "end": 13.972,
+  "segment": "p_stuck",
+  "keyword": false
+ },
+ {
+  "word": "stuck",
+  "display": "STUCK!",
+  "start": 14.002,
+  "end": 14.325,
+  "segment": "p_stuck",
+  "keyword": true
+ },
+ {
+  "word": "that's",
+  "display": "That's",
+  "start": 14.955,
+  "end": 15.236,
+  "segment": "b_control",
+  "keyword": false
+ },
+ {
+  "word": "called",
+  "display": "called",
+  "start": 15.266,
+  "end": 15.593,
+  "segment": "b_control",
+  "keyword": false
+ },
+ {
+  "word": "puck",
+  "display": "puck",
+  "start": 15.623,
+  "end": 15.86,
+  "segment": "b_control",
+  "keyword": true
+ },
+ {
+  "word": "control",
+  "display": "control.",
+  "start": 15.89,
+  "end": 16.394,
+  "segment": "b_control",
+  "keyword": true
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "id": "clubby-taped",
+ "gap": 0.3,
+ "cast": {
+  "c": {"voice": "am_santa", "speed": 1.08, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1}
+ },
+ "keywords": ["cracking", "1900s", "black", "electrical", "tape", "bounce", "protection", "harder", "stuck", "puck", "control"],
+ "segments": [
+  {"id": "c_crack", "text": "Ow! My blade is cracking!", "display": "OW! My blade is CRACKING!"},
+  {"id": "h_tape", "text": "Early 1900s fix: black electrical tape!", "tts": "Early nineteen-hundreds fix: black electrical tape!"},
+  {"id": "c_ahh", "text": "Ahhh... finally some bounce protection!", "display": "Ahhh… finally some bounce protection!", "pause_before": 0.4},
+  {"id": "c_harder", "text": "Now I can shoot slap shots even harder!", "display": "Now I can shoot slap shots even HARDER!"},
+  {"id": "p_wait", "text": "Wait... who are you shooting?", "display": "Wait… who are you shooting?"},
+  {"id": "p_stuck", "text": "Hey! I'm stuck!", "display": "Hey! I'm STUCK!", "pause_before": 0.9},
+  {"id": "b_control", "text": "That's called puck control.", "pause_before": 0.3}
+ ]
+}

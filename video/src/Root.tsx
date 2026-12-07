@@ -36,6 +36,7 @@ import { RetroPuckySlapShot, RETRO_PUCKY_SLAPSHOT_FRAMES } from "./episodes/retr
 import { RetroPuckyIron, RETRO_PUCKY_IRON_FRAMES } from "./episodes/retro_pucky_iron";
 import { RetroZamDrift, RETRO_ZAM_DRIFT_FRAMES } from "./episodes/retro_zam_drift";
 import { RetroPuckyMade, RETRO_PUCKY_MADE_FRAMES } from "./episodes/retro_pucky_made";
+import { RetroClubbyTaped, RETRO_CLUBBY_TAPED_FRAMES } from "./episodes/retro_clubby_taped";
 import { PilotCupStyles, PILOT_CUP_STYLES_FRAMES } from "./episodes/pilot_cup_styles";
 import { PilotCupStyles2, PILOT_CUP_STYLES2_FRAMES } from "./episodes/pilot_cup_styles2";
 import { CupEp0, CUP_EP0_FRAMES } from "./episodes/cup/ep0";
@@ -153,6 +154,7 @@ export const Root: React.FC = () => (
     <Composition id="RetroPuckyIron" component={RetroPuckyIron} durationInFrames={RETRO_PUCKY_IRON_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroZamDrift" component={RetroZamDrift} durationInFrames={RETRO_ZAM_DRIFT_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroPuckyMade" component={RetroPuckyMade} durationInFrames={RETRO_PUCKY_MADE_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="RetroClubbyTaped" component={RetroClubbyTaped} durationInFrames={RETRO_CLUBBY_TAPED_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles" component={PilotCupStyles} durationInFrames={PILOT_CUP_STYLES_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles2" component={PilotCupStyles2} durationInFrames={PILOT_CUP_STYLES2_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp0" component={CupEp0} durationInFrames={CUP_EP0_FRAMES} fps={60} width={1080} height={1920} />
