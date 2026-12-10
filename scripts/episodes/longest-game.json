@@ -1,0 +1,27 @@
+{
+ "id": "longest-game",
+ "gap": 0.3,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "a": {"voice": "am_fenrir", "speed": 1.2, "pitch": 2},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1}
+ },
+ "keywords": ["2:25", "morning", "1936", "overtime", "ice", "score", "sixth", "goal", "mud", "one"],
+ "segments": [
+  {"id": "p_morning", "text": "This hockey game ended at 2:25 in the morning!", "display": "This hockey game ended at 2:25 in the MORNING!", "tts": "This hockey game ended at two twenty-five in the morning!"},
+  {"id": "h_when", "text": "1936. Detroit versus the Montreal Maroons!", "tts": "Nineteen thirty-six. Detroit versus the Montreal Maroons!"},
+  {"id": "h_tied", "text": "Tied after three periods. Overtime!"},
+  {"id": "z_ice1", "text": "Ice time!"},
+  {"id": "h_two", "text": "Overtime two... three...", "display": "Overtime two… three…"},
+  {"id": "z_ice2", "text": "Ice... time...", "display": "Ice… time…", "tts": "Ice. Time."},
+  {"id": "a_score", "text": "Four! Five! Somebody score!", "display": "Four! FIVE! Somebody SCORE!"},
+  {"id": "z_ice3", "text": "Ice... zzz.", "display": "Ice… zzz.", "tts": "Ice. Zzzzz."},
+  {"id": "h_sixth", "text": "Sixth overtime...", "display": "Sixth overtime…"},
+  {"id": "p_goal", "text": "Goal!", "display": "GOAL!"},
+  {"id": "h_mud", "text": "Scored by a guy named... Mud!", "display": "Scored by a guy named… MUD!"},
+  {"id": "b_one", "text": "Six overtimes. One goal.", "display": "Six overtimes. ONE goal."},
+  {"id": "z_miss", "text": "Did I miss anything?", "display": "…Did I miss anything?"}
+ ]
+}

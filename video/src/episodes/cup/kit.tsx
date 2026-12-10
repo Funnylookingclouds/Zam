@@ -58,6 +58,8 @@ export type PartDef = {
   sfx?: [string, number, number, number?][]; build: (c: Ctx) => { scene: React.ReactNode; over?: React.ReactNode };
   musicVol?: (t: number, speaking: boolean) => number; tunnelIn?: boolean; tunnelOut?: number; title: string;
   quiz?: { at: number; q: string; dur?: number }; cards?: CardSpec[]; noCaption?: (t: number) => boolean;
+  /** custom progress meter labels + current index over time (defaults: the Cup chapters); octoTotal 0 hides the counter */
+  meter?: string[]; meterAt?: (t: number) => number; octoTotal?: number;
 };
 export const remap = (raw: W[], shift: Record<string, number> = {}) => {
   const SRC: Record<string, [number, number]> = {};
@@ -223,10 +225,10 @@ export const CupPart: React.FC<{ def: PartDef }> = ({ def }) => {
 
       {/* chapter meter */}
       <div style={{ position: "absolute", top: 118, left: 40, display: "flex", gap: 6, fontFamily: KID_FONT, fontWeight: 700 }}>
-        {CHAPTERS.map((y, i) => <div key={i} style={{ minWidth: 76, textAlign: "center", padding: "4px 6px", borderRadius: 10, fontSize: i === def.chapter ? 28 : 20, background: i === def.chapter ? "#ffd23f" : i < def.chapter ? "#5a4a6a" : "#1a0f1f88", color: i === def.chapter ? "#1a0f1f" : "#fff", border: "3px solid #1a0f1f", transform: i === def.chapter ? `scale(${1 + 0.15 * Math.max(0, 1 - (t - 0.5) / 0.3) * (t > 0.5 ? 1 : 0)})` : undefined }}>{y}</div>)}
+        {(def.meter ?? CHAPTERS).map((y, i) => { const ch = def.meterAt ? def.meterAt(t) : def.chapter; return <div key={i} style={{ minWidth: 76, textAlign: "center", padding: "4px 6px", borderRadius: 10, fontSize: i === ch ? 28 : 20, background: i === ch ? "#ffd23f" : i < ch ? "#5a4a6a" : "#1a0f1f88", color: i === ch ? "#1a0f1f" : "#fff", border: "3px solid #1a0f1f", transform: i === ch ? `scale(${1 + 0.15 * Math.max(0, 1 - (t - 0.5) / 0.3) * (t > 0.5 ? 1 : 0)})` : undefined }}>{y}</div>; })}
       </div>
       {/* octopus counter */}
-      <div style={{ position: "absolute", top: 56, right: 190, padding: "4px 14px", borderRadius: 12, background: octoPing ? "#ff7ab6" : "#1a0f1fcc", border: "4px solid #fff", fontFamily: KID_FONT, fontWeight: 700, fontSize: 32, color: "#fff", transform: `scale(${octoPing ? 1.25 - (t - def.octoAt) * 0.4 : 1})` }}>🐙 {octoN}/8</div>
+      {(def.octoTotal ?? 8) > 0 && <div style={{ position: "absolute", top: 56, right: 190, padding: "4px 14px", borderRadius: 12, background: octoPing ? "#ff7ab6" : "#1a0f1fcc", border: "4px solid #fff", fontFamily: KID_FONT, fontWeight: 700, fontSize: 32, color: "#fff", transform: `scale(${octoPing ? 1.25 - (t - def.octoAt) * 0.4 : 1})` }}>🐙 {octoN}/{def.octoTotal ?? 8}</div>}
       <div style={{ position: "absolute", top: 56, left: 40, padding: "6px 16px", border: "4px solid #fff", borderRadius: 12, fontFamily: KID_FONT, fontWeight: 700, fontSize: 30, color: "#fff", background: "#1a0f1fcc", letterSpacing: 2 }}>ZAM · {def.title}</div>
       <div style={{ position: "absolute", inset: 0, background: "#000", opacity: interpolate(t, [def.end - 0.1, def.end], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />
     </AbsoluteFill>
