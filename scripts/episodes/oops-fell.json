@@ -1,0 +1,28 @@
+{
+ "id": "oops-fell",
+ "gap": 0.3,
+ "cast": {
+  "c": {"voice": "am_santa", "speed": 1.08, "pitch": -1},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3}
+ },
+ "keywords": ["stand", "shoot", "oops", "penalty", "falling", "again", "accidentally", "slippery", "shiny", "1918", "nap", "awake", "save"],
+ "segments": [
+  {"id": "c_rule", "text": "Rule one: goalies must stand up!", "display": "Rule one: goalies must STAND UP!"},
+  {"id": "p_shoot", "text": "Okay... shoot!", "display": "Okay… SHOOT!"},
+  {"id": "b_oops1", "text": "Oops.", "pause_before": 0.4},
+  {"id": "c_pen", "text": "Penalty! No falling!", "display": "PENALTY! No falling!"},
+  {"id": "p_again", "text": "Again!"},
+  {"id": "b_oops2", "text": "Oops... again.", "display": "Oops… again.", "pause_before": 0.4},
+  {"id": "h_real", "text": "Real goalie Clint Benedict kept accidentally falling!", "display": "Real goalie Clint Benedict kept \"accidentally\" falling!"},
+  {"id": "b_slip", "text": "The ice is slippery."},
+  {"id": "z_shiny", "text": "Sorry! Extra shiny!"},
+  {"id": "c_oops", "text": "Oops.", "pause_before": 0.3},
+  {"id": "h_1918", "text": "So in 1918, the NHL changed the rule!", "tts": "So in nineteen eighteen, the N H L changed the rule!"},
+  {"id": "b_nap", "text": "Finally. Nap time."},
+  {"id": "p_awake", "text": "He's not even awake!", "display": "He's not even AWAKE!"},
+  {"id": "b_save", "text": "...Save.", "display": "…Save.", "pause_before": 0.3}
+ ]
+}

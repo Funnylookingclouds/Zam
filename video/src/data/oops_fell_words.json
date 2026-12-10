@@ -1,0 +1,370 @@
+[
+ {
+  "word": "rule",
+  "display": "Rule",
+  "start": 0.0,
+  "end": 0.311,
+  "segment": "c_rule",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one:",
+  "start": 0.341,
+  "end": 0.595,
+  "segment": "c_rule",
+  "keyword": false
+ },
+ {
+  "word": "goalies",
+  "display": "goalies",
+  "start": 0.625,
+  "end": 1.106,
+  "segment": "c_rule",
+  "keyword": false
+ },
+ {
+  "word": "must",
+  "display": "must",
+  "start": 1.136,
+  "end": 1.447,
+  "segment": "c_rule",
+  "keyword": false
+ },
+ {
+  "word": "stand",
+  "display": "STAND",
+  "start": 1.477,
+  "end": 1.845,
+  "segment": "c_rule",
+  "keyword": true
+ },
+ {
+  "word": "up",
+  "display": "UP!",
+  "start": 1.875,
+  "end": 2.243,
+  "segment": "c_rule",
+  "keyword": false
+ },
+ {
+  "word": "okay",
+  "display": "Okay\u2026",
+  "start": 2.573,
+  "end": 2.843,
+  "segment": "p_shoot",
+  "keyword": false
+ },
+ {
+  "word": "shoot",
+  "display": "SHOOT!",
+  "start": 2.873,
+  "end": 3.345,
+  "segment": "p_shoot",
+  "keyword": true
+ },
+ {
+  "word": "oops",
+  "display": "Oops.",
+  "start": 4.075,
+  "end": 4.581,
+  "segment": "b_oops1",
+  "keyword": true
+ },
+ {
+  "word": "penalty",
+  "display": "PENALTY!",
+  "start": 4.911,
+  "end": 5.595,
+  "segment": "c_pen",
+  "keyword": true
+ },
+ {
+  "word": "no",
+  "display": "No",
+  "start": 5.625,
+  "end": 5.833,
+  "segment": "c_pen",
+  "keyword": false
+ },
+ {
+  "word": "falling",
+  "display": "falling!",
+  "start": 5.863,
+  "end": 6.547,
+  "segment": "c_pen",
+  "keyword": true
+ },
+ {
+  "word": "again",
+  "display": "Again!",
+  "start": 6.877,
+  "end": 7.35,
+  "segment": "p_again",
+  "keyword": true
+ },
+ {
+  "word": "oops",
+  "display": "Oops\u2026",
+  "start": 8.08,
+  "end": 8.431,
+  "segment": "b_oops2",
+  "keyword": true
+ },
+ {
+  "word": "again",
+  "display": "again.",
+  "start": 8.461,
+  "end": 9.067,
+  "segment": "b_oops2",
+  "keyword": true
+ },
+ {
+  "word": "real",
+  "display": "Real",
+  "start": 9.397,
+  "end": 9.695,
+  "segment": "h_real",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 9.725,
+  "end": 10.133,
+  "segment": "h_real",
+  "keyword": false
+ },
+ {
+  "word": "clint",
+  "display": "Clint",
+  "start": 10.163,
+  "end": 10.516,
+  "segment": "h_real",
+  "keyword": false
+ },
+ {
+  "word": "benedict",
+  "display": "Benedict",
+  "start": 10.546,
+  "end": 11.063,
+  "segment": "h_real",
+  "keyword": false
+ },
+ {
+  "word": "kept",
+  "display": "kept",
+  "start": 11.093,
+  "end": 11.391,
+  "segment": "h_real",
+  "keyword": false
+ },
+ {
+  "word": "accidentally",
+  "display": "\"accidentally\"",
+  "start": 11.421,
+  "end": 12.157,
+  "segment": "h_real",
+  "keyword": true
+ },
+ {
+  "word": "falling",
+  "display": "falling!",
+  "start": 12.187,
+  "end": 12.814,
+  "segment": "h_real",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "The",
+  "start": 13.144,
+  "end": 13.382,
+  "segment": "b_slip",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "ice",
+  "start": 13.412,
+  "end": 13.649,
+  "segment": "b_slip",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 13.679,
+  "end": 13.864,
+  "segment": "b_slip",
+  "keyword": false
+ },
+ {
+  "word": "slippery",
+  "display": "slippery.",
+  "start": 13.894,
+  "end": 14.559,
+  "segment": "b_slip",
+  "keyword": true
+ },
+ {
+  "word": "sorry",
+  "display": "Sorry!",
+  "start": 14.889,
+  "end": 15.353,
+  "segment": "z_shiny",
+  "keyword": false
+ },
+ {
+  "word": "extra",
+  "display": "Extra",
+  "start": 15.383,
+  "end": 15.699,
+  "segment": "z_shiny",
+  "keyword": false
+ },
+ {
+  "word": "shiny",
+  "display": "shiny!",
+  "start": 15.729,
+  "end": 16.193,
+  "segment": "z_shiny",
+  "keyword": true
+ },
+ {
+  "word": "oops",
+  "display": "Oops.",
+  "start": 16.823,
+  "end": 17.336,
+  "segment": "c_oops",
+  "keyword": true
+ },
+ {
+  "word": "so",
+  "display": "So",
+  "start": 17.666,
+  "end": 17.867,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 17.897,
+  "end": 18.099,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "1918",
+  "display": "1918,",
+  "start": 18.129,
+  "end": 18.619,
+  "segment": "h_1918",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 18.649,
+  "end": 18.908,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "nhl",
+  "display": "NHL",
+  "start": 18.938,
+  "end": 19.198,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "changed",
+  "display": "changed",
+  "start": 19.228,
+  "end": 19.718,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 19.748,
+  "end": 20.007,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "rule",
+  "display": "rule!",
+  "start": 20.037,
+  "end": 20.528,
+  "segment": "h_1918",
+  "keyword": false
+ },
+ {
+  "word": "finally",
+  "display": "Finally.",
+  "start": 20.858,
+  "end": 21.521,
+  "segment": "b_nap",
+  "keyword": false
+ },
+ {
+  "word": "nap",
+  "display": "Nap",
+  "start": 21.551,
+  "end": 21.81,
+  "segment": "b_nap",
+  "keyword": true
+ },
+ {
+  "word": "time",
+  "display": "time.",
+  "start": 21.84,
+  "end": 22.33,
+  "segment": "b_nap",
+  "keyword": false
+ },
+ {
+  "word": "he's",
+  "display": "He's",
+  "start": 22.66,
+  "end": 22.814,
+  "segment": "p_awake",
+  "keyword": false
+ },
+ {
+  "word": "not",
+  "display": "not",
+  "start": 22.844,
+  "end": 22.998,
+  "segment": "p_awake",
+  "keyword": false
+ },
+ {
+  "word": "even",
+  "display": "even",
+  "start": 23.028,
+  "end": 23.219,
+  "segment": "p_awake",
+  "keyword": false
+ },
+ {
+  "word": "awake",
+  "display": "AWAKE!",
+  "start": 23.249,
+  "end": 23.588,
+  "segment": "p_awake",
+  "keyword": true
+ },
+ {
+  "word": "save",
+  "display": "\u2026Save.",
+  "start": 24.218,
+  "end": 24.889,
+  "segment": "b_save",
+  "keyword": true
+ }
+]
