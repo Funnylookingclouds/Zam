@@ -1,0 +1,250 @@
+[
+ {
+  "word": "step",
+  "display": "Step",
+  "start": 0.0,
+  "end": 0.315,
+  "segment": "c_step4",
+  "keyword": false
+ },
+ {
+  "word": "four",
+  "display": "four:",
+  "start": 0.345,
+  "end": 0.661,
+  "segment": "c_step4",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 0.691,
+  "end": 0.949,
+  "segment": "c_step4",
+  "keyword": false
+ },
+ {
+  "word": "freezer",
+  "display": "FREEZER!",
+  "start": 0.979,
+  "end": 1.64,
+  "segment": "c_step4",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "The",
+  "start": 1.97,
+  "end": 2.115,
+  "segment": "p_what",
+  "keyword": false
+ },
+ {
+  "word": "what",
+  "display": "WHAT?",
+  "start": 2.145,
+  "end": 2.432,
+  "segment": "p_what",
+  "keyword": true
+ },
+ {
+  "word": "game",
+  "display": "Game",
+  "start": 2.762,
+  "end": 3.001,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "pucks",
+  "display": "pucks",
+  "start": 3.031,
+  "end": 3.314,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "are",
+  "display": "are",
+  "start": 3.344,
+  "end": 3.538,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "frozen",
+  "display": "frozen,",
+  "start": 3.568,
+  "end": 4.031,
+  "segment": "c_frozen",
+  "keyword": true
+ },
+ {
+  "word": "so",
+  "display": "so",
+  "start": 4.061,
+  "end": 4.21,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 4.24,
+  "end": 4.479,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "don't",
+  "display": "don't",
+  "start": 4.509,
+  "end": 4.748,
+  "segment": "c_frozen",
+  "keyword": false
+ },
+ {
+  "word": "bounce",
+  "display": "bounce!",
+  "start": 4.778,
+  "end": 5.241,
+  "segment": "c_frozen",
+  "keyword": true
+ },
+ {
+  "word": "bbbbrrr",
+  "display": "B-b-b-BRRR!",
+  "start": 5.571,
+  "end": 6.938,
+  "segment": "p_brr",
+  "keyword": false
+ },
+ {
+  "word": "why",
+  "display": "Why",
+  "start": 7.268,
+  "end": 7.479,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "am",
+  "display": "am",
+  "start": 7.509,
+  "end": 7.672,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I\u2026",
+  "start": 7.702,
+  "end": 7.816,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "purple",
+  "display": "PURPLE?!",
+  "start": 7.846,
+  "end": 8.346,
+  "segment": "p_purple",
+  "keyword": true
+ },
+ {
+  "word": "purple",
+  "display": "Purple",
+  "start": 8.676,
+  "end": 9.088,
+  "segment": "c_means",
+  "keyword": true
+ },
+ {
+  "word": "means",
+  "display": "means",
+  "start": 9.118,
+  "end": 9.475,
+  "segment": "c_means",
+  "keyword": false
+ },
+ {
+  "word": "cold",
+  "display": "cold.",
+  "start": 9.505,
+  "end": 9.972,
+  "segment": "c_means",
+  "keyword": true
+ },
+ {
+  "word": "clear",
+  "display": "Clear",
+  "start": 10.002,
+  "end": 10.359,
+  "segment": "c_means",
+  "keyword": true
+ },
+ {
+  "word": "means",
+  "display": "means",
+  "start": 10.389,
+  "end": 10.746,
+  "segment": "c_means",
+  "keyword": false
+ },
+ {
+  "word": "warm",
+  "display": "warm!",
+  "start": 10.776,
+  "end": 11.243,
+  "segment": "c_means",
+  "keyword": true
+ },
+ {
+  "word": "you're",
+  "display": "You're",
+  "start": 11.573,
+  "end": 11.924,
+  "segment": "c_swap",
+  "keyword": false
+ },
+ {
+  "word": "warm",
+  "display": "warm.",
+  "start": 11.954,
+  "end": 12.414,
+  "segment": "c_swap",
+  "keyword": true
+ },
+ {
+  "word": "swap",
+  "display": "SWAP!",
+  "start": 12.444,
+  "end": 12.905,
+  "segment": "c_swap",
+  "keyword": true
+ },
+ {
+  "word": "worst",
+  "display": "WORST.",
+  "start": 13.235,
+  "end": 13.528,
+  "segment": "p_worst",
+  "keyword": true
+ },
+ {
+  "word": "day",
+  "display": "DAY.",
+  "start": 13.558,
+  "end": 13.787,
+  "segment": "p_worst",
+  "keyword": true
+ },
+ {
+  "word": "ever",
+  "display": "EVER!",
+  "start": 13.817,
+  "end": 14.078,
+  "segment": "p_worst",
+  "keyword": true
+ }
+]

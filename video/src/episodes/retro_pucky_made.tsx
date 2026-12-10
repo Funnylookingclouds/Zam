@@ -39,11 +39,11 @@ const CHUNKS: W[][] = (() => {
 const hopOnBeat = (t: number, h: number) => Math.abs(Math.sin(Math.PI * t / BEAT)) * h;
 
 // ---------------- factory set ----------------
-const Gear: React.FC<{ x: number; y: number; r: number; a: number }> = ({ x, y, r, a }) => <g transform={`translate(${x},${y}) rotate(${a})`}>
+export const Gear: React.FC<{ x: number; y: number; r: number; a: number }> = ({ x, y, r, a }) => <g transform={`translate(${x},${y}) rotate(${a})`}>
   {Array.from({ length: 10 }).map((_, i) => <rect key={i} x={-r * 0.14} y={-r - r * 0.22} width={r * 0.28} height={r * 0.4} fill="#8f7f5e" stroke={INK} strokeWidth={5} transform={`rotate(${i * 36})`} />)}
   <circle r={r} fill="#8f7f5e" stroke={INK} strokeWidth={6} /><circle r={r * 0.32} fill="#cdbd98" stroke={INK} strokeWidth={5} />
 </g>;
-const Factory: React.FC<{ t: number; belt: number }> = ({ t, belt }) => <g>
+export const Factory: React.FC<{ t: number; belt: number }> = ({ t, belt }) => <g>
   <rect width={1080} height={1920} fill="#d8caa9" />
   {Array.from({ length: 24 }).map((_, r) => <path key={r} d={`M0 ${r * 60} H1080`} stroke="#c4b48f" strokeWidth={4} />)}
   {Array.from({ length: 24 }).map((_, r) => Array.from({ length: 8 }).map((__, c) => <path key={`${r}-${c}`} d={`M${c * 150 + (r % 2) * 75} ${r * 60} v60`} stroke="#c4b48f" strokeWidth={4} />))}

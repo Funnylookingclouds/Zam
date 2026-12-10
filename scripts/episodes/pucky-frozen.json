@@ -1,0 +1,19 @@
+{
+ "id": "pucky-frozen",
+ "gap": 0.3,
+ "cast": {
+  "c": {"voice": "am_santa", "speed": 1.08, "pitch": -1},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4}
+ },
+ "keywords": ["freezer", "what", "frozen", "bounce", "purple", "cold", "clear", "warm", "swap", "worst", "day", "ever"],
+ "segments": [
+  {"id": "c_step4", "text": "Step four: the freezer!", "display": "Step four: the FREEZER!"},
+  {"id": "p_what", "text": "The what?", "display": "The WHAT?"},
+  {"id": "c_frozen", "text": "Game pucks are frozen, so they don't bounce!", "display": "Game pucks are frozen, so they don't bounce!"},
+  {"id": "p_brr", "text": "Buh, buh, buh, brrrr!", "display": "B-b-b-BRRR!"},
+  {"id": "p_purple", "text": "Why am I... purple?!", "display": "Why am I… PURPLE?!"},
+  {"id": "c_means", "text": "Purple means cold. Clear means warm!", "display": "Purple means cold. Clear means warm!"},
+  {"id": "c_swap", "text": "You're warm. Swap!", "display": "You're warm. SWAP!"},
+  {"id": "p_worst", "text": "Worst. Day. Ever!", "display": "WORST. DAY. EVER!"}
+ ]
+}
