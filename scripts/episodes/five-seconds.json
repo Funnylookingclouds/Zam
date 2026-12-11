@@ -1,0 +1,20 @@
+{
+ "id": "five-seconds",
+ "gap": 0.25,
+ "cast": {
+  "h": {"voice": "bm_fable", "speed": 1.15, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.1, "pitch": -1},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "p": {"voice": "am_puck", "speed": 1.15, "pitch": 4}
+ },
+ "keywords": ["faceoff", "five", "seconds", "fastest", "goal", "blinked", "again", "nooo"],
+ "segments": [
+  {"id": "c_face", "text": "Faceoff!", "display": "FACEOFF!"},
+  {"id": "p_wait", "text": "Wait, I'm not ready!", "display": "Wait, I'm not rea—"},
+  {"id": "p_five", "text": "Five seconds?!", "display": "…FIVE seconds?!"},
+  {"id": "h_fast", "text": "Fastest goal from a game's start: five seconds!", "display": "Fastest goal from a game's start: FIVE seconds!"},
+  {"id": "b_blink", "text": "I blinked.", "display": "I blinked."},
+  {"id": "c_again", "text": "Again!", "display": "AGAIN!"},
+  {"id": "p_no", "text": "Nooooo!", "display": "NOOO—"}
+ ]
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "word": "faceoff",
+  "display": "FACEOFF!",
+  "start": 0.0,
+  "end": 0.6,
+  "segment": "c_face",
+  "keyword": true
+ },
+ {
+  "word": "wait",
+  "display": "Wait,",
+  "start": 0.88,
+  "end": 1.188,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 1.218,
+  "end": 1.338,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "not",
+  "display": "not",
+  "start": 1.368,
+  "end": 1.526,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "rea",
+  "display": "rea\u2014",
+  "start": 1.556,
+  "end": 1.714,
+  "segment": "p_wait",
+  "keyword": false
+ },
+ {
+  "word": "five",
+  "display": "\u2026FIVE",
+  "start": 1.994,
+  "end": 2.226,
+  "segment": "p_five",
+  "keyword": true
+ },
+ {
+  "word": "seconds",
+  "display": "seconds?!",
+  "start": 2.256,
+  "end": 2.748,
+  "segment": "p_five",
+  "keyword": true
+ },
+ {
+  "word": "fastest",
+  "display": "Fastest",
+  "start": 3.028,
+  "end": 3.414,
+  "segment": "h_fast",
+  "keyword": true
+ },
+ {
+  "word": "goal",
+  "display": "goal",
+  "start": 3.444,
+  "end": 3.691,
+  "segment": "h_fast",
+  "keyword": true
+ },
+ {
+  "word": "from",
+  "display": "from",
+  "start": 3.721,
+  "end": 3.969,
+  "segment": "h_fast",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 3.999,
+  "end": 4.107,
+  "segment": "h_fast",
+  "keyword": false
+ },
+ {
+  "word": "game's",
+  "display": "game's",
+  "start": 4.137,
+  "end": 4.431,
+  "segment": "h_fast",
+  "keyword": false
+ },
+ {
+  "word": "start",
+  "display": "start:",
+  "start": 4.461,
+  "end": 4.754,
+  "segment": "h_fast",
+  "keyword": false
+ },
+ {
+  "word": "five",
+  "display": "FIVE",
+  "start": 4.784,
+  "end": 5.031,
+  "segment": "h_fast",
+  "keyword": true
+ },
+ {
+  "word": "seconds",
+  "display": "seconds!",
+  "start": 5.061,
+  "end": 5.586,
+  "segment": "h_fast",
+  "keyword": true
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 5.866,
+  "end": 5.991,
+  "segment": "b_blink",
+  "keyword": false
+ },
+ {
+  "word": "blinked",
+  "display": "blinked.",
+  "start": 6.021,
+  "end": 6.612,
+  "segment": "b_blink",
+  "keyword": true
+ },
+ {
+  "word": "again",
+  "display": "AGAIN!",
+  "start": 6.892,
+  "end": 7.463,
+  "segment": "c_again",
+  "keyword": true
+ },
+ {
+  "word": "nooo",
+  "display": "NOOO\u2014",
+  "start": 7.743,
+  "end": 8.212,
+  "segment": "p_no",
+  "keyword": true
+ }
+]
