@@ -22,7 +22,7 @@ Older styles (2.5D Arena 2.0, Flat, paper boards, Special Edition toon, Hockey L
 * **Camera:** stage positions per head (back row Helmy/Zam/Clubby, front row Agenty/Pucky/Biscuit); cut to the speaker's close-up (zoom 1.5–1.85), reaction cut-aways for gags, punch-ins on punchline words, whip-cut blur on most cuts, wide shot for the final gag + outro. **Clamp the camera so the set edge never shows.**
 * **Graphics:** facts appear on bouncy `Card` pop-ups at the top (big number + short label + "source: NHL.com"), never covering faces; props pop in on the gag (ice-cream, ice block, frost, raining pucks, 20 mini Puckys, "SIGNED!" stamp).
 * **Captions:** `KidCaption` – 1–3 word chunks, white Fredoka with thick outline, keywords mustard `#ffd23f`, at y ≈ 1560. Safe zones: right 170 px, bottom 300 px.
-* **Every episode:** start in the action at 0.0 s (no intro); `Watermark` chip (ZAM + `<TITLE>` tag); a hidden 🐙 octopus in 2–3 shots; ~3 s outro with all heads laughing + confetti + "FOLLOW FOR MORE!" → "DID YOU FIND THE OCTOPUS?".
+* **Every episode:** start in the action at 0.0 s (no intro, **no title card**); `Watermark` chip (ZAM + `<TITLE>` tag); a hidden 🐙 octopus in 2–3 shots; outro **≤ 1 s** (or none – a seamless loop is better); "FOLLOW" can be a small chip mid-video instead.
 * **Music & SFX:** `music_happy.mp3` ≈ 0.2 under dialogue, 0.4 under outro; whoosh on whip cuts, pop on gags, chime on fact cards, crowd laugh on the punchline.
 
 ## Cast & voices (local Kokoro-82M, Apache-2.0 – free, commercial use OK)
@@ -36,6 +36,16 @@ Older styles (2.5D Arena 2.0, Flat, paper boards, Special Edition toon, Hockey L
 | Agenty | purple head, slick hair, sunglasses, pink bow tie | fast-talking agent, "Sign here." | `am_fenrir` | +2 | 1.25 |
 Pucky + Biscuit (+ Zam) every episode; 4–6 heads per episode is fine since lines are tiny.
 
+## Retention rules (owner analytics, Dec 2026)
+What the channel data shows: 11–13 s retro loops win (Pucky slap shot 11 s = 743 views, **108 % avg viewed**); a 52 s special lost 40 % in the first 8 s; a 24 s episode averaged 50 % (viewers left before the big gag). Views come in one day-1 burst, so the swipe-away rate in the first seconds decides everything.
+* **Frame 0 = action:** Pucky already in trouble / mid-gag, first word within 0.5 s. No title cards, no slow establishing shots.
+* **Big gag early:** the payoff starts before ~40 % of the runtime, never after the point where viewers leave.
+* **Loop:** the last frame/line must lead straight back into the first (e.g. ref drops the puck again → opening faceoff).
+* **Pucky is the brand:** Pucky (or "you are the puck" POV) in every title and thumbnail; recurring series tag on screen + title (e.g. "LIFE OF A PUCK #N"). Pucky-first titles beat "Why NHL…" fact titles.
+* **Look:** retro sepia + ONE colour accent is the signature (4 of the top 5 videos).
+* **Long episodes** (30–55 s) → also cut a 12–15 s loop version and publish that first.
+* Ask the owner for "Viewed vs. swiped away" (Analytics → Reach) to judge hooks.
+
 ## Comedy rules
 * Fact-based, but the job is to be **funny for kids**: each fact = set-up → reaction → twist, funny word **last**, lines ≤ ~8 words.
 * A visual gag on every punchline + a **callback** ending (e.g. Clubby frozen in an ice block).
@@ -45,7 +55,7 @@ Pucky + Biscuit (+ Zam) every episode; 4–6 heads per episode is fine since lin
 1. Research & verify (list sources). 2. Script as dialogue → **wait for approval**.
 3. Voices: first time in a fresh container run `bash scripts/setup_local_tts.sh`, then `/home/user/tts/venv/bin/python scripts/local_tts.py scripts/episodes/<name>.json temp/<name>`. Episode JSON: `cast` (voice/speed/pitch per speaker prefix), `gap`, `keywords`, `segments` (`id` = `<prefix>_<name>`, `text` = what is spoken, optional `display` for captions, `pause_before` for comic pauses). Outputs `voiceover.mp3` (-14 LUFS), `words.json` (word timings estimated from word length) and `env.json` (per-speaker mouth envelope at 60 fps).
 4. Copy to `video/public/ep/<name>.mp3`, `video/src/data/<name>_words.json` + `_env.json`; episode `video/src/episodes/<name>.tsx` built from the ZAM Heads kit; register in `Root.tsx` (comp ids: a–z, 0–9, `-`). 5. Render. 6. Stills check → deliver → description.
-* **Script:** ≤ ~80 words, VO ≤ 30 s (max 54 s), hook first (no greetings), short alternating lines, end on a punchline with a full stop, no subscribe lines.
+* **Script:** default **12–20 s, ≤ ~40 words, ONE gag**; longer (≤ 54 s) only with a strong question in the title (e.g. "Who invented…?"). Hook first (no greetings), short alternating lines, end on a punchline that **loops back into the first frame**, no subscribe lines.
 * I can't listen to audio – after a new voice/script, ask the owner to check the voices.
 
 ## Render & audio
