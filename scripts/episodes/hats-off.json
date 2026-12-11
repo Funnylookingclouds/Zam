@@ -1,0 +1,25 @@
+{
+ "id": "hats-off",
+ "gap": 0.3,
+ "cast": {
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.08, "pitch": -1},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4}
+ },
+ "keywords": ["free", "hat", "shiny", "21", "seconds", "show-off", "trick", "lot", "hats", "keeping", "mine", "best", "ever"],
+ "segments": [
+  {"id": "c_free", "text": "Legend says: score three goals, get a free hat!", "display": "Legend says: score three goals… get a FREE HAT!"},
+  {"id": "p_shiny", "text": "I want the shiny one!", "display": "I want the shiny one!"},
+  {"id": "h_21", "text": "Bill Mosienko scored three in twenty-one seconds!", "display": "Bill Mosienko scored three in 21 seconds!"},
+  {"id": "b_show", "text": "Show-off.", "display": "Show-off."},
+  {"id": "p_trick", "text": "Hat trick!", "display": "HAT TRICK!"},
+  {"id": "c_here", "text": "Here's your hat!", "display": "Here's your hat!"},
+  {"id": "p_lot", "text": "That's... a lot of hats.", "display": "That's… a LOT of hats."},
+  {"id": "z_shiny", "text": "Extra shiny hats!", "display": "Extra shiny hats!"},
+  {"id": "b_keep", "text": "One hat. Two hats. I'm keeping all of them.", "display": "One hat. Two hats. I'm keeping ALL of them."},
+  {"id": "p_mine", "text": "Where's mine?!", "display": "Where's MINE?!"},
+  {"id": "p_best", "text": "Best. Hat. Ever.", "display": "Best. Hat. Ever."}
+ ]
+}

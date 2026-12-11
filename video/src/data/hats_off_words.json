@@ -1,0 +1,394 @@
+[
+ {
+  "word": "legend",
+  "display": "Legend",
+  "start": 0.0,
+  "end": 0.394,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "says",
+  "display": "says:",
+  "start": 0.424,
+  "end": 0.713,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "score",
+  "display": "score",
+  "start": 0.743,
+  "end": 1.084,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "three",
+  "display": "three",
+  "start": 1.114,
+  "end": 1.455,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "goals",
+  "display": "goals\u2026",
+  "start": 1.485,
+  "end": 1.827,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "get",
+  "display": "get",
+  "start": 1.857,
+  "end": 2.092,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 2.122,
+  "end": 2.251,
+  "segment": "c_free",
+  "keyword": false
+ },
+ {
+  "word": "free",
+  "display": "FREE",
+  "start": 2.281,
+  "end": 2.569,
+  "segment": "c_free",
+  "keyword": true
+ },
+ {
+  "word": "hat",
+  "display": "HAT!",
+  "start": 2.599,
+  "end": 2.994,
+  "segment": "c_free",
+  "keyword": true
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 3.324,
+  "end": 3.398,
+  "segment": "p_shiny",
+  "keyword": false
+ },
+ {
+  "word": "want",
+  "display": "want",
+  "start": 3.428,
+  "end": 3.606,
+  "segment": "p_shiny",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 3.636,
+  "end": 3.779,
+  "segment": "p_shiny",
+  "keyword": false
+ },
+ {
+  "word": "shiny",
+  "display": "shiny",
+  "start": 3.809,
+  "end": 4.022,
+  "segment": "p_shiny",
+  "keyword": true
+ },
+ {
+  "word": "one",
+  "display": "one!",
+  "start": 4.052,
+  "end": 4.299,
+  "segment": "p_shiny",
+  "keyword": false
+ },
+ {
+  "word": "bill",
+  "display": "Bill",
+  "start": 4.629,
+  "end": 4.928,
+  "segment": "h_21",
+  "keyword": false
+ },
+ {
+  "word": "mosienko",
+  "display": "Mosienko",
+  "start": 4.958,
+  "end": 5.477,
+  "segment": "h_21",
+  "keyword": false
+ },
+ {
+  "word": "scored",
+  "display": "scored",
+  "start": 5.507,
+  "end": 5.916,
+  "segment": "h_21",
+  "keyword": false
+ },
+ {
+  "word": "three",
+  "display": "three",
+  "start": 5.946,
+  "end": 6.3,
+  "segment": "h_21",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 6.33,
+  "end": 6.52,
+  "segment": "h_21",
+  "keyword": false
+ },
+ {
+  "word": "21",
+  "display": "21",
+  "start": 6.55,
+  "end": 6.739,
+  "segment": "h_21",
+  "keyword": true
+ },
+ {
+  "word": "seconds",
+  "display": "seconds!",
+  "start": 6.769,
+  "end": 7.398,
+  "segment": "h_21",
+  "keyword": true
+ },
+ {
+  "word": "showoff",
+  "display": "Show-off.",
+  "start": 7.728,
+  "end": 8.376,
+  "segment": "b_show",
+  "keyword": false
+ },
+ {
+  "word": "hat",
+  "display": "HAT",
+  "start": 8.706,
+  "end": 8.871,
+  "segment": "p_trick",
+  "keyword": true
+ },
+ {
+  "word": "trick",
+  "display": "TRICK!",
+  "start": 8.901,
+  "end": 9.26,
+  "segment": "p_trick",
+  "keyword": true
+ },
+ {
+  "word": "here's",
+  "display": "Here's",
+  "start": 9.59,
+  "end": 9.813,
+  "segment": "c_here",
+  "keyword": false
+ },
+ {
+  "word": "your",
+  "display": "your",
+  "start": 9.843,
+  "end": 10.029,
+  "segment": "c_here",
+  "keyword": false
+ },
+ {
+  "word": "hat",
+  "display": "hat!",
+  "start": 10.059,
+  "end": 10.317,
+  "segment": "c_here",
+  "keyword": true
+ },
+ {
+  "word": "that's",
+  "display": "That's\u2026",
+  "start": 10.647,
+  "end": 10.894,
+  "segment": "p_lot",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 10.924,
+  "end": 11.013,
+  "segment": "p_lot",
+  "keyword": false
+ },
+ {
+  "word": "lot",
+  "display": "LOT",
+  "start": 11.043,
+  "end": 11.211,
+  "segment": "p_lot",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 11.241,
+  "end": 11.369,
+  "segment": "p_lot",
+  "keyword": false
+ },
+ {
+  "word": "hats",
+  "display": "hats.",
+  "start": 11.399,
+  "end": 11.726,
+  "segment": "p_lot",
+  "keyword": true
+ },
+ {
+  "word": "extra",
+  "display": "Extra",
+  "start": 12.056,
+  "end": 12.421,
+  "segment": "z_shiny",
+  "keyword": false
+ },
+ {
+  "word": "shiny",
+  "display": "shiny",
+  "start": 12.451,
+  "end": 12.817,
+  "segment": "z_shiny",
+  "keyword": true
+ },
+ {
+  "word": "hats",
+  "display": "hats!",
+  "start": 12.847,
+  "end": 13.325,
+  "segment": "z_shiny",
+  "keyword": true
+ },
+ {
+  "word": "one",
+  "display": "One",
+  "start": 13.655,
+  "end": 13.866,
+  "segment": "b_keep",
+  "keyword": false
+ },
+ {
+  "word": "hat",
+  "display": "hat.",
+  "start": 13.896,
+  "end": 14.253,
+  "segment": "b_keep",
+  "keyword": true
+ },
+ {
+  "word": "two",
+  "display": "Two",
+  "start": 14.283,
+  "end": 14.494,
+  "segment": "b_keep",
+  "keyword": false
+ },
+ {
+  "word": "hats",
+  "display": "hats.",
+  "start": 14.524,
+  "end": 14.929,
+  "segment": "b_keep",
+  "keyword": true
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 14.959,
+  "end": 15.122,
+  "segment": "b_keep",
+  "keyword": false
+ },
+ {
+  "word": "keeping",
+  "display": "keeping",
+  "start": 15.152,
+  "end": 15.556,
+  "segment": "b_keep",
+  "keyword": true
+ },
+ {
+  "word": "all",
+  "display": "ALL",
+  "start": 15.586,
+  "end": 15.798,
+  "segment": "b_keep",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 15.828,
+  "end": 15.991,
+  "segment": "b_keep",
+  "keyword": false
+ },
+ {
+  "word": "them",
+  "display": "them.",
+  "start": 16.021,
+  "end": 16.426,
+  "segment": "b_keep",
+  "keyword": false
+ },
+ {
+  "word": "where's",
+  "display": "Where's",
+  "start": 16.756,
+  "end": 17.039,
+  "segment": "p_mine",
+  "keyword": false
+ },
+ {
+  "word": "mine",
+  "display": "MINE?!",
+  "start": 17.069,
+  "end": 17.392,
+  "segment": "p_mine",
+  "keyword": true
+ },
+ {
+  "word": "best",
+  "display": "Best.",
+  "start": 17.722,
+  "end": 18.003,
+  "segment": "p_best",
+  "keyword": true
+ },
+ {
+  "word": "hat",
+  "display": "Hat.",
+  "start": 18.033,
+  "end": 18.28,
+  "segment": "p_best",
+  "keyword": true
+ },
+ {
+  "word": "ever",
+  "display": "Ever.",
+  "start": 18.31,
+  "end": 18.591,
+  "segment": "p_best",
+  "keyword": true
+ }
+]
