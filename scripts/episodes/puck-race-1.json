@@ -1,0 +1,33 @@
+{
+ "id": "puck-race-1",
+ "gap": 0.25,
+ "cast": {
+  "h": {"voice": "bm_fable", "speed": 1.15, "pitch": 2},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "g": {"voice": "af_bella", "speed": 1.15, "pitch": 2},
+  "w": {"voice": "am_santa", "speed": 0.92, "pitch": -3},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3}
+ },
+ "keywords": ["off", "six", "speed", "inch", "three", "zero", "brains", "glow", "glowing", "1996", "show-off", "1875", "wood", "wooden", "slow", "fresh", "ice", "race", "now", "photo", "replay", "save", "nobody", "goalies", "rematch"],
+ "segments": [
+  {"id": "h_off", "text": "And they're off!", "display": "AND THEY'RE OFF!"},
+  {"id": "p_speed", "text": "Six ounces of pure speed, baby!", "display": "SIX ounces of pure SPEED, baby!"},
+  {"id": "h_inch", "text": "Pucky! One inch thick, three inches wide!", "display": "Pucky! One INCH thick, THREE inches wide!"},
+  {"id": "b_brains", "text": "And zero brains.", "display": "And ZERO brains."},
+  {"id": "g_glow", "text": "Make way! I glow!", "display": "Make way! I GLOW!"},
+  {"id": "h_glowy", "text": "Glowy! The glowing TV puck from nineteen ninety-six!", "display": "Glowy! The GLOWING TV puck from 1996!"},
+  {"id": "p_show", "text": "Show-off!", "display": "SHOW-OFF!"},
+  {"id": "w_wood", "text": "Back in eighteen seventy-five, pucks were wood!", "display": "Back in 1875, pucks were WOOD!"},
+  {"id": "h_wooden", "text": "True! The first indoor game used a wooden puck.", "display": "True! The first indoor game used a WOODEN puck."},
+  {"id": "b_slow", "text": "Also... a slow puck.", "display": "Also… a SLOW puck."},
+  {"id": "z_fresh", "text": "Fresh ice coming throoough!", "display": "FRESH ICE coming throoough!"},
+  {"id": "p_zam", "text": "Zam?! You're not even in this race!", "display": "Zam?! You're not even in this RACE!"},
+  {"id": "z_now", "text": "I am now!", "display": "I am NOW!"},
+  {"id": "h_photo", "text": "Photo finish! Let's see the replay!", "display": "PHOTO finish! Let's see the REPLAY!"},
+  {"id": "b_save", "text": "Save. Save. Save. Save.", "display": "SAVE. SAVE. SAVE. SAVE."},
+  {"id": "h_nobody", "text": "The winner is... nobody!", "display": "The winner is… NOBODY!"},
+  {"id": "b_goalies", "text": "Goalies always win.", "display": "GOALIES always win."},
+  {"id": "p_rematch", "text": "Rematch!", "display": "REMATCH!"}
+ ]
+}
