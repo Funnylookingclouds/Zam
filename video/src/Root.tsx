@@ -45,6 +45,7 @@ import { RetroHatsOff, RETRO_HATS_OFF_FRAMES } from "./episodes/retro_hats_off";
 import { RetroFiveSeconds, RETRO_FIVE_SECONDS_FRAMES } from "./episodes/retro_five_seconds";
 import { LifeTwo, LIFE_TWO_FRAMES } from "./episodes/life_two";
 import { PuckRace1, PUCK_RACE_1_FRAMES } from "./series/puckrace/puck_race_1";
+import { NoIce, NO_ICE_FRAMES } from "./episodes/no_ice";
 import { PilotCupStyles, PILOT_CUP_STYLES_FRAMES } from "./episodes/pilot_cup_styles";
 import { PilotCupStyles2, PILOT_CUP_STYLES2_FRAMES } from "./episodes/pilot_cup_styles2";
 import { CupEp0, CUP_EP0_FRAMES } from "./episodes/cup/ep0";
@@ -171,6 +172,7 @@ export const Root: React.FC = () => (
     <Composition id="RetroFiveSeconds" component={RetroFiveSeconds} durationInFrames={RETRO_FIVE_SECONDS_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="LifeTwo" component={LifeTwo} durationInFrames={LIFE_TWO_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PuckRace1" component={PuckRace1} durationInFrames={PUCK_RACE_1_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="NoIce" component={NoIce} durationInFrames={NO_ICE_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles" component={PilotCupStyles} durationInFrames={PILOT_CUP_STYLES_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles2" component={PilotCupStyles2} durationInFrames={PILOT_CUP_STYLES2_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp0" component={CupEp0} durationInFrames={CUP_EP0_FRAMES} fps={60} width={1080} height={1920} />

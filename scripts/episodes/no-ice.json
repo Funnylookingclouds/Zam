@@ -1,0 +1,29 @@
+{
+ "id": "no-ice",
+ "gap": 0.25,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2}
+ },
+ "keywords": ["ice", "today", "pressure", "thin", "layers", "frozen", "nope", "white", "paint", "lie", "boo", "face", "mine", "twelve", "thousand", "gallons", "almost", "perfect", "nice", "finally"],
+ "segments": [
+  {"id": "p_where", "text": "Where's the ice?!", "display": "WHERE'S THE ICE?!"},
+  {"id": "z_today", "text": "Ice... was today?!", "display": "Ice… was TODAY?!"},
+  {"id": "b_pressure", "text": "Fifty seconds. No pressure.", "display": "Fifty seconds. No PRESSURE."},
+  {"id": "h_layers", "text": "Real rink ice goes on in thin layers!", "display": "Real rink ice goes on in THIN LAYERS!"},
+  {"id": "p_frozen", "text": "Is it frozen yet?", "display": "Is it FROZEN yet?"},
+  {"id": "z_nope", "text": "Nope!", "display": "NOPE!"},
+  {"id": "h_paint", "text": "Fun fact: the white is paint, under the ice!", "display": "Fun fact: the WHITE is PAINT — under the ice!"},
+  {"id": "p_boo", "text": "Boo!", "display": "BOO!"},
+  {"id": "p_lie", "text": "My whole life... is a lie.", "display": "My whole life… is a LIE."},
+  {"id": "p_face", "text": "My face at center ice!", "display": "MY FACE at center ice!"},
+  {"id": "b_mine", "text": "Mine.", "display": "MINE."},
+  {"id": "h_gallons", "text": "That's over twelve thousand gallons of water!", "display": "That's over 12,000 GALLONS of water!"},
+  {"id": "z_almost", "text": "Almost... almost...", "display": "Almost… ALMOST…"},
+  {"id": "z_perfect", "text": "Perfect ice!", "display": "PERFECT ICE!"},
+  {"id": "b_nice", "text": "Nice face.", "display": "Nice FACE."},
+  {"id": "p_play", "text": "Finally! Let's play!", "display": "FINALLY! Let's pl—"}
+ ]
+}
