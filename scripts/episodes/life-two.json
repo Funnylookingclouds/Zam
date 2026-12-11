@@ -1,0 +1,35 @@
+{
+ "id": "life-two",
+ "gap": 0.25,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.2, "pitch": 2}
+ },
+ "keywords": ["freezer", "bounce", "below", "chill", "purple", "cold", "grape", "game", "slap", "hardest", "108.8", "wheee", "cheetah", "high", "mine", "keep", "stands", "retirement", "home", "fancy", "fresh", "again"],
+ "segments": [
+  {"id": "p_freezer", "text": "B-b-brrr! Why am I in a freezer?!", "display": "B-B-BRRR! Why am I in a FREEZER?!"},
+  {"id": "h_bounce", "text": "Frozen pucks don't bounce. Ten below!", "display": "Frozen pucks don't BOUNCE. Ten BELOW!"},
+  {"id": "b_chill", "text": "Chill out, kid.", "display": "CHILL out, kid."},
+  {"id": "p_purple", "text": "Wait... why am I purple?!", "display": "Wait… why am I PURPLE?!"},
+  {"id": "h_cold", "text": "Purple means you're cold enough to play!", "display": "Purple means you're COLD enough to play!"},
+  {"id": "z_grape", "text": "Ooh... grape flavour!", "display": "Ooh… GRAPE flavour!"},
+  {"id": "c_game", "text": "Game time!", "display": "GAME TIME!"},
+  {"id": "c_slap", "text": "Back in my day... slap shot!", "display": "Back in my day… SLAP SHOT!"},
+  {"id": "h_hardest", "text": "Hardest shot ever: one hundred eight point eight miles per hour!", "display": "Hardest shot ever: 108.8 miles per hour!"},
+  {"id": "p_whee", "text": "Wheeeee!", "display": "WHEEEE!"},
+  {"id": "p_cheetah", "text": "I'm faster than a cheetah!", "display": "I'm faster than a CHEETAH!"},
+  {"id": "z_wait", "text": "Wait for meeee!", "display": "Wait for meeee!"},
+  {"id": "p_high", "text": "Uh-oh... too high!", "display": "Uh-oh… too HIGH!"},
+  {"id": "a_mine", "text": "Got him! Sign here. You're mine!", "display": "Got him! Sign here. You're MINE!"},
+  {"id": "h_keep", "text": "Fans usually keep pucks that fly into the stands!", "display": "Fans usually KEEP pucks that fly into the STANDS!"},
+  {"id": "b_retire", "text": "Enjoy retirement.", "display": "Enjoy RETIREMENT."},
+  {"id": "a_home", "text": "Welcome to your new home, kid.", "display": "Welcome to your new HOME, kid."},
+  {"id": "p_fancy", "text": "Ooh, fancy!", "display": "Ooh, FANCY!"},
+  {"id": "a_fresh", "text": "And the freezer keeps you fresh!", "display": "And the freezer keeps you FRESH!"},
+  {"id": "p_again", "text": "Not the freezer again!", "display": "NOT the freezer AGAIN!"}
+ ]
+}

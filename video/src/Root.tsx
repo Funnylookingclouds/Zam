@@ -43,6 +43,7 @@ import { RetroPuckyFrozen, RETRO_PUCKY_FROZEN_FRAMES } from "./episodes/retro_pu
 import { RetroPuckOMatic, RETRO_PUCK_O_MATIC_FRAMES } from "./episodes/retro_puck_o_matic";
 import { RetroHatsOff, RETRO_HATS_OFF_FRAMES } from "./episodes/retro_hats_off";
 import { RetroFiveSeconds, RETRO_FIVE_SECONDS_FRAMES } from "./episodes/retro_five_seconds";
+import { LifeTwo, LIFE_TWO_FRAMES } from "./episodes/life_two";
 import { PilotCupStyles, PILOT_CUP_STYLES_FRAMES } from "./episodes/pilot_cup_styles";
 import { PilotCupStyles2, PILOT_CUP_STYLES2_FRAMES } from "./episodes/pilot_cup_styles2";
 import { CupEp0, CUP_EP0_FRAMES } from "./episodes/cup/ep0";
@@ -167,6 +168,7 @@ export const Root: React.FC = () => (
     <Composition id="RetroPuckOMatic" component={RetroPuckOMatic} durationInFrames={RETRO_PUCK_O_MATIC_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroHatsOff" component={RetroHatsOff} durationInFrames={RETRO_HATS_OFF_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="RetroFiveSeconds" component={RetroFiveSeconds} durationInFrames={RETRO_FIVE_SECONDS_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="LifeTwo" component={LifeTwo} durationInFrames={LIFE_TWO_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles" component={PilotCupStyles} durationInFrames={PILOT_CUP_STYLES_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="PilotCupStyles2" component={PilotCupStyles2} durationInFrames={PILOT_CUP_STYLES2_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CupEp0" component={CupEp0} durationInFrames={CUP_EP0_FRAMES} fps={60} width={1080} height={1920} />

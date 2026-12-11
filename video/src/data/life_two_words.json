@@ -1,0 +1,746 @@
+[
+ {
+  "word": "bbbrrr",
+  "display": "B-B-BRRR!",
+  "start": 0.0,
+  "end": 0.525,
+  "segment": "p_freezer",
+  "keyword": false
+ },
+ {
+  "word": "why",
+  "display": "Why",
+  "start": 0.555,
+  "end": 0.778,
+  "segment": "p_freezer",
+  "keyword": false
+ },
+ {
+  "word": "am",
+  "display": "am",
+  "start": 0.808,
+  "end": 0.98,
+  "segment": "p_freezer",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 1.01,
+  "end": 1.131,
+  "segment": "p_freezer",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 1.161,
+  "end": 1.333,
+  "segment": "p_freezer",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.363,
+  "end": 1.485,
+  "segment": "p_freezer",
+  "keyword": false
+ },
+ {
+  "word": "freezer",
+  "display": "FREEZER?!",
+  "start": 1.515,
+  "end": 2.091,
+  "segment": "p_freezer",
+  "keyword": true
+ },
+ {
+  "word": "frozen",
+  "display": "Frozen",
+  "start": 2.37,
+  "end": 2.785,
+  "segment": "h_bounce",
+  "keyword": false
+ },
+ {
+  "word": "pucks",
+  "display": "pucks",
+  "start": 2.815,
+  "end": 3.174,
+  "segment": "h_bounce",
+  "keyword": false
+ },
+ {
+  "word": "don't",
+  "display": "don't",
+  "start": 3.204,
+  "end": 3.507,
+  "segment": "h_bounce",
+  "keyword": false
+ },
+ {
+  "word": "bounce",
+  "display": "BOUNCE.",
+  "start": 3.537,
+  "end": 4.118,
+  "segment": "h_bounce",
+  "keyword": true
+ },
+ {
+  "word": "ten",
+  "display": "Ten",
+  "start": 4.148,
+  "end": 4.395,
+  "segment": "h_bounce",
+  "keyword": false
+ },
+ {
+  "word": "below",
+  "display": "BELOW!",
+  "start": 4.425,
+  "end": 4.951,
+  "segment": "h_bounce",
+  "keyword": true
+ },
+ {
+  "word": "chill",
+  "display": "CHILL",
+  "start": 5.231,
+  "end": 5.512,
+  "segment": "b_chill",
+  "keyword": true
+ },
+ {
+  "word": "out",
+  "display": "out,",
+  "start": 5.542,
+  "end": 5.868,
+  "segment": "b_chill",
+  "keyword": false
+ },
+ {
+  "word": "kid",
+  "display": "kid.",
+  "start": 5.898,
+  "end": 6.223,
+  "segment": "b_chill",
+  "keyword": false
+ },
+ {
+  "word": "wait",
+  "display": "Wait\u2026",
+  "start": 6.503,
+  "end": 6.72,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "why",
+  "display": "why",
+  "start": 6.75,
+  "end": 6.926,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "am",
+  "display": "am",
+  "start": 6.956,
+  "end": 7.09,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "i",
+  "display": "I",
+  "start": 7.12,
+  "end": 7.213,
+  "segment": "p_purple",
+  "keyword": false
+ },
+ {
+  "word": "purple",
+  "display": "PURPLE?!",
+  "start": 7.243,
+  "end": 7.666,
+  "segment": "p_purple",
+  "keyword": true
+ },
+ {
+  "word": "purple",
+  "display": "Purple",
+  "start": 7.946,
+  "end": 8.278,
+  "segment": "h_cold",
+  "keyword": true
+ },
+ {
+  "word": "means",
+  "display": "means",
+  "start": 8.308,
+  "end": 8.595,
+  "segment": "h_cold",
+  "keyword": false
+ },
+ {
+  "word": "you're",
+  "display": "you're",
+  "start": 8.625,
+  "end": 8.912,
+  "segment": "h_cold",
+  "keyword": false
+ },
+ {
+  "word": "cold",
+  "display": "COLD",
+  "start": 8.942,
+  "end": 9.184,
+  "segment": "h_cold",
+  "keyword": true
+ },
+ {
+  "word": "enough",
+  "display": "enough",
+  "start": 9.214,
+  "end": 9.546,
+  "segment": "h_cold",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 9.576,
+  "end": 9.728,
+  "segment": "h_cold",
+  "keyword": false
+ },
+ {
+  "word": "play",
+  "display": "play!",
+  "start": 9.758,
+  "end": 10.135,
+  "segment": "h_cold",
+  "keyword": false
+ },
+ {
+  "word": "ooh",
+  "display": "Ooh\u2026",
+  "start": 10.415,
+  "end": 10.639,
+  "segment": "z_grape",
+  "keyword": false
+ },
+ {
+  "word": "grape",
+  "display": "GRAPE",
+  "start": 10.669,
+  "end": 10.994,
+  "segment": "z_grape",
+  "keyword": true
+ },
+ {
+  "word": "flavour",
+  "display": "flavour!",
+  "start": 11.024,
+  "end": 11.602,
+  "segment": "z_grape",
+  "keyword": false
+ },
+ {
+  "word": "game",
+  "display": "GAME",
+  "start": 11.882,
+  "end": 12.204,
+  "segment": "c_game",
+  "keyword": true
+ },
+ {
+  "word": "time",
+  "display": "TIME!",
+  "start": 12.234,
+  "end": 12.731,
+  "segment": "c_game",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "Back",
+  "start": 13.011,
+  "end": 13.334,
+  "segment": "c_slap",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 13.364,
+  "end": 13.569,
+  "segment": "c_slap",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "my",
+  "start": 13.599,
+  "end": 13.804,
+  "segment": "c_slap",
+  "keyword": false
+ },
+ {
+  "word": "day",
+  "display": "day\u2026",
+  "start": 13.834,
+  "end": 14.098,
+  "segment": "c_slap",
+  "keyword": false
+ },
+ {
+  "word": "slap",
+  "display": "SLAP",
+  "start": 14.128,
+  "end": 14.45,
+  "segment": "c_slap",
+  "keyword": true
+ },
+ {
+  "word": "shot",
+  "display": "SHOT!",
+  "start": 14.48,
+  "end": 14.979,
+  "segment": "c_slap",
+  "keyword": false
+ },
+ {
+  "word": "hardest",
+  "display": "Hardest",
+  "start": 15.259,
+  "end": 15.834,
+  "segment": "h_hardest",
+  "keyword": true
+ },
+ {
+  "word": "shot",
+  "display": "shot",
+  "start": 15.864,
+  "end": 16.238,
+  "segment": "h_hardest",
+  "keyword": false
+ },
+ {
+  "word": "ever",
+  "display": "ever:",
+  "start": 16.268,
+  "end": 16.642,
+  "segment": "h_hardest",
+  "keyword": false
+ },
+ {
+  "word": "1088",
+  "display": "108.8",
+  "start": 16.672,
+  "end": 17.045,
+  "segment": "h_hardest",
+  "keyword": false
+ },
+ {
+  "word": "miles",
+  "display": "miles",
+  "start": 17.075,
+  "end": 17.516,
+  "segment": "h_hardest",
+  "keyword": false
+ },
+ {
+  "word": "per",
+  "display": "per",
+  "start": 17.546,
+  "end": 17.852,
+  "segment": "h_hardest",
+  "keyword": false
+ },
+ {
+  "word": "hour",
+  "display": "hour!",
+  "start": 17.882,
+  "end": 18.458,
+  "segment": "h_hardest",
+  "keyword": false
+ },
+ {
+  "word": "wheeee",
+  "display": "WHEEEE!",
+  "start": 18.738,
+  "end": 19.177,
+  "segment": "p_whee",
+  "keyword": false
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 19.457,
+  "end": 19.573,
+  "segment": "p_cheetah",
+  "keyword": false
+ },
+ {
+  "word": "faster",
+  "display": "faster",
+  "start": 19.603,
+  "end": 19.865,
+  "segment": "p_cheetah",
+  "keyword": false
+ },
+ {
+  "word": "than",
+  "display": "than",
+  "start": 19.895,
+  "end": 20.083,
+  "segment": "p_cheetah",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 20.113,
+  "end": 20.193,
+  "segment": "p_cheetah",
+  "keyword": false
+ },
+ {
+  "word": "cheetah",
+  "display": "CHEETAH!",
+  "start": 20.223,
+  "end": 20.63,
+  "segment": "p_cheetah",
+  "keyword": true
+ },
+ {
+  "word": "wait",
+  "display": "Wait",
+  "start": 20.91,
+  "end": 21.166,
+  "segment": "z_wait",
+  "keyword": false
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 21.196,
+  "end": 21.404,
+  "segment": "z_wait",
+  "keyword": false
+ },
+ {
+  "word": "meeee",
+  "display": "meeee!",
+  "start": 21.434,
+  "end": 21.879,
+  "segment": "z_wait",
+  "keyword": false
+ },
+ {
+  "word": "uhoh",
+  "display": "Uh-oh\u2026",
+  "start": 22.159,
+  "end": 22.391,
+  "segment": "p_high",
+  "keyword": false
+ },
+ {
+  "word": "too",
+  "display": "too",
+  "start": 22.421,
+  "end": 22.608,
+  "segment": "p_high",
+  "keyword": false
+ },
+ {
+  "word": "high",
+  "display": "HIGH!",
+  "start": 22.638,
+  "end": 23.0,
+  "segment": "p_high",
+  "keyword": true
+ },
+ {
+  "word": "got",
+  "display": "Got",
+  "start": 23.28,
+  "end": 23.387,
+  "segment": "a_mine",
+  "keyword": false
+ },
+ {
+  "word": "him",
+  "display": "him!",
+  "start": 23.417,
+  "end": 23.606,
+  "segment": "a_mine",
+  "keyword": false
+ },
+ {
+  "word": "sign",
+  "display": "Sign",
+  "start": 23.636,
+  "end": 23.771,
+  "segment": "a_mine",
+  "keyword": false
+ },
+ {
+  "word": "here",
+  "display": "here.",
+  "start": 23.801,
+  "end": 24.017,
+  "segment": "a_mine",
+  "keyword": false
+ },
+ {
+  "word": "you're",
+  "display": "You're",
+  "start": 24.047,
+  "end": 24.209,
+  "segment": "a_mine",
+  "keyword": false
+ },
+ {
+  "word": "mine",
+  "display": "MINE!",
+  "start": 24.239,
+  "end": 24.455,
+  "segment": "a_mine",
+  "keyword": true
+ },
+ {
+  "word": "fans",
+  "display": "Fans",
+  "start": 24.735,
+  "end": 24.993,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "usually",
+  "display": "usually",
+  "start": 25.023,
+  "end": 25.424,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "keep",
+  "display": "KEEP",
+  "start": 25.454,
+  "end": 25.711,
+  "segment": "h_keep",
+  "keyword": true
+ },
+ {
+  "word": "pucks",
+  "display": "pucks",
+  "start": 25.741,
+  "end": 26.047,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 26.077,
+  "end": 26.334,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "fly",
+  "display": "fly",
+  "start": 26.364,
+  "end": 26.573,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "into",
+  "display": "into",
+  "start": 26.603,
+  "end": 26.861,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 26.891,
+  "end": 27.1,
+  "segment": "h_keep",
+  "keyword": false
+ },
+ {
+  "word": "stands",
+  "display": "STANDS!",
+  "start": 27.13,
+  "end": 27.627,
+  "segment": "h_keep",
+  "keyword": true
+ },
+ {
+  "word": "enjoy",
+  "display": "Enjoy",
+  "start": 27.907,
+  "end": 28.363,
+  "segment": "b_retire",
+  "keyword": false
+ },
+ {
+  "word": "retirement",
+  "display": "RETIREMENT.",
+  "start": 28.393,
+  "end": 29.402,
+  "segment": "b_retire",
+  "keyword": true
+ },
+ {
+  "word": "welcome",
+  "display": "Welcome",
+  "start": 29.682,
+  "end": 29.932,
+  "segment": "a_home",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 29.962,
+  "end": 30.056,
+  "segment": "a_home",
+  "keyword": false
+ },
+ {
+  "word": "your",
+  "display": "your",
+  "start": 30.086,
+  "end": 30.243,
+  "segment": "a_home",
+  "keyword": false
+ },
+ {
+  "word": "new",
+  "display": "new",
+  "start": 30.273,
+  "end": 30.398,
+  "segment": "a_home",
+  "keyword": false
+ },
+ {
+  "word": "home",
+  "display": "HOME,",
+  "start": 30.428,
+  "end": 30.677,
+  "segment": "a_home",
+  "keyword": true
+ },
+ {
+  "word": "kid",
+  "display": "kid.",
+  "start": 30.707,
+  "end": 30.926,
+  "segment": "a_home",
+  "keyword": false
+ },
+ {
+  "word": "ooh",
+  "display": "Ooh,",
+  "start": 31.206,
+  "end": 31.508,
+  "segment": "p_fancy",
+  "keyword": false
+ },
+ {
+  "word": "fancy",
+  "display": "FANCY!",
+  "start": 31.538,
+  "end": 31.924,
+  "segment": "p_fancy",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "And",
+  "start": 32.204,
+  "end": 32.331,
+  "segment": "a_fresh",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 32.361,
+  "end": 32.488,
+  "segment": "a_fresh",
+  "keyword": false
+ },
+ {
+  "word": "freezer",
+  "display": "freezer",
+  "start": 32.518,
+  "end": 32.77,
+  "segment": "a_fresh",
+  "keyword": true
+ },
+ {
+  "word": "keeps",
+  "display": "keeps",
+  "start": 32.8,
+  "end": 32.989,
+  "segment": "a_fresh",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 33.019,
+  "end": 33.146,
+  "segment": "a_fresh",
+  "keyword": false
+ },
+ {
+  "word": "fresh",
+  "display": "FRESH!",
+  "start": 33.176,
+  "end": 33.46,
+  "segment": "a_fresh",
+  "keyword": true
+ },
+ {
+  "word": "not",
+  "display": "NOT",
+  "start": 33.74,
+  "end": 33.878,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 33.908,
+  "end": 34.047,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "freezer",
+  "display": "freezer",
+  "start": 34.077,
+  "end": 34.35,
+  "segment": "p_again",
+  "keyword": true
+ },
+ {
+  "word": "again",
+  "display": "AGAIN!",
+  "start": 34.38,
+  "end": 34.687,
+  "segment": "p_again",
+  "keyword": true
+ }
+]

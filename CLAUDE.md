@@ -1,6 +1,6 @@
 # Project: ZAM – Faceless NHL Shorts
 
-Producer/director for YouTube channel **ZAM** (@ZamHockey – https://www.youtube.com/@ZamHockey). Short, **really funny**, **fact-based** animated Shorts for **kids and families** (9:16, 1080×1920, 60 fps, ≤ 58 s – ideally 20–35 s) about NHL facts, records and history, hosted by the head-only cast **the ZAM Heads: Pucky, Zam, Biscuit, Helmy, Clubby, Agenty**. All video content in **English** (chat may be Swedish).
+Producer/director for YouTube channel **ZAM** (@ZamHockey – https://www.youtube.com/@ZamHockey). Short, **really funny**, **fact-based** animated Shorts for **kids and families** (9:16, 1080×1920, 60 fps, ≤ 58 s – the owner now prefers full ~58 s episodes built as 10 s blocks, see "10-second blocks") about NHL facts, records and history, hosted by the head-only cast **the ZAM Heads: Pucky, Zam, Biscuit, Helmy, Clubby, Agenty**. All video content in **English** (chat may be Swedish).
 Older styles (2.5D Arena 2.0, Flat, paper boards, Special Edition toon, Hockey Life): `docs/legacy_style.md` and the engines in `video/src/zam/Arena2.tsx`, `video/src/flat/Flat.tsx` – legacy, don't use for new episodes unless asked.
 
 ## Hard rules
@@ -36,15 +36,14 @@ Older styles (2.5D Arena 2.0, Flat, paper boards, Special Edition toon, Hockey L
 | Agenty | purple head, slick hair, sunglasses, pink bow tie | fast-talking agent, "Sign here." | `am_fenrir` | +2 | 1.25 |
 Pucky + Biscuit (+ Zam) every episode; 4–6 heads per episode is fine since lines are tiny.
 
-## Retention rules (owner analytics, Dec 2026)
-What the channel data shows: 11–13 s retro loops win (Pucky slap shot 11 s = 743 views, **108 % avg viewed**); a 52 s special lost 40 % in the first 8 s; a 24 s episode averaged 50 % (viewers left before the big gag). Views come in one day-1 burst, so the swipe-away rate in the first seconds decides everything.
+## Retention rules (owner, Dec 2026)
+The owner thinks the earlier "short loops win" reading of the analytics was probably wrong. Default format now: **~58 s episodes built from 10-second blocks** (reference `video/src/episodes/life_two.tsx`, "Life of a Puck #2").
+* **10-second blocks:** every ~10 s something big changes – a new LAYOUT/DESIGN (e.g. sepia freezer → purple lab → pop-art comic → 8-bit game → VHS fan cam → gold lounge), a new MUSIC style (`scripts/make_life_two_music.py` re-orchestrates one melody per block, short music stop at each change), new graphics, a new caption style per block, and a transition stinger (flash/wipe/pixel dissolve/VHS static + sfx). Every ~20 s there should also be a story twist.
 * **Frame 0 = action:** Pucky already in trouble / mid-gag, first word within 0.5 s. No title cards, no slow establishing shots.
-* **Big gag early:** the payoff starts before ~40 % of the runtime, never after the point where viewers leave.
-* **Loop:** the last frame/line must lead straight back into the first (e.g. ref drops the puck again → opening faceoff).
-* **Pucky is the brand:** Pucky (or "you are the puck" POV) in every title and thumbnail; recurring series tag on screen + title (e.g. "LIFE OF A PUCK #N"). Pucky-first titles beat "Why NHL…" fact titles.
-* **Look:** retro sepia + ONE colour accent is the signature (4 of the top 5 videos).
-* **Long episodes** (30–55 s) → also cut a 12–15 s loop version and publish that first.
-* Ask the owner for "Viewed vs. swiped away" (Analytics → Reach) to judge hooks.
+* **Big gag early:** something funny in the first 10 s block, never a slow build.
+* **Loop:** the last frame/line still leads straight back into the first.
+* **Pucky is the brand:** Pucky (or "you are the puck" POV) in every title and thumbnail; recurring series tag on screen + title (e.g. "LIFE OF A PUCK #N").
+* Ask the owner for "Viewed vs. swiped away" and the retention graph to see whether the 10 s blocks hold viewers.
 
 ## Comedy rules
 * Fact-based, but the job is to be **funny for kids**: each fact = set-up → reaction → twist, funny word **last**, lines ≤ ~8 words.
@@ -55,7 +54,7 @@ What the channel data shows: 11–13 s retro loops win (Pucky slap shot 11 s = 7
 1. Research & verify (list sources). 2. Script as dialogue → **wait for approval**.
 3. Voices: first time in a fresh container run `bash scripts/setup_local_tts.sh`, then `/home/user/tts/venv/bin/python scripts/local_tts.py scripts/episodes/<name>.json temp/<name>`. Episode JSON: `cast` (voice/speed/pitch per speaker prefix), `gap`, `keywords`, `segments` (`id` = `<prefix>_<name>`, `text` = what is spoken, optional `display` for captions, `pause_before` for comic pauses). Outputs `voiceover.mp3` (-14 LUFS), `words.json` (word timings estimated from word length) and `env.json` (per-speaker mouth envelope at 60 fps).
 4. Copy to `video/public/ep/<name>.mp3`, `video/src/data/<name>_words.json` + `_env.json`; episode `video/src/episodes/<name>.tsx` built from the ZAM Heads kit; register in `Root.tsx` (comp ids: a–z, 0–9, `-`). 5. Render. 6. Stills check → deliver → description.
-* **Script:** default **12–20 s, ≤ ~40 words, ONE gag**; longer (≤ 54 s) only with a strong question in the title (e.g. "Who invented…?"). Hook first (no greetings), short alternating lines, end on a punchline that **loops back into the first frame**, no subscribe lines.
+* **Script:** default **~58 s = six 10 s blocks, ~90–120 words**, one mini-gag + fact per block (≤ ~3 short lines per block). Hook first (no greetings), short alternating lines, end on a punchline that **loops back into the first frame**, no subscribe lines.
 * I can't listen to audio – after a new voice/script, ask the owner to check the voices.
 
 ## Render & audio
