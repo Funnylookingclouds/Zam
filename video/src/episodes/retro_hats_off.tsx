@@ -180,7 +180,7 @@ export const RetroHatsOff: React.FC = () => {
   const hk = clamp((tq - S("h_21") + 0.35) / 0.3) * (1 - clamp((tq - E("h_21")) / 0.3));
   const helmy: Cast | null = hk > 0 ? { key: "h", who: "helmy", x: 640, y: 1380 + 460 * (1 - ease(hk, 1.5)), s: 0.7, mood: "starry" } : outro ? { key: "h", who: "helmy", x: 670, y: 1430, s: 0.6, mood: "laugh", hop: hopOnBeat(t + 0.3, 60) } : null;
   const zk = clamp((tq - T.zamIn) / 0.6);
-  const zam: Cast | null = tq >= T.zamIn ? { key: "z", who: "zam", x: lerp(1350, 700, ease(zk, 1.2)), y: 1330, s: 0.7, mood: "laugh", flip: true, hop: outro ? hopOnBeat(t + 0.1, 50) : 0 } : null;
+  const zam: Cast | null = tq >= T.zamIn ? { key: "z", who: "zam", x: lerp(1350, 720, ease(zk, 1.2)), y: 1150, s: 0.7, mood: "laugh", flip: true, hop: outro ? hopOnBeat(t + 0.1, 50) : 0 } : null;
 
   const cast: Cast[] = [c, b, ...(helmy ? [helmy] : []), p, ...(zam ? [zam] : [])];
   const tf = (q: Cast) => {
