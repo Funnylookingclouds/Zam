@@ -43,7 +43,7 @@ const hopOnBeat = (t: number, h: number) => Math.abs(Math.sin(Math.PI * t / BEAT
 const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 
 // ---------------- 1910s rink ----------------
-const Rink: React.FC<{ t: number; shine: number }> = ({ t, shine }) => <g>
+export const Rink: React.FC<{ t: number; shine: number; sign?: string }> = ({ t, shine, sign = "ZAM RINK · 1910s" }) => <g>
   <rect width={1080} height={1920} fill="#cdbd98" />
   {/* roof beams + bulbs */}
   {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M${i * 216 - 40} 200 L${i * 216 + 108} 120 L${i * 216 + 256} 200`} stroke="#8f7f5e" strokeWidth={14} fill="none" />)}
@@ -58,7 +58,7 @@ const Rink: React.FC<{ t: number; shine: number }> = ({ t, shine }) => <g>
   <rect x={0} y={900} width={1080} height={110} fill="#8f7f5e" stroke={INK} strokeWidth={7} />
   {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M${i * 95} 900 v110`} stroke={INK} strokeWidth={5} />)}
   <rect x={280} y={850} width={520} height={80} rx={10} fill="#efe4cc" stroke={INK} strokeWidth={7} />
-  <text x={540} y={906} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={44} fill={INK}>ZAM RINK · 1910s</text>
+  <text x={540} y={906} textAnchor="middle" fontFamily={KID_FONT} fontWeight={700} fontSize={44} fill={INK}>{sign}</text>
   {/* ice */}
   <rect x={0} y={1010} width={1080} height={910} fill="#efe9dc" />
   {Array.from({ length: 9 }).map((_, i) => <path key={i} d={`M${rnd(i) * 1000} ${1070 + rnd(i + 2) * 600} q${60 + rnd(i) * 80} ${-10 + rnd(i * 4) * 20} ${140 + rnd(i) * 120} 0`} stroke="#cbbd9c" strokeWidth={5} fill="none" />)}

@@ -1,0 +1,28 @@
+{
+ "id": "puck-o-matic",
+ "gap": 0.3,
+ "cast": {
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.08, "pitch": -1},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4}
+ },
+ "keywords": ["goalie", "factory", "this", "fire", "five", "hundred", "saves", "boring", "shiny", "nine", "ninety-nine", "pucky", "goal", "thousand", "polite", "again", "fell"],
+ "segments": [
+  {"id": "h_factory", "text": "Finland is called the goalie factory!", "display": "Finland is called the GOALIE FACTORY!"},
+  {"id": "c_this", "text": "Back in my day, we trained... with this!", "display": "Back in my day, we trained… with THIS!"},
+  {"id": "b_ohno", "text": "Oh no.", "display": "Oh no."},
+  {"id": "c_fire", "text": "Fire!", "display": "FIRE!"},
+  {"id": "h_500", "text": "Five hundred saves!", "display": "Five hundred saves!"},
+  {"id": "b_boring", "text": "Boring.", "display": "Boring."},
+  {"id": "z_more", "text": "More pucks! Extra shiny!", "display": "More pucks! Extra shiny!"},
+  {"id": "h_999", "text": "Nine hundred ninety-nine!", "display": "Nine hundred ninety-nine!"},
+  {"id": "p_hi", "text": "Hi, Biscuit!", "display": "Hi, Biscuit!"},
+  {"id": "b_pucky", "text": "Pucky?", "display": "…Pucky?"},
+  {"id": "p_goal", "text": "Goal! One out of a thousand!", "display": "GOAL! One out of a THOUSAND!"},
+  {"id": "b_polite", "text": "I was being polite.", "display": "I was being polite."},
+  {"id": "c_again", "text": "Again. Another thousand.", "display": "Again. Another thousand."},
+  {"id": "b_fell", "text": "Oops... I fell.", "display": "Oops… I fell."}
+ ]
+}
