@@ -70,7 +70,7 @@ const hookY = (t: number) => {
 };
 
 // ------------------------------------------------------------------ camera (shared by the WebGL scene and the head projection)
-type Cam = { pos: number[]; tgt: number[]; fov: number; roll: number };
+export type Cam = { pos: number[]; tgt: number[]; fov: number; roll: number };
 const HITS = [T.land, T.bonk];
 const camAt = (t: number): Cam => {
   let c: Cam;
@@ -112,26 +112,26 @@ const camAt = (t: number): Cam => {
   if (sh > 0) { const n = (s: string) => (random(`${s}${Math.floor(t * 60)}`) - 0.5) * 0.32 * sh; c = { ...c, pos: [c.pos[0] + n("x"), c.pos[1] + n("y"), c.pos[2]], roll: c.roll + n("r") * 0.4 }; }
   return c;
 };
-const applyCam = (cam: THREE.PerspectiveCamera, c: Cam) => {
+export const applyCam = (cam: THREE.PerspectiveCamera, c: Cam) => {
   cam.fov = c.fov; cam.position.set(c.pos[0], c.pos[1], c.pos[2]); cam.up.set(0, 1, 0); cam.lookAt(c.tgt[0], c.tgt[1], c.tgt[2]); cam.rotateZ(c.roll);
   cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
 };
-const CamRig: React.FC<{ c: Cam }> = ({ c }) => { const cam = useThree((s) => s.camera) as THREE.PerspectiveCamera; applyCam(cam, c); return null; };
+export const CamRig: React.FC<{ c: Cam }> = ({ c }) => { const cam = useThree((s) => s.camera) as THREE.PerspectiveCamera; applyCam(cam, c); return null; };
 
 // ------------------------------------------------------------------ textures
-const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void, repeat?: [number, number]) => {
+export const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void, repeat?: [number, number]) => {
   const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d")!; draw(g);
   const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
   if (repeat) { tx.wrapS = tx.wrapT = THREE.RepeatWrapping; tx.repeat.set(repeat[0], repeat[1]); }
   return tx;
 };
-const drawOcto = (g: CanvasRenderingContext2D, x: number, y: number, s: number) => {
+export const drawOcto = (g: CanvasRenderingContext2D, x: number, y: number, s: number) => {
   g.fillStyle = "#b14cff"; g.beginPath(); g.arc(x, y, 18 * s, Math.PI, 0); g.lineTo(x + 18 * s, y + 8 * s);
   for (let i = 0; i < 4; i++) g.quadraticCurveTo(x + (14 - i * 9) * s, y + 22 * s, x + (9 - i * 9) * s, y + 8 * s);
   g.closePath(); g.fill(); g.fillStyle = "#fff"; [-6, 6].forEach((d) => { g.beginPath(); g.arc(x + d * s, y - 2 * s, 4 * s, 0, 7); g.fill(); });
   g.fillStyle = "#111"; [-6, 6].forEach((d) => { g.beginPath(); g.arc(x + d * s, y - 1 * s, 2 * s, 0, 7); g.fill(); });
 };
-const useTextures = () => useMemo(() => {
+export const useTextures = () => useMemo(() => {
   const rink = canvasTex(2400, 1040, (g) => {
     const W = 2400, H = 1040, X = (m: number) => (m + 30) / 60 * W, Z = (m: number) => (m + 13) / 26 * H;
     g.fillStyle = "#f2f8fc"; g.fillRect(0, 0, W, H);
@@ -162,11 +162,11 @@ const useTextures = () => useMemo(() => {
 }, []);
 
 // ------------------------------------------------------------------ set pieces
-const MirrorIce: React.FC = () => {
+export const MirrorIce: React.FC = () => {
   const mirror = useMemo(() => { const m = new Reflector(new THREE.PlaneGeometry(60, 26), { textureWidth: 540, textureHeight: 960, color: 0x8a93a8, clipBias: 0.003 }); m.rotation.x = -Math.PI / 2; m.position.y = -0.02; return m; }, []);
   return <primitive object={mirror} />;
 };
-const Boards: React.FC<{ tex: ReturnType<typeof useTextures>; t: number }> = ({ tex, t }) => {
+export const Boards: React.FC<{ tex: ReturnType<typeof useTextures>; t: number }> = ({ tex, t }) => {
   tex.ribbon.offset.x = -t * 0.08;
   const side = (z: number, rot: number, len: number, x = 0) => (
     <group position={[x, 0, z]} rotation={[0, rot, 0]}>
@@ -177,7 +177,7 @@ const Boards: React.FC<{ tex: ReturnType<typeof useTextures>; t: number }> = ({ 
     </group>);
   return <>{side(-13, 0, 60)}{side(13, Math.PI, 60)}{side(0, Math.PI / 2, 26, -30)}{side(0, -Math.PI / 2, 26, 30)}</>;
 };
-const Crowd: React.FC<{ t: number; roar: number }> = ({ t, roar }) => {
+export const Crowd: React.FC<{ t: number; roar: number }> = ({ t, roar }) => {
   const N = 1800;
   const { mesh, base } = useMemo(() => {
     const geo = new THREE.CapsuleGeometry(0.24, 0.5, 3, 6); const mat = new THREE.MeshStandardMaterial({ roughness: 0.9 });
@@ -195,7 +195,7 @@ const Crowd: React.FC<{ t: number; roar: number }> = ({ t, roar }) => {
   mesh.instanceMatrix.needsUpdate = true;
   return <primitive object={mesh} />;
 };
-const Spot: React.FC<{ at: number[]; on: number; color: string; tex: ReturnType<typeof useTextures>; h?: number }> = ({ at, on, color, tex, h = 13 }) => {
+export const Spot: React.FC<{ at: number[]; on: number; color: string; tex: ReturnType<typeof useTextures>; h?: number }> = ({ at, on, color, tex, h = 13 }) => {
   const target = useMemo(() => new THREE.Object3D(), []);
   target.position.set(at[0], 0, at[2]);
   const r = 1.75;
@@ -209,7 +209,7 @@ const Spot: React.FC<{ at: number[]; on: number; color: string; tex: ReturnType<
     <mesh position={[at[0], 0.015, at[2]]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[r * 1.05, 48]} /><meshBasicMaterial color={color} alphaMap={tex.blob} transparent opacity={0.22 * on} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} /></mesh>
   </>;
 };
-const Jumbo: React.FC<{ t: number; tex: ReturnType<typeof useTextures> }> = ({ t, tex }) => (
+export const Jumbo: React.FC<{ t: number; tex: ReturnType<typeof useTextures> }> = ({ t, tex }) => (
   <group position={[0, JUMBO_Y, 0]} rotation={[0, (t / 10) * (Math.PI / 2), 0]}>
     <mesh><boxGeometry args={[5.2, 3.0, 5.2]} /><meshStandardMaterial color="#14101f" roughness={0.4} metalness={0.6} /></mesh>
     {[0, 1, 2, 3].map((i) => <mesh key={i} rotation={[0, (i * Math.PI) / 2, 0]} position={[Math.sin((i * Math.PI) / 2) * 2.61, 0, Math.cos((i * Math.PI) / 2) * 2.61]}><planeGeometry args={[4.9, 2.76]} /><meshBasicMaterial map={tex.screen} toneMapped={false} /></mesh>)}
@@ -241,16 +241,16 @@ const Fish: React.FC<{ t: number }> = ({ t }) => {
     <mesh position={[0.66, -0.08, 0]} scale={[0.6, 0.35, 1]}><torusGeometry args={[0.08, 0.025, 8, 16, Math.PI]} /><meshStandardMaterial color="#8a1f1f" /></mesh>
   </group>;
 };
-const Shock: React.FC<{ t: number; at: number; color: string }> = ({ t, at, color }) => {
+export const Shock: React.FC<{ t: number; at: number; color: string }> = ({ t, at, color }) => {
   const e = t - at; if (e < 0 || e > 0.7) return null; const k = e / 0.7;
   return <mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]} scale={0.3 + k * 6}><ringGeometry args={[0.8, 1.0, 64]} /><meshBasicMaterial color={color} transparent opacity={(1 - k) * 0.9} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} /></mesh>;
 };
-const Spray: React.FC<{ t: number; at: number; n?: number }> = ({ t, at, n = 70 }) => {
+export const Spray: React.FC<{ t: number; at: number; n?: number }> = ({ t, at, n = 70 }) => {
   const e = t - at; if (e < 0 || e > 1.1) return null;
   return <>{[...Array(n)].map((_, i) => { const a = random(`a${i}${at}`) * Math.PI * 2, v = 1.6 + random(`v${i}${at}`) * 3.2, up = 1.5 + random(`u${i}${at}`) * 3.5;
     return <mesh key={i} position={[Math.cos(a) * v * e, Math.max(0.03, up * e - 4.9 * e * e), Math.sin(a) * v * e]}><sphereGeometry args={[0.035 + random(`s${i}`) * 0.05, 6, 6]} /><meshStandardMaterial color="#eaf7ff" emissive="#9fe3ff" emissiveIntensity={0.6} transparent opacity={1 - e / 1.1} /></mesh>; })}</>;
 };
-const Haze: React.FC<{ t: number; tex: ReturnType<typeof useTextures> }> = ({ t, tex }) => {
+export const Haze: React.FC<{ t: number; tex: ReturnType<typeof useTextures> }> = ({ t, tex }) => {
   const geo = useMemo(() => { const g = new THREE.BufferGeometry(); const a = new Float32Array(700 * 3); for (let i = 0; i < 700; i++) { a[i * 3] = (random(`hx${i}`) - 0.5) * 30; a[i * 3 + 1] = random(`hy${i}`) * 12; a[i * 3 + 2] = (random(`hz${i}`) - 0.5) * 22; } g.setAttribute("position", new THREE.BufferAttribute(a, 3)); return g; }, []);
   return <points geometry={geo} position={[Math.sin(t * 0.3) * 0.6, Math.sin(t * 0.5) * 0.2, t * 0.15]}><pointsMaterial map={tex.dot} size={0.09} color="#d9c8ff" transparent opacity={0.55} depthWrite={false} blending={THREE.AdditiveBlending} /></points>;
 };
@@ -280,7 +280,7 @@ const HeadShadows: React.FC<{ hs: HeadState[]; tex: ReturnType<typeof useTexture
   return <mesh key={h.who} position={[h.x, 0.02, h.z]} rotation={[-Math.PI / 2, 0, 0]} scale={[s, s * 0.75, 1]}><planeGeometry args={[2, 2]} /><meshBasicMaterial map={tex.blob} transparent opacity={o} depthWrite={false} color="#000" /></mesh>;
 })}</>;
 
-const Burst: React.FC<{ t: number; at: number; text: string; x: number; y: number; c1: string; c2: string; rot?: number }> = ({ t, at, text, x, y, c1, c2, rot = -8 }) => {
+export const Burst: React.FC<{ t: number; at: number; text: string; x: number; y: number; c1: string; c2: string; rot?: number }> = ({ t, at, text, x, y, c1, c2, rot = -8 }) => {
   const e = t - at; if (e < 0 || e > 0.85) return null;
   const s = e < 0.12 ? (e / 0.12) * 1.25 : e < 0.22 ? 1.25 - ((e - 0.12) / 0.1) * 0.25 : 1; const o = e > 0.65 ? 1 - (e - 0.65) / 0.2 : 1;
   const pts = [...Array(14)].map((_, i) => { const a = (i / 14) * Math.PI * 2, r = i % 2 ? 150 : 230; return `${Math.cos(a) * r * 1.35},${Math.sin(a) * r}`; }).join(" ");

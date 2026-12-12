@@ -1,3 +1,4 @@
+import { HardestShot, HARDEST_SHOT_FRAMES } from "./series/arena3d/hardest_shot";
 import { ArenaDrop3D, ARENA_DROP_FRAMES } from "./series/arena3d/ArenaDrop3D";
 import React from "react";
 import { Composition, Still } from "remotion";
@@ -210,6 +211,7 @@ export const Root: React.FC = () => (
     <Still id="HeadsNeonStill" component={HeadsNeonStill} width={1080} height={1920} />
     <Composition id="PuckyCam360" component={PuckyCam360} durationInFrames={683} fps={30} width={3840} height={1920} />
     <Composition id="ArenaDrop3D" component={ArenaDrop3D} durationInFrames={ARENA_DROP_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="HardestShot" component={HardestShot} durationInFrames={HARDEST_SHOT_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HockeyLifeCast" component={HockeyLifeCast} width={1080} height={1920} />
     <Still id="HockeyLifeFrame" component={HockeyLifeFrame} width={1080} height={1920} />
     <Still id="ZamGang" component={HockeyMascots} width={1080} height={1240} />

@@ -1,0 +1,34 @@
+{
+ "id": "hardest-shot",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["shooting", "tallest", "six-foot-nine", "mommy", "hardest", "108.8", "highway", "goalie", "half", "second", "blinked", "bends", "bow", "boing", "didn't", "extra-long", "permission", "sign", "faster", "weber", "108.5", "close", "slower", "again"],
+ "segments": [
+  {"id": "p_who", "text": "Uh-oh. Who's shooting me today?", "display": "Uh-oh. Who's SHOOTING me today?"},
+  {"id": "h_tall", "text": "The tallest player in N H L history. Six-foot-nine!", "display": "The TALLEST player in NHL history. SIX-FOOT-NINE!"},
+  {"id": "p_mommy", "text": "Mommy.", "display": "MOMMY.", "pause_before": 0.35},
+  {"id": "h_chara", "text": "Zdeno Chara. Hardest shot ever measured...", "display": "Zdeno Chara. HARDEST shot ever measured…", "pause_before": 0.6},
+  {"id": "h_mph", "text": "one hundred eight point eight miles per hour!", "display": "108.8 MILES PER HOUR!"},
+  {"id": "p_highway", "text": "That's faster than cars on the highway!", "display": "That's faster than cars on the HIGHWAY!"},
+  {"id": "b_goalie", "text": "And I'm the goalie. Great.", "display": "And I'm the GOALIE. Great."},
+  {"id": "z_half", "text": "Blue line to the net... in less than half a second!", "display": "Blue line to the net… in less than HALF A SECOND!", "pause_before": 0.5},
+  {"id": "p_aah", "text": "Aaaaaaah!", "display": "AAAAAAH—"},
+  {"id": "b_blink", "text": "I blinked. Did I miss it?", "display": "I BLINKED. Did I miss it?"},
+  {"id": "h_bow", "text": "Secret trick: the stick bends like a bow...", "display": "Secret trick: the stick BENDS like a BOW…", "pause_before": 0.5},
+  {"id": "z_boing", "text": "then snaps back. Boing!", "display": "…then snaps back. BOING!"},
+  {"id": "c_bend", "text": "Back in my day, sticks didn't bend. We did!", "display": "Back in my day, sticks didn't bend. WE did!"},
+  {"id": "a_long", "text": "Chara was so tall, he needed an extra-long stick.", "display": "Chara was so tall, he needed an EXTRA-LONG stick.", "pause_before": 0.5},
+  {"id": "a_sign", "text": "The league gave special permission. Sign here!", "display": "The league gave special PERMISSION. SIGN HERE!"},
+  {"id": "p_faster", "text": "Longer stick? Faster me?!", "display": "Longer stick? FASTER ME?!"},
+  {"id": "h_weber", "text": "Shea Weber tried. One hundred eight point five. So close!", "display": "Shea Weber tried. 108.5. So CLOSE!", "pause_before": 0.5},
+  {"id": "p_slower", "text": "Can the next record be... slower?", "display": "Can the next record be… SLOWER?"},
+  {"id": "b_again", "text": "Nope. Again!", "display": "Nope. AGAIN!"}
+ ]
+}
