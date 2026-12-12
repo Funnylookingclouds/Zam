@@ -1,6 +1,7 @@
 import { HardestShot, HARDEST_SHOT_FRAMES } from "./series/arena3d/hardest_shot";
 import { ShootoutForever, SHOOTOUT_FRAMES } from "./series/shootout/shootout_forever";
 import { CinemaTest, CINEMA_TEST_FRAMES } from "./series/cinema/CinemaTest";
+import { WhyIceWhite, WHY_ICE_FRAMES } from "./series/cinema/why_ice_white";
 import { ArenaDrop3D, ARENA_DROP_FRAMES } from "./series/arena3d/ArenaDrop3D";
 import React from "react";
 import { Composition, Still } from "remotion";
@@ -216,6 +217,7 @@ export const Root: React.FC = () => (
     <Composition id="HardestShot" component={HardestShot} durationInFrames={HARDEST_SHOT_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="ShootoutForever" component={ShootoutForever} durationInFrames={SHOOTOUT_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="CinemaTest" component={CinemaTest} durationInFrames={CINEMA_TEST_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="WhyIceWhite" component={WhyIceWhite} durationInFrames={WHY_ICE_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HockeyLifeCast" component={HockeyLifeCast} width={1080} height={1920} />
     <Still id="HockeyLifeFrame" component={HockeyLifeFrame} width={1080} height={1920} />
     <Still id="ZamGang" component={HockeyMascots} width={1080} height={1240} />

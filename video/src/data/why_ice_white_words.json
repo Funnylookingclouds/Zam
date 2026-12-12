@@ -1,0 +1,642 @@
+[
+ {
+  "word": "wait",
+  "display": "Wait\u2026",
+  "start": 0.0,
+  "end": 0.211,
+  "segment": "p_grey",
+  "keyword": false
+ },
+ {
+  "word": "why",
+  "display": "why",
+  "start": 0.241,
+  "end": 0.411,
+  "segment": "p_grey",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 0.441,
+  "end": 0.572,
+  "segment": "p_grey",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "MY",
+  "start": 0.602,
+  "end": 0.732,
+  "segment": "p_grey",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "ice",
+  "start": 0.762,
+  "end": 0.933,
+  "segment": "p_grey",
+  "keyword": false
+ },
+ {
+  "word": "grey",
+  "display": "GREY?",
+  "start": 0.963,
+  "end": 1.294,
+  "segment": "p_grey",
+  "keyword": true
+ },
+ {
+  "word": "pond",
+  "display": "Pond",
+  "start": 1.544,
+  "end": 1.831,
+  "segment": "b_clear",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "ice",
+  "start": 1.861,
+  "end": 2.096,
+  "segment": "b_clear",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 2.126,
+  "end": 2.308,
+  "segment": "b_clear",
+  "keyword": false
+ },
+ {
+  "word": "clear",
+  "display": "CLEAR,",
+  "start": 2.337,
+  "end": 2.837,
+  "segment": "b_clear",
+  "keyword": true
+ },
+ {
+  "word": "genius",
+  "display": "genius.",
+  "start": 2.867,
+  "end": 3.419,
+  "segment": "b_clear",
+  "keyword": true
+ },
+ {
+  "word": "arena",
+  "display": "Arena",
+  "start": 3.969,
+  "end": 4.329,
+  "segment": "h_white",
+  "keyword": false
+ },
+ {
+  "word": "ice",
+  "display": "ice?",
+  "start": 4.359,
+  "end": 4.775,
+  "segment": "h_white",
+  "keyword": false
+ },
+ {
+  "word": "it's",
+  "display": "It's",
+  "start": 4.805,
+  "end": 5.053,
+  "segment": "h_white",
+  "keyword": false
+ },
+ {
+  "word": "painted",
+  "display": "painted",
+  "start": 5.083,
+  "end": 5.554,
+  "segment": "h_white",
+  "keyword": true
+ },
+ {
+  "word": "white",
+  "display": "WHITE!",
+  "start": 5.584,
+  "end": 6.111,
+  "segment": "h_white",
+  "keyword": true
+ },
+ {
+  "word": "painted",
+  "display": "PAINTED?",
+  "start": 7.161,
+  "end": 7.622,
+  "segment": "z_fence",
+  "keyword": true
+ },
+ {
+  "word": "like",
+  "display": "Like",
+  "start": 7.652,
+  "end": 7.867,
+  "segment": "z_fence",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 7.897,
+  "end": 7.99,
+  "segment": "z_fence",
+  "keyword": false
+ },
+ {
+  "word": "fence",
+  "display": "FENCE?",
+  "start": 8.02,
+  "end": 8.399,
+  "segment": "z_fence",
+  "keyword": true
+ },
+ {
+  "word": "first",
+  "display": "First,",
+  "start": 8.949,
+  "end": 9.327,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "thin",
+  "display": "thin",
+  "start": 9.357,
+  "end": 9.572,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "layers",
+  "display": "layers",
+  "start": 9.602,
+  "end": 9.899,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 9.929,
+  "end": 10.062,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "water",
+  "display": "WATER",
+  "start": 10.092,
+  "end": 10.348,
+  "segment": "h_layers",
+  "keyword": true
+ },
+ {
+  "word": "freeze",
+  "display": "freeze",
+  "start": 10.378,
+  "end": 10.675,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 10.705,
+  "end": 10.838,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 10.868,
+  "end": 11.043,
+  "segment": "h_layers",
+  "keyword": false
+ },
+ {
+  "word": "concrete",
+  "display": "CONCRETE.",
+  "start": 11.073,
+  "end": 11.574,
+  "segment": "h_layers",
+  "keyword": true
+ },
+ {
+  "word": "then",
+  "display": "Then",
+  "start": 12.624,
+  "end": 12.884,
+  "segment": "h_coats",
+  "keyword": false
+ },
+ {
+  "word": "three",
+  "display": "THREE",
+  "start": 12.914,
+  "end": 13.223,
+  "segment": "h_coats",
+  "keyword": true
+ },
+ {
+  "word": "or",
+  "display": "or",
+  "start": 13.253,
+  "end": 13.417,
+  "segment": "h_coats",
+  "keyword": false
+ },
+ {
+  "word": "four",
+  "display": "FOUR",
+  "start": 13.447,
+  "end": 13.708,
+  "segment": "h_coats",
+  "keyword": true
+ },
+ {
+  "word": "coats",
+  "display": "coats",
+  "start": 13.738,
+  "end": 14.047,
+  "segment": "h_coats",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 14.077,
+  "end": 14.241,
+  "segment": "h_coats",
+  "keyword": false
+ },
+ {
+  "word": "white",
+  "display": "white",
+  "start": 14.271,
+  "end": 14.58,
+  "segment": "h_coats",
+  "keyword": true
+ },
+ {
+  "word": "paint",
+  "display": "PAINT!",
+  "start": 14.61,
+  "end": 15.064,
+  "segment": "h_coats",
+  "keyword": true
+ },
+ {
+  "word": "oops",
+  "display": "OOPS.",
+  "start": 15.814,
+  "end": 16.155,
+  "segment": "z_oops",
+  "keyword": true
+ },
+ {
+  "word": "now",
+  "display": "Now",
+  "start": 16.185,
+  "end": 16.362,
+  "segment": "z_oops",
+  "keyword": false
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 16.392,
+  "end": 16.527,
+  "segment": "z_oops",
+  "keyword": false
+ },
+ {
+  "word": "white",
+  "display": "WHITE",
+  "start": 16.557,
+  "end": 16.815,
+  "segment": "z_oops",
+  "keyword": true
+ },
+ {
+  "word": "too",
+  "display": "too.",
+  "start": 16.845,
+  "end": 17.145,
+  "segment": "z_oops",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "Back",
+  "start": 18.195,
+  "end": 18.452,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 18.482,
+  "end": 18.643,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "my",
+  "start": 18.673,
+  "end": 18.834,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "day",
+  "display": "day,",
+  "start": 18.864,
+  "end": 19.216,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 19.246,
+  "end": 19.407,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "painted",
+  "display": "painted",
+  "start": 19.437,
+  "end": 19.837,
+  "segment": "c_ketchup",
+  "keyword": true
+ },
+ {
+  "word": "lines",
+  "display": "lines",
+  "start": 19.867,
+  "end": 20.172,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 20.202,
+  "end": 20.458,
+  "segment": "c_ketchup",
+  "keyword": false
+ },
+ {
+  "word": "ketchup",
+  "display": "KETCHUP!",
+  "start": 20.488,
+  "end": 21.032,
+  "segment": "c_ketchup",
+  "keyword": true
+ },
+ {
+  "word": "no",
+  "display": "No,",
+  "start": 21.682,
+  "end": 21.999,
+  "segment": "b_didnt",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 22.029,
+  "end": 22.248,
+  "segment": "b_didnt",
+  "keyword": false
+ },
+ {
+  "word": "didn't",
+  "display": "DIDN'T.",
+  "start": 22.278,
+  "end": 22.745,
+  "segment": "b_didnt",
+  "keyword": true
+ },
+ {
+  "word": "up",
+  "display": "Up",
+  "start": 23.795,
+  "end": 24.034,
+  "segment": "h_gallons",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 24.064,
+  "end": 24.302,
+  "segment": "h_gallons",
+  "keyword": false
+ },
+ {
+  "word": "15000",
+  "display": "15,000",
+  "start": 24.332,
+  "end": 24.772,
+  "segment": "h_gallons",
+  "keyword": false
+ },
+ {
+  "word": "gallons",
+  "display": "GALLONS",
+  "start": 24.802,
+  "end": 25.376,
+  "segment": "h_gallons",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 25.406,
+  "end": 25.644,
+  "segment": "h_gallons",
+  "keyword": false
+ },
+ {
+  "word": "water",
+  "display": "water!",
+  "start": 25.674,
+  "end": 26.315,
+  "segment": "h_gallons",
+  "keyword": true
+ },
+ {
+  "word": "15000",
+  "display": "15,000?",
+  "start": 26.965,
+  "end": 27.414,
+  "segment": "a_tickets",
+  "keyword": false
+ },
+ {
+  "word": "i'm",
+  "display": "I'm",
+  "start": 27.444,
+  "end": 27.605,
+  "segment": "a_tickets",
+  "keyword": false
+ },
+ {
+  "word": "selling",
+  "display": "selling",
+  "start": 27.635,
+  "end": 28.035,
+  "segment": "a_tickets",
+  "keyword": false
+ },
+ {
+  "word": "tickets",
+  "display": "TICKETS.",
+  "start": 28.065,
+  "end": 28.609,
+  "segment": "a_tickets",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "And",
+  "start": 29.659,
+  "end": 29.808,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "white",
+  "display": "white",
+  "start": 29.838,
+  "end": 30.057,
+  "segment": "p_see",
+  "keyword": true
+ },
+ {
+  "word": "ice",
+  "display": "ice",
+  "start": 30.087,
+  "end": 30.236,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "makes",
+  "display": "makes",
+  "start": 30.266,
+  "end": 30.486,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 30.516,
+  "end": 30.664,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "black",
+  "display": "BLACK",
+  "start": 30.694,
+  "end": 30.914,
+  "segment": "p_see",
+  "keyword": true
+ },
+ {
+  "word": "puck",
+  "display": "puck",
+  "start": 30.944,
+  "end": 31.128,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "easy",
+  "display": "easy",
+  "start": 31.158,
+  "end": 31.342,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 31.372,
+  "end": 31.485,
+  "segment": "p_see",
+  "keyword": false
+ },
+ {
+  "word": "see",
+  "display": "SEE!",
+  "start": 31.515,
+  "end": 31.771,
+  "segment": "p_see",
+  "keyword": true
+ },
+ {
+  "word": "great",
+  "display": "Great.",
+  "start": 32.321,
+  "end": 32.766,
+  "segment": "b_lose",
+  "keyword": false
+ },
+ {
+  "word": "now",
+  "display": "Now",
+  "start": 32.796,
+  "end": 33.003,
+  "segment": "b_lose",
+  "keyword": false
+ },
+ {
+  "word": "everyone",
+  "display": "everyone",
+  "start": 33.033,
+  "end": 33.478,
+  "segment": "b_lose",
+  "keyword": false
+ },
+ {
+  "word": "sees",
+  "display": "sees",
+  "start": 33.508,
+  "end": 33.763,
+  "segment": "b_lose",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 33.793,
+  "end": 34.001,
+  "segment": "b_lose",
+  "keyword": false
+ },
+ {
+  "word": "lose",
+  "display": "LOSE.",
+  "start": 34.031,
+  "end": 34.428,
+  "segment": "b_lose",
+  "keyword": true
+ }
+]

@@ -1,0 +1,28 @@
+{
+ "id": "why-ice-white",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["grey", "clear", "genius", "white", "painted", "fence", "water", "concrete", "three", "four", "paint", "oops", "ketchup", "didn't", "fifteen", "thousand", "gallons", "tickets", "black", "see", "lose"],
+ "segments": [
+  {"id": "p_grey", "text": "Wait... why is my ice grey?", "display": "Wait… why is MY ice GREY?"},
+  {"id": "b_clear", "text": "Pond ice is clear, genius.", "display": "Pond ice is CLEAR, genius."},
+  {"id": "h_white", "text": "Arena ice? It's painted white!", "display": "Arena ice? It's painted WHITE!", "pause_before": 0.3},
+  {"id": "z_fence", "text": "Painted? Like a fence?", "display": "PAINTED? Like a FENCE?", "pause_before": 0.8},
+  {"id": "h_layers", "text": "First, thin layers of water freeze on the concrete.", "display": "First, thin layers of WATER freeze on the CONCRETE.", "pause_before": 0.3},
+  {"id": "h_coats", "text": "Then three or four coats of white paint!", "display": "Then THREE or FOUR coats of white PAINT!", "pause_before": 0.8},
+  {"id": "z_oops", "text": "Oops. Now I'm white too.", "display": "OOPS. Now I'm WHITE too.", "pause_before": 0.5},
+  {"id": "c_ketchup", "text": "Back in my day, we painted lines with ketchup!", "display": "Back in my day, we painted lines with KETCHUP!", "pause_before": 0.8},
+  {"id": "b_didnt", "text": "No, you didn't.", "display": "No, you DIDN'T.", "pause_before": 0.4},
+  {"id": "h_gallons", "text": "Up to fifteen thousand gallons of water!", "display": "Up to 15,000 GALLONS of water!", "pause_before": 0.8},
+  {"id": "a_tickets", "text": "Fifteen thousand? I'm selling tickets.", "display": "15,000? I'm selling TICKETS.", "pause_before": 0.4},
+  {"id": "p_see", "text": "And white ice makes the black puck easy to see!", "display": "And white ice makes the BLACK puck easy to SEE!", "pause_before": 0.8},
+  {"id": "b_lose", "text": "Great. Now everyone sees you lose.", "display": "Great. Now everyone sees you LOSE.", "pause_before": 0.3}
+ ]
+}
