@@ -68,5 +68,10 @@ Commit + push the mp4, send it in chat, and give links with the **commit SHA**:
 `https://github.com/Funnylookingclouds/Zam/blob/<sha>/output/<file>.mp4` and `…/raw/<sha>/output/<file>.mp4`.
 Also give a table in chat: download link · length · title · description · tags.
 
-## YouTube description (`output/youtube_description_<name>.md`, paste in chat)
-3 titles (≤ ~60 chars, curiosity, name early; mark recommended) · hook + keywords in first lines · one paragraph per fact with sources (NHL.com first) · "🐙 Did you find the octopus?" · `🔔 Subscribe to @ZamHockey … https://www.youtube.com/@ZamHockey` · 3–5 hashtags (`#Shorts #ZAM` first) · 15–25 tags (< 500 chars) · pinned comment (octopus or engagement question). Remind the owner that "Made for kids" disables comments.
+## YouTube package (after every finished video)
+Paste it **directly in chat** as separate copy-ready code blocks (plain text inside, no Markdown, never just a file link); the chat version is what the owner copies. Also save the same content to `output/videos/<name>.youtube.md`.
+1. **TITLE** – 3 options, each in its own code block, ≤ ~60 chars, curiosity, main search term early; mark one recommended (outside the block).
+2. **DESCRIPTION** – one block: lines 1–2 hook + keywords · one short paragraph per fact with an emoji, why it matters, sources (NHL.com first, then one reputable outlet) · rumours as "reportedly" exactly as in the video · "🐙 Did you find the octopus?" · series line · `🔔 Subscribe to @ZamHockey … https://www.youtube.com/@ZamHockey` · hashtags last: `#Shorts #ZAM` + 2–3 topic tags.
+3. **TAGS** – one block, comma-separated, 15–25 tags (broad + specific + variants), < 500 chars.
+4. **PINNED COMMENT** – one block, one engagement question + emoji (octopus OK).
+Remind the owner that "Made for kids" disables comments.
