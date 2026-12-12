@@ -1,0 +1,33 @@
+{
+ "id": "shootout-forever",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["shootout", "winner", "one", "twenty", "2014", "panthers", "capitals", "overtime", "eighteen", "again", "foot", "over", "forty", "eleven", "record", "luongo", "fifteen", "show-off", "bjugstad", "sign", "scores", "two", "finally", "home", "rematch", "hundred"],
+ "segments": [
+  {"id": "p_winner", "text": "Biscuit! Shootout! Winner takes all!", "display": "Biscuit! SHOOTOUT! Winner takes ALL!"},
+  {"id": "b_one", "text": "Fine. One shot each.", "display": "Fine. ONE shot each."},
+  {"id": "h_twenty", "text": "Once, a shootout went twenty rounds.", "display": "Once, a shootout went TWENTY rounds.", "pause_before": 0.4},
+  {"id": "h_dec", "text": "December twenty fourteen. Panthers versus Capitals.", "display": "December 2014. PANTHERS versus CAPITALS.", "pause_before": 0.9},
+  {"id": "h_tied", "text": "Tied after overtime. Then... the shootout.", "display": "Tied after OVERTIME. Then… the SHOOTOUT.", "pause_before": 0.3},
+  {"id": "z_long", "text": "How long can that take?", "display": "How LONG can that take?", "pause_before": 0.3},
+  {"id": "h_eighteen", "text": "Each team had eighteen shooters.", "display": "Each team had EIGHTEEN shooters.", "pause_before": 1.0},
+  {"id": "p_again", "text": "Everybody shot. Then everybody shot again!", "display": "Everybody shot. Then everybody shot AGAIN!"},
+  {"id": "c_foot", "text": "My moustache grew a foot!", "display": "My moustache grew a FOOT!", "pause_before": 0.3},
+  {"id": "z_over", "text": "Zzz... is it over yet?", "display": "Zzz… is it OVER yet?", "pause_before": 1.0},
+  {"id": "h_forty", "text": "Forty shots. Eleven goals. A record!", "display": "FORTY shots. ELEVEN goals. A RECORD!"},
+  {"id": "h_luongo", "text": "Goalie Roberto Luongo stopped fifteen!", "display": "Goalie Roberto LUONGO stopped FIFTEEN!"},
+  {"id": "b_show", "text": "Show-off.", "display": "SHOW-OFF.", "pause_before": 0.3},
+  {"id": "a_sign", "text": "Round twenty. Nick Bjugstad. Sign here.", "display": "Round TWENTY. Nick BJUGSTAD. SIGN HERE.", "pause_before": 1.0},
+  {"id": "h_scores", "text": "He scores! Panthers win, two to one!", "display": "He SCORES! Panthers win, 2–1!"},
+  {"id": "z_home", "text": "Finally! Can we go home?", "display": "FINALLY! Can we go HOME?"},
+  {"id": "p_rematch", "text": "Biscuit! Rematch! One shot each!", "display": "Biscuit! REMATCH! One shot each!", "pause_before": 0.8},
+  {"id": "b_hundred", "text": "Round two hundred, here we go.", "display": "Round TWO HUNDRED, here we go.", "pause_before": 0.3}
+ ]
+}

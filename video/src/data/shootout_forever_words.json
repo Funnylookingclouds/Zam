@@ -1,0 +1,730 @@
+[
+ {
+  "word": "biscuit",
+  "display": "Biscuit!",
+  "start": 0.0,
+  "end": 0.354,
+  "segment": "p_winner",
+  "keyword": false
+ },
+ {
+  "word": "shootout",
+  "display": "SHOOTOUT!",
+  "start": 0.384,
+  "end": 0.77,
+  "segment": "p_winner",
+  "keyword": true
+ },
+ {
+  "word": "winner",
+  "display": "Winner",
+  "start": 0.8,
+  "end": 1.026,
+  "segment": "p_winner",
+  "keyword": true
+ },
+ {
+  "word": "takes",
+  "display": "takes",
+  "start": 1.056,
+  "end": 1.25,
+  "segment": "p_winner",
+  "keyword": false
+ },
+ {
+  "word": "all",
+  "display": "ALL!",
+  "start": 1.28,
+  "end": 1.506,
+  "segment": "p_winner",
+  "keyword": false
+ },
+ {
+  "word": "fine",
+  "display": "Fine.",
+  "start": 1.756,
+  "end": 2.197,
+  "segment": "b_one",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "ONE",
+  "start": 2.227,
+  "end": 2.459,
+  "segment": "b_one",
+  "keyword": true
+ },
+ {
+  "word": "shot",
+  "display": "shot",
+  "start": 2.489,
+  "end": 2.773,
+  "segment": "b_one",
+  "keyword": false
+ },
+ {
+  "word": "each",
+  "display": "each.",
+  "start": 2.803,
+  "end": 3.244,
+  "segment": "b_one",
+  "keyword": false
+ },
+ {
+  "word": "once",
+  "display": "Once,",
+  "start": 3.894,
+  "end": 4.329,
+  "segment": "h_twenty",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 4.359,
+  "end": 4.484,
+  "segment": "h_twenty",
+  "keyword": false
+ },
+ {
+  "word": "shootout",
+  "display": "shootout",
+  "start": 4.514,
+  "end": 5.001,
+  "segment": "h_twenty",
+  "keyword": true
+ },
+ {
+  "word": "went",
+  "display": "went",
+  "start": 5.031,
+  "end": 5.311,
+  "segment": "h_twenty",
+  "keyword": false
+ },
+ {
+  "word": "twenty",
+  "display": "TWENTY",
+  "start": 5.341,
+  "end": 5.724,
+  "segment": "h_twenty",
+  "keyword": true
+ },
+ {
+  "word": "rounds",
+  "display": "rounds.",
+  "start": 5.754,
+  "end": 6.293,
+  "segment": "h_twenty",
+  "keyword": false
+ },
+ {
+  "word": "december",
+  "display": "December",
+  "start": 7.443,
+  "end": 8.039,
+  "segment": "h_dec",
+  "keyword": false
+ },
+ {
+  "word": "2014",
+  "display": "2014.",
+  "start": 8.069,
+  "end": 8.602,
+  "segment": "h_dec",
+  "keyword": true
+ },
+ {
+  "word": "panthers",
+  "display": "PANTHERS",
+  "start": 8.632,
+  "end": 9.228,
+  "segment": "h_dec",
+  "keyword": true
+ },
+ {
+  "word": "versus",
+  "display": "versus",
+  "start": 9.258,
+  "end": 9.728,
+  "segment": "h_dec",
+  "keyword": false
+ },
+ {
+  "word": "capitals",
+  "display": "CAPITALS.",
+  "start": 9.758,
+  "end": 10.542,
+  "segment": "h_dec",
+  "keyword": true
+ },
+ {
+  "word": "tied",
+  "display": "Tied",
+  "start": 11.092,
+  "end": 11.409,
+  "segment": "h_tied",
+  "keyword": false
+ },
+ {
+  "word": "after",
+  "display": "after",
+  "start": 11.439,
+  "end": 11.815,
+  "segment": "h_tied",
+  "keyword": false
+ },
+ {
+  "word": "overtime",
+  "display": "OVERTIME.",
+  "start": 11.845,
+  "end": 12.567,
+  "segment": "h_tied",
+  "keyword": true
+ },
+ {
+  "word": "then",
+  "display": "Then\u2026",
+  "start": 12.597,
+  "end": 12.915,
+  "segment": "h_tied",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 12.945,
+  "end": 13.204,
+  "segment": "h_tied",
+  "keyword": false
+ },
+ {
+  "word": "shootout",
+  "display": "SHOOTOUT.",
+  "start": 13.234,
+  "end": 13.957,
+  "segment": "h_tied",
+  "keyword": true
+ },
+ {
+  "word": "how",
+  "display": "How",
+  "start": 14.507,
+  "end": 14.694,
+  "segment": "z_long",
+  "keyword": false
+ },
+ {
+  "word": "long",
+  "display": "LONG",
+  "start": 14.724,
+  "end": 14.954,
+  "segment": "z_long",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 14.984,
+  "end": 15.171,
+  "segment": "z_long",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 15.201,
+  "end": 15.431,
+  "segment": "z_long",
+  "keyword": false
+ },
+ {
+  "word": "take",
+  "display": "take?",
+  "start": 15.461,
+  "end": 15.822,
+  "segment": "z_long",
+  "keyword": false
+ },
+ {
+  "word": "each",
+  "display": "Each",
+  "start": 17.072,
+  "end": 17.313,
+  "segment": "h_eighteen",
+  "keyword": false
+ },
+ {
+  "word": "team",
+  "display": "team",
+  "start": 17.343,
+  "end": 17.584,
+  "segment": "h_eighteen",
+  "keyword": false
+ },
+ {
+  "word": "had",
+  "display": "had",
+  "start": 17.614,
+  "end": 17.809,
+  "segment": "h_eighteen",
+  "keyword": false
+ },
+ {
+  "word": "eighteen",
+  "display": "EIGHTEEN",
+  "start": 17.839,
+  "end": 18.261,
+  "segment": "h_eighteen",
+  "keyword": true
+ },
+ {
+  "word": "shooters",
+  "display": "shooters.",
+  "start": 18.291,
+  "end": 18.848,
+  "segment": "h_eighteen",
+  "keyword": false
+ },
+ {
+  "word": "everybody",
+  "display": "Everybody",
+  "start": 19.098,
+  "end": 19.504,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "shot",
+  "display": "shot.",
+  "start": 19.534,
+  "end": 19.861,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "then",
+  "display": "Then",
+  "start": 19.891,
+  "end": 20.099,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "everybody",
+  "display": "everybody",
+  "start": 20.129,
+  "end": 20.535,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "shot",
+  "display": "shot",
+  "start": 20.565,
+  "end": 20.773,
+  "segment": "p_again",
+  "keyword": false
+ },
+ {
+  "word": "again",
+  "display": "AGAIN!",
+  "start": 20.803,
+  "end": 21.169,
+  "segment": "p_again",
+  "keyword": true
+ },
+ {
+  "word": "my",
+  "display": "My",
+  "start": 21.719,
+  "end": 21.863,
+  "segment": "c_foot",
+  "keyword": false
+ },
+ {
+  "word": "moustache",
+  "display": "moustache",
+  "start": 21.893,
+  "end": 22.339,
+  "segment": "c_foot",
+  "keyword": false
+ },
+ {
+  "word": "grew",
+  "display": "grew",
+  "start": 22.369,
+  "end": 22.599,
+  "segment": "c_foot",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 22.629,
+  "end": 22.728,
+  "segment": "c_foot",
+  "keyword": false
+ },
+ {
+  "word": "foot",
+  "display": "FOOT!",
+  "start": 22.758,
+  "end": 23.118,
+  "segment": "c_foot",
+  "keyword": true
+ },
+ {
+  "word": "zzz",
+  "display": "Zzz\u2026",
+  "start": 24.368,
+  "end": 24.686,
+  "segment": "z_over",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 24.716,
+  "end": 24.963,
+  "segment": "z_over",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 24.993,
+  "end": 25.241,
+  "segment": "z_over",
+  "keyword": false
+ },
+ {
+  "word": "over",
+  "display": "OVER",
+  "start": 25.271,
+  "end": 25.658,
+  "segment": "z_over",
+  "keyword": true
+ },
+ {
+  "word": "yet",
+  "display": "yet?",
+  "start": 25.688,
+  "end": 26.214,
+  "segment": "z_over",
+  "keyword": false
+ },
+ {
+  "word": "forty",
+  "display": "FORTY",
+  "start": 26.464,
+  "end": 26.76,
+  "segment": "h_forty",
+  "keyword": true
+ },
+ {
+  "word": "shots",
+  "display": "shots.",
+  "start": 26.79,
+  "end": 27.226,
+  "segment": "h_forty",
+  "keyword": false
+ },
+ {
+  "word": "eleven",
+  "display": "ELEVEN",
+  "start": 27.256,
+  "end": 27.598,
+  "segment": "h_forty",
+  "keyword": true
+ },
+ {
+  "word": "goals",
+  "display": "goals.",
+  "start": 27.628,
+  "end": 28.063,
+  "segment": "h_forty",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "A",
+  "start": 28.093,
+  "end": 28.203,
+  "segment": "h_forty",
+  "keyword": false
+ },
+ {
+  "word": "record",
+  "display": "RECORD!",
+  "start": 28.233,
+  "end": 28.715,
+  "segment": "h_forty",
+  "keyword": true
+ },
+ {
+  "word": "goalie",
+  "display": "Goalie",
+  "start": 28.965,
+  "end": 29.413,
+  "segment": "h_luongo",
+  "keyword": false
+ },
+ {
+  "word": "roberto",
+  "display": "Roberto",
+  "start": 29.443,
+  "end": 29.951,
+  "segment": "h_luongo",
+  "keyword": false
+ },
+ {
+  "word": "luongo",
+  "display": "LUONGO",
+  "start": 29.981,
+  "end": 30.429,
+  "segment": "h_luongo",
+  "keyword": true
+ },
+ {
+  "word": "stopped",
+  "display": "stopped",
+  "start": 30.459,
+  "end": 30.966,
+  "segment": "h_luongo",
+  "keyword": false
+ },
+ {
+  "word": "fifteen",
+  "display": "FIFTEEN!",
+  "start": 30.996,
+  "end": 31.683,
+  "segment": "h_luongo",
+  "keyword": true
+ },
+ {
+  "word": "showoff",
+  "display": "SHOW-OFF.",
+  "start": 32.233,
+  "end": 32.881,
+  "segment": "b_show",
+  "keyword": false
+ },
+ {
+  "word": "round",
+  "display": "Round",
+  "start": 34.131,
+  "end": 34.332,
+  "segment": "a_sign",
+  "keyword": false
+ },
+ {
+  "word": "twenty",
+  "display": "TWENTY.",
+  "start": 34.362,
+  "end": 34.696,
+  "segment": "a_sign",
+  "keyword": true
+ },
+ {
+  "word": "nick",
+  "display": "Nick",
+  "start": 34.726,
+  "end": 34.895,
+  "segment": "a_sign",
+  "keyword": false
+ },
+ {
+  "word": "bjugstad",
+  "display": "BJUGSTAD.",
+  "start": 34.925,
+  "end": 35.325,
+  "segment": "a_sign",
+  "keyword": true
+ },
+ {
+  "word": "sign",
+  "display": "SIGN",
+  "start": 35.355,
+  "end": 35.523,
+  "segment": "a_sign",
+  "keyword": true
+ },
+ {
+  "word": "here",
+  "display": "HERE.",
+  "start": 35.553,
+  "end": 35.821,
+  "segment": "a_sign",
+  "keyword": false
+ },
+ {
+  "word": "he",
+  "display": "He",
+  "start": 36.071,
+  "end": 36.253,
+  "segment": "h_scores",
+  "keyword": false
+ },
+ {
+  "word": "scores",
+  "display": "SCORES!",
+  "start": 36.283,
+  "end": 36.837,
+  "segment": "h_scores",
+  "keyword": true
+ },
+ {
+  "word": "panthers",
+  "display": "Panthers",
+  "start": 36.867,
+  "end": 37.369,
+  "segment": "h_scores",
+  "keyword": true
+ },
+ {
+  "word": "win",
+  "display": "win,",
+  "start": 37.399,
+  "end": 37.794,
+  "segment": "h_scores",
+  "keyword": false
+ },
+ {
+  "word": "21",
+  "display": "2\u20131!",
+  "start": 37.824,
+  "end": 38.165,
+  "segment": "h_scores",
+  "keyword": false
+ },
+ {
+  "word": "finally",
+  "display": "FINALLY!",
+  "start": 38.415,
+  "end": 38.907,
+  "segment": "z_home",
+  "keyword": true
+ },
+ {
+  "word": "can",
+  "display": "Can",
+  "start": 38.937,
+  "end": 39.124,
+  "segment": "z_home",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 39.154,
+  "end": 39.298,
+  "segment": "z_home",
+  "keyword": false
+ },
+ {
+  "word": "go",
+  "display": "go",
+  "start": 39.328,
+  "end": 39.472,
+  "segment": "z_home",
+  "keyword": false
+ },
+ {
+  "word": "home",
+  "display": "HOME?",
+  "start": 39.502,
+  "end": 39.863,
+  "segment": "z_home",
+  "keyword": true
+ },
+ {
+  "word": "biscuit",
+  "display": "Biscuit!",
+  "start": 40.913,
+  "end": 41.281,
+  "segment": "p_rematch",
+  "keyword": false
+ },
+ {
+  "word": "rematch",
+  "display": "REMATCH!",
+  "start": 41.311,
+  "end": 41.679,
+  "segment": "p_rematch",
+  "keyword": true
+ },
+ {
+  "word": "one",
+  "display": "One",
+  "start": 41.709,
+  "end": 41.844,
+  "segment": "p_rematch",
+  "keyword": true
+ },
+ {
+  "word": "shot",
+  "display": "shot",
+  "start": 41.874,
+  "end": 42.043,
+  "segment": "p_rematch",
+  "keyword": false
+ },
+ {
+  "word": "each",
+  "display": "each!",
+  "start": 42.073,
+  "end": 42.342,
+  "segment": "p_rematch",
+  "keyword": false
+ },
+ {
+  "word": "round",
+  "display": "Round",
+  "start": 42.892,
+  "end": 43.18,
+  "segment": "b_hundred",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "TWO",
+  "start": 43.21,
+  "end": 43.408,
+  "segment": "b_hundred",
+  "keyword": true
+ },
+ {
+  "word": "hundred",
+  "display": "HUNDRED,",
+  "start": 43.438,
+  "end": 43.954,
+  "segment": "b_hundred",
+  "keyword": true
+ },
+ {
+  "word": "here",
+  "display": "here",
+  "start": 43.984,
+  "end": 44.227,
+  "segment": "b_hundred",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 44.257,
+  "end": 44.408,
+  "segment": "b_hundred",
+  "keyword": false
+ },
+ {
+  "word": "go",
+  "display": "go.",
+  "start": 44.438,
+  "end": 44.727,
+  "segment": "b_hundred",
+  "keyword": false
+ }
+]
