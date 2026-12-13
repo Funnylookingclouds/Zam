@@ -512,7 +512,7 @@ const BearCounter: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // ------------------------------------------------------------------ composition
-export const XmasSpecial: React.FC = () => {
+export const XmasSpecial: React.FC<{ music?: string }> = ({ music = "music_xmas.mp3" }) => {
   useKidFont();
   const f = useCurrentFrame(); const t = f / FPS; const b = t >= T.whipHome ? 0 : BLOCK(t);
   const { c, dof, cut } = camAt(t); applyCam(projector, c);
@@ -584,7 +584,7 @@ export const XmasSpecial: React.FC = () => {
       <Watermark t={t} tag="CHRISTMAS SPECIAL" />
 
       {Object.keys(PLACE).map((id) => <Sequence key={id} from={Math.round(PLACE[id] * FPS)}><Audio src={staticFile("ep/xmas-special.mp3")} startFrom={Math.max(0, Math.round((SRC[id][0] - 0.03) * FPS))} endAt={Math.round((SRC[id][1] + 0.08) * FPS)} /></Sequence>)}
-      <Audio src={staticFile("music_xmas.mp3")} volume={(fr) => { const tt = fr / FPS; return tt >= 50 && tt < 54.3 ? 0.3 : 0.24; }} />
+      {music !== "none" && <Audio src={staticFile(music)} volume={(fr) => { const tt = fr / FPS; return tt >= 50 && tt < 54.3 ? 0.3 : 0.24; }} />}
       {sfx.map(([s, at, v], i) => <Sequence key={i} from={Math.max(0, Math.round(at * FPS))} durationInFrames={s.includes("wind") || s.includes("long") || s.includes("rain") ? 400 : 150}><Audio src={staticFile(s)} volume={v} /></Sequence>)}
     </AbsoluteFill>
   );
