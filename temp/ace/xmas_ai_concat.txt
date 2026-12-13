@@ -1,0 +1,13 @@
+file s0.wav
+file g0.wav
+file s1.wav
+file g1.wav
+file s2.wav
+file g2.wav
+file s3.wav
+file g3.wav
+file s4.wav
+file g4.wav
+file s5.wav
+file g5.wav
+file s6.wav

@@ -512,7 +512,7 @@ const BearCounter: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // ------------------------------------------------------------------ composition
-export const XmasSpecial: React.FC<{ music?: string }> = ({ music = "music_xmas.mp3" }) => {
+export const XmasSpecial: React.FC<{ music?: string }> = ({ music = "music_xmas_ai.mp3" }) => {
   useKidFont();
   const f = useCurrentFrame(); const t = f / FPS; const b = t >= T.whipHome ? 0 : BLOCK(t);
   const { c, dof, cut } = camAt(t); applyCam(projector, c);
