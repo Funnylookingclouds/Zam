@@ -1,0 +1,33 @@
+{
+ "id": "xmas-special",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["christmas", "nobody", "off", "twenty-fourth", "twenty-sixth", "myself", "won", "wall", "on", "seventy-one", "jokes", "trade", "freeze", "trades", "santa", "teddy", "bears", "hundred", "thousand", "crowd", "somewhere", "anybody"],
+ "segments": [
+  {"id": "p_merry", "text": "Merry Christmas! Why is nobody here to play?!", "display": "Merry Christmas! Why is NOBODY here to play?!"},
+  {"id": "b_off", "text": "Because the NHL takes Christmas off.", "display": "Because the NHL takes Christmas OFF.", "pause_before": 0.3},
+  {"id": "h_dates", "text": "No games from December twenty-fourth to twenty-sixth!", "display": "No games from DEC 24 to 26!", "pause_before": 0.3},
+  {"id": "p_myself", "text": "Three days?! Fine, I'll play against myself!", "display": "Three days?! Fine, I'll play against MYSELF!", "pause_before": 0.8},
+  {"id": "z_won", "text": "Who won?", "display": "Who WON?", "pause_before": 1.6},
+  {"id": "b_wall", "text": "The wall.", "display": "The WALL.", "pause_before": 0.4},
+  {"id": "c_back", "text": "Back in my day, we played on Christmas!", "display": "Back in my day, we played ON CHRISTMAS!", "pause_before": 0.9},
+  {"id": "h_true", "text": "True! The NHL did, until nineteen seventy-one.", "display": "True! The NHL did… until 1971.", "pause_before": 0.3},
+  {"id": "b_jokes", "text": "So, a long time ago. Like Clubby's jokes.", "display": "So, a long time ago. Like Clubby's JOKES.", "pause_before": 0.3},
+  {"id": "a_trade", "text": "Pucky! Christmas trade! Sign here!", "display": "Pucky! Christmas TRADE! Sign here!", "pause_before": 0.8},
+  {"id": "h_freeze", "text": "Nope. Holiday roster freeze. No trades!", "display": "Nope. Holiday roster FREEZE. No trades!", "pause_before": 0.3},
+  {"id": "a_santa", "text": "Frozen?! Fine. I'll sign Santa.", "display": "Frozen?! Fine. I'll sign SANTA.", "pause_before": 0.3},
+  {"id": "z_bears", "text": "Look! Fans toss teddy bears for kids!", "display": "Look! Fans toss TEDDY BEARS for kids!", "pause_before": 0.8},
+  {"id": "h_hundred", "text": "Over one hundred thousand bears in one game!", "display": "Over 100,000 BEARS in one game!", "pause_before": 0.3},
+  {"id": "p_crowd", "text": "Finally, a crowd! Hello? I'm the pu-", "display": "Finally, a CROWD! Hello? I'm the pu–", "pause_before": 0.3},
+  {"id": "b_somewhere", "text": "He's under there somewhere.", "display": "He's under there SOMEWHERE.", "pause_before": 1.0},
+  {"id": "z_merry", "text": "Merry Christmas, Pucky!", "display": "Merry Christmas, PUCKY!", "pause_before": 0.3},
+  {"id": "p_anybody", "text": "Hello?! Anybody?", "display": "Hello?! ANYBODY?", "pause_before": 0.6}
+ ]
+}

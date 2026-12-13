@@ -3,6 +3,7 @@ import { ShootoutForever, SHOOTOUT_FRAMES } from "./series/shootout/shootout_for
 import { CinemaTest, CINEMA_TEST_FRAMES } from "./series/cinema/CinemaTest";
 import { WhyIceWhite, WHY_ICE_FRAMES } from "./series/cinema/why_ice_white";
 import { WhyShifts, WHY_SHIFTS_FRAMES } from "./series/cinema/why_shifts";
+import { XmasSpecial, XMAS_SPECIAL_FRAMES } from "./series/cinema/xmas_special";
 import { ArenaDrop3D, ARENA_DROP_FRAMES } from "./series/arena3d/ArenaDrop3D";
 import React from "react";
 import { Composition, Still } from "remotion";
@@ -220,6 +221,7 @@ export const Root: React.FC = () => (
     <Composition id="CinemaTest" component={CinemaTest} durationInFrames={CINEMA_TEST_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="WhyIceWhite" component={WhyIceWhite} durationInFrames={WHY_ICE_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="WhyShifts" component={WhyShifts} durationInFrames={WHY_SHIFTS_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="XmasSpecial" component={XmasSpecial} durationInFrames={XMAS_SPECIAL_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HockeyLifeCast" component={HockeyLifeCast} width={1080} height={1920} />
     <Still id="HockeyLifeFrame" component={HockeyLifeFrame} width={1080} height={1920} />
     <Still id="ZamGang" component={HockeyMascots} width={1080} height={1240} />
