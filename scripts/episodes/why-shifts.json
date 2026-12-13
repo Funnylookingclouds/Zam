@@ -1,0 +1,29 @@
+{
+ "id": "why-shifts",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "z": {"voice": "am_michael", "speed": 1.05, "pitch": 3},
+  "b": {"voice": "bm_lewis", "speed": 1.0, "pitch": -1},
+  "h": {"voice": "bm_fable", "speed": 1.12, "pitch": 2},
+  "c": {"voice": "am_santa", "speed": 1.05, "pitch": -1},
+  "a": {"voice": "am_fenrir", "speed": 1.25, "pitch": 2}
+ },
+ "keywords": ["fast", "pizza", "forty", "seconds", "forever", "twenty-five", "miles", "nap", "eight", "swap", "going", "fly", "birds", "door", "busy", "whole", "game", "stick", "wall", "fresh", "bench", "go"],
+ "segments": [
+  {"id": "p_fast", "text": "Whoa! Why do players leave the ice so fast?!", "display": "Whoa! Why do players leave the ice so FAST?!"},
+  {"id": "z_pizza", "text": "Did someone order pizza?", "display": "Did someone order PIZZA?", "pause_before": 0.3},
+  {"id": "h_forty", "text": "A shift lasts only about forty seconds!", "display": "A shift lasts only about 40 SECONDS!", "pause_before": 0.8},
+  {"id": "p_forever", "text": "Forty seconds? I could skate forever!", "display": "40 seconds? I could skate FOREVER!", "pause_before": 0.3},
+  {"id": "h_speed", "text": "Skaters can hit almost twenty-five miles per hour!", "display": "Skaters can hit almost 25 MILES per hour!", "pause_before": 0.8},
+  {"id": "p_nap", "text": "Okay... need... a... nap.", "display": "Okay… need… a… NAP.", "pause_before": 0.3},
+  {"id": "b_eight", "text": "That was eight seconds.", "display": "That was EIGHT seconds.", "pause_before": 0.4},
+  {"id": "h_swap", "text": "And they swap while the game keeps going!", "display": "And they SWAP while the game keeps GOING!", "pause_before": 0.8},
+  {"id": "z_birds", "text": "Changing on the fly? Like birds?", "display": "Changing on the FLY? Like BIRDS?", "pause_before": 0.3},
+  {"id": "b_door", "text": "Like a door. A really busy door.", "display": "Like a DOOR. A really BUSY door.", "pause_before": 0.3},
+  {"id": "c_whole", "text": "Back in my day, we played the whole game!", "display": "Back in my day, we played the WHOLE GAME!", "pause_before": 0.8},
+  {"id": "b_stick", "text": "You were a stick. You leaned on the wall.", "display": "You were a STICK. You leaned on the WALL.", "pause_before": 0.3},
+  {"id": "a_bench", "text": "Fresh legs every shift? I'll sign the whole bench!", "display": "Fresh legs every shift? I'll sign the whole BENCH!", "pause_before": 0.3},
+  {"id": "p_go", "text": "Fine! One shift. Forty seconds. Go!", "display": "Fine! One shift. 40 seconds. GO!", "pause_before": 0.8}
+ ]
+}
