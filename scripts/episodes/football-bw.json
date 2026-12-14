@@ -1,0 +1,33 @@
+{
+ "id": "football-bw",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "o": {"voice": "am_echo", "speed": 1.1, "pitch": 3},
+  "k": {"voice": "am_liam", "speed": 1.15, "pitch": 2},
+  "g": {"voice": "bf_emma", "speed": 1.1, "pitch": 2},
+  "r": {"voice": "bm_george", "speed": 1.0, "pitch": 0},
+  "c": {"voice": "am_adam", "speed": 1.2, "pitch": 3}
+ },
+ "keywords": ["you", "black", "white", "zebra", "bolley", "brown", "tv", "ball", "air", "1970", "patches", "pop", "cool", "twelve", "pentagons", "twenty", "hexagons", "thirty-two", "quilt", "kick", "twist", "colour", "nothing", "nope", "most", "my", "colours", "see"],
+ "segments": [
+  {"id": "p_why", "text": "Wait. Why are you black and white?!", "display": "Wait. Why are YOU black and white?!"},
+  {"id": "o_zebra", "text": "I'm a football, not a zebra!", "display": "I'm a football, not a ZEBRA!", "pause_before": 0.3},
+  {"id": "c_chant", "text": "Bolley! Bolley! Bolley!", "display": "BOLLEY! BOLLEY! BOLLEY!", "pause_before": 0.3},
+  {"id": "r_brown", "text": "Long ago, footballs were plain brown.", "display": "Long ago, footballs were plain BROWN.", "pause_before": 0.8},
+  {"id": "g_where", "text": "On black and white TV... where's the ball?!", "display": "On black-and-white TV… where's the BALL?!", "pause_before": 0.3},
+  {"id": "p_air", "text": "He's saving thin air!", "display": "He's saving thin AIR!", "pause_before": 0.5},
+  {"id": "o_patches", "text": "So the nineteen seventy World Cup ball got black patches!", "display": "So the 1970 World Cup ball got black PATCHES!", "pause_before": 0.8},
+  {"id": "k_pop", "text": "Made for TV. Now you pop!", "display": "Made for TV. Now you POP!", "pause_before": 0.3},
+  {"id": "p_cool", "text": "Black is cool. Trust me.", "display": "Black is COOL. Trust me.", "pause_before": 0.3},
+  {"id": "r_count", "text": "Twelve black pentagons. Twenty white hexagons.", "display": "TWELVE black pentagons. TWENTY white hexagons.", "pause_before": 0.8},
+  {"id": "o_quilt", "text": "Thirty-two patches. I'm a quilt!", "display": "THIRTY-TWO patches. I'm a QUILT!", "pause_before": 0.3},
+  {"id": "k_kick", "text": "A quilt I can kick!", "display": "A quilt I can KICK!", "pause_before": 0.3},
+  {"id": "r_twist", "text": "Twist! Nineteen seventy was also the first World Cup shown in colour!", "display": "TWIST! 1970 was also the first World Cup shown in COLOUR!", "pause_before": 0.8},
+  {"id": "p_nothing", "text": "So... the patches were for nothing?", "display": "So… the patches were for NOTHING?", "pause_before": 0.3},
+  {"id": "r_nope", "text": "Nope. Most fans still had black and white TVs.", "display": "NOPE. Most fans still had black-and-white TVs.", "pause_before": 0.3},
+  {"id": "c_paint", "text": "I'll paint you in my colours!", "display": "I'll paint you in MY colours!", "pause_before": 0.8},
+  {"id": "g_see", "text": "Ahh! I can't see him again!", "display": "Ahh! I can't SEE him again!", "pause_before": 0.3},
+  {"id": "p_again", "text": "Wait. Why are you black and white?!", "display": "Wait. Why are YOU black and white?!", "pause_before": 0.5}
+ ]
+}

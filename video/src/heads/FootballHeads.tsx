@@ -12,7 +12,7 @@ const pent = (cx: number, cy: number, r: number, rot = 0) =>
   Array.from({ length: 5 }, (_, i) => { const a = -Math.PI / 2 + rot + (i * 2 * Math.PI) / 5; return `${cx + Math.cos(a) * r},${cy + Math.sin(a) * r}`; }).join(" ");
 
 // BOLLEY – the ball. Classic black/white patch ball, little plaster on the forehead, always being kicked around.
-export const BolleyHead: React.FC<HeadP & { spin?: number }> = ({ t = 0, talk = 0, mood = "happy", look, blink, big = 1, spin = 0 }) => {
+export const BolleyHead: React.FC<HeadP & { spin?: number; paint?: number }> = ({ t = 0, talk = 0, mood = "happy", look, blink, big = 1, spin = 0, paint = 0 }) => {
   // patch ring rotates around the face when the ball spins (spin = radians)
   const ring = [0, 1, 2, 3, 4].map((i) => { const a = -Math.PI / 2 + spin + (i * 2 * Math.PI) / 5; return [Math.cos(a) * 150, Math.sin(a) * 150, a] as const; });
   return (
@@ -28,6 +28,8 @@ export const BolleyHead: React.FC<HeadP & { spin?: number }> = ({ t = 0, talk = 
         {/* top patch sits on the forehead, the face is drawn on the white area below */}
         <polygon points={pent(0, -118, 44, 0)} fill="#2b2e3f" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
         {ring.map(([x, y, a], i) => <polygon key={i} points={pent(x * 1.08, y * 1.08, 46, a + Math.PI / 2)} fill="#2b2e3f" stroke={INK} strokeWidth={5} strokeLinejoin="round" opacity={Math.abs(Math.sin(a)) > 0.9 && Math.sin(a) < 0 ? 0 : 1} />)}
+        {paint > 0 && <g opacity={paint * 0.92}><rect x={-170} y={-170} width={170} height={340} fill="#18b7a8" /><rect x={0} y={-170} width={170} height={340} fill="#ff8a1f" />
+          {[[-120, 90], [110, -120], [60, 130]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={26} fill={i % 2 ? "#18b7a8" : "#ff8a1f"} />)}</g>}
       </g>
       <circle cx={0} cy={0} r={168} fill="none" stroke={INK} strokeWidth={SW} />
       <Shine x={-70} y={-96} rx={46} ry={20} />
