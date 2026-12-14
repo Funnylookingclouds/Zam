@@ -69,9 +69,9 @@ const popIn = (t: number, a: number, b: number) => (t < a || t > b + 0.25 ? 0 : 
 type Cast = { who: Who; x: number; y: number; s?: number; mood?: Mood; tilt?: number; op?: number; extra?: Record<string, unknown>; hop?: number; sq?: number };
 
 const SHOTS: [number, number, number, number][] = [
-  [0, 540, 1170, 1.3], [2.4, 760, 1120, 1.6], [4.7, 860, 1300, 1.6], [6.7, 540, 1100, 1.0], [8.5, 760, 1120, 1.5],
+  [0, 540, 1170, 1.3], [2.4, 760, 1120, 1.6], [4.7, 860, 1300, 1.6], [6.7, 540, 1100, 1.0], [8.5, 700, 1150, 1.25],
   [10, 540, 1060, 1.0], [10.4, 260, 1200, 1.55], [13.3, 860, 1220, 1.7], [14.3, 540, 1100, 1.0], [17.2, 860, 1220, 1.6], [18.9, 540, 1100, 1.0],
-  [20, 540, 1060, 1.0], [20.2, 860, 1280, 1.5], [23.0, 540, 1100, 1.15], [25.7, 540, 1200, 1.6], [27.0, 540, 1000, 1.0],
+  [20, 540, 1060, 1.0], [20.2, 640, 1200, 1.15], [23.0, 540, 1100, 1.15], [25.7, 540, 1200, 1.6], [27.0, 540, 1000, 1.0],
   [30, 540, 1060, 1.0], [30.2, 230, 1300, 1.55], [33.2, 860, 1300, 1.6], [34.9, 540, 1100, 1.4], [36.6, 540, 1060, 1.0],
   [40, 540, 1060, 1.0], [40.2, 280, 1230, 1.5], [44.5, 820, 1250, 1.7], [45.3, 540, 1060, 1.0],
   [50, 760, 1120, 1.55], [52.7, 860, 1300, 1.6], [T.flash - 0.05, 540, 1170, 1.3],
@@ -172,7 +172,7 @@ export const FootballKeeper: React.FC = () => {
     scene = <g><Stadium t={t} cheer={cyc ? 0.8 : 0.3} octo />
       {cyc && Array.from({ length: 12 }).map((_, i) => { const a = i * 0.52 + t * 3; return <path key={i} transform={`translate(${760 + Math.cos(a) * 260},${1120 + Math.sin(a) * 220}) scale(${0.6 + 0.4 * Math.sin(t * 9 + i)})`} d="M0 -26 L7 -7 L26 0 L7 7 L0 26 L-7 7 L-26 0 L-7 -7 Z" fill={CYCLE[i % 6]} stroke={INK} strokeWidth={3} />; })}
       {cast.map(draw)}
-      <Word t={t} at={T.cycle} x={540} y={820} text="COSTUME CHANGE!" size={84} fill="#ffef3a" rot={-6} dur={2.6} />
+      <Word t={t} at={T.cycle} x={660} y={820} text="COSTUME CHANGE!" size={72} fill="#ffef3a" rot={-6} dur={2.6} />
     </g>;
   } else if (b === 1) {
     const wave = t >= T.wave && t < T.wave + 1.6 ? Math.sin((t - T.wave) * 16) * 18 : 0;
@@ -194,7 +194,7 @@ export const FootballKeeper: React.FC = () => {
     const cast: Cast[] = [
       { who: "reffy", x: 880, y: 1360, s: 0.7, mood: buzz ? "angry" : "smug", extra: { card: buzz ? "red" : "none" } },
       { who: "glovey", x: 540, y: 1190, s: 1.0, mood: t < 23.1 ? "happy" : buzz ? "shock" : "love", extra: gl() },
-      { who: "bolley", x: lerp(540, 300, out), y: t < T.popOut ? 1300 : 1300 - Math.sin(out * Math.PI) * 500 - out * 200, s: 0.78, mood: t < 25.8 ? (hug ? "shock" : "happy") : t < T.popOut ? "angry" : "dizzy", sq: -sq * 0.3 + (hug ? Math.sin(t * 20) * 0.1 : 0), tilt: out * 540 },
+      { who: "bolley", x: lerp(540, -160, out), y: t < T.popOut ? 1300 : 1300 - Math.sin(out * Math.PI) * 200 - out * 100, s: 0.78, mood: t < 25.8 ? (hug ? "shock" : "happy") : t < T.popOut ? "angry" : "dizzy", sq: -sq * 0.3 + (hug ? Math.sin(t * 20) * 0.1 : 0), tilt: out * 540 },
     ];
     scene = <g><GameShow t={t} n={n} buzz={buzz} />{cast.map(draw)}
       <Word t={t} at={T.hug} x={540} y={1460} text="SQUEEZE!" size={90} fill="#ff4fd8" rot={-4} dur={1.2} />
