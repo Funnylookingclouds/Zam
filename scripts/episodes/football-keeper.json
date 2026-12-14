@@ -1,0 +1,33 @@
+{
+ "id": "football-keeper",
+ "gap": 0.22,
+ "cast": {
+  "p": {"voice": "am_puck", "speed": 1.12, "pitch": 4},
+  "o": {"voice": "am_echo", "speed": 1.1, "pitch": 3},
+  "k": {"voice": "am_liam", "speed": 1.15, "pitch": 2},
+  "g": {"voice": "bf_emma", "speed": 1.1, "pitch": 2},
+  "r": {"voice": "bm_george", "speed": 1.0, "pitch": 0},
+  "c": {"voice": "am_adam", "speed": 1.2, "pitch": 3}
+ },
+ "keywords": ["highlighter", "different", "colours", "four", "match", "ref", "not", "hands", "hand", "eight", "seconds", "corner", "go", "trousers", "legs", "head", "grey", "why", "lucky", "pyjama", "man", "my", "change"],
+ "segments": [
+  {"id": "p_high", "text": "Glovey, why are you dressed like a highlighter?!", "display": "Glovey, why are you dressed like a HIGHLIGHTER?!"},
+  {"id": "g_must", "text": "Keepers must wear different colours!", "display": "Keepers must wear DIFFERENT colours!", "pause_before": 0.3},
+  {"id": "r_four", "text": "Rule four. Look it up.", "display": "Rule FOUR. Look it up.", "pause_before": 0.3},
+  {"id": "r_match", "text": "The keeper can't match teammates or the ref.", "display": "The keeper can't MATCH teammates or the REF.", "pause_before": 0.8},
+  {"id": "c_why", "text": "Why not?!", "display": "WHY NOT?!", "pause_before": 0.3},
+  {"id": "r_hands", "text": "Because only the keeper may use hands!", "display": "Because only the keeper may use HANDS!", "pause_before": 0.3},
+  {"id": "o_hand", "text": "And Glovey is a hand.", "display": "And Glovey IS a hand.", "pause_before": 0.3},
+  {"id": "r_eight", "text": "New rule! Hold the ball over eight seconds...", "display": "New rule! Hold the ball over EIGHT seconds…", "pause_before": 0.8},
+  {"id": "g_corner", "text": "...and the other team gets a corner!", "display": "…and the other team gets a CORNER!", "pause_before": 0.2},
+  {"id": "o_letgo", "text": "Then let go of me!", "display": "Then let GO of me!", "pause_before": 0.3},
+  {"id": "r_trousers", "text": "Keepers may even wear long trousers.", "display": "Keepers may even wear long TROUSERS.", "pause_before": 0.8},
+  {"id": "c_legs", "text": "Glovey doesn't have legs!", "display": "Glovey doesn't have LEGS!", "pause_before": 0.3},
+  {"id": "g_head", "text": "Then I'll wear them on my head.", "display": "Then I'll wear them on my HEAD.", "pause_before": 0.3},
+  {"id": "r_grey", "text": "One Hungarian keeper always wore grey jogging bottoms.", "display": "One Hungarian keeper always wore GREY jogging bottoms.", "pause_before": 0.8},
+  {"id": "p_why", "text": "Why?!", "display": "WHY?!", "pause_before": 0.3},
+  {"id": "r_lucky", "text": "He thought they were lucky. Fans called him Pyjama Man!", "display": "He thought they were LUCKY. Fans called him PYJAMA MAN!", "pause_before": 0.3},
+  {"id": "g_grey", "text": "Then I'm going grey!", "display": "Then I'm going GREY!", "pause_before": 0.8},
+  {"id": "r_mine", "text": "Grey? That's my colour! Change!", "display": "Grey? That's MY colour! CHANGE!", "pause_before": 0.3}
+ ]
+}

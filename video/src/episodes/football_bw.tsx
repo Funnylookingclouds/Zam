@@ -62,7 +62,7 @@ const talkOf = (who: Who, t: number) => { const id = seg(t); return id && CODE[i
 const hopOf = (who: Who, t: number) => { const id = Object.keys(PLACE).find((s) => CODE[s[0]] === who && t >= S(s) && t < S(s) + 0.3); return id ? Math.sin(((t - S(id)) / 0.3) * Math.PI) * 46 : 0; };
 
 // ------------------------------------------------------------------ props & sets
-const Stadium: React.FC<{ t: number; cheer?: number; octo?: boolean }> = ({ t, cheer = 0, octo }) => {
+export const Stadium: React.FC<{ t: number; cheer?: number; octo?: boolean }> = ({ t, cheer = 0, octo }) => {
   const signs = ["GO BOLLEY!", "KICK IT!", "GLOVEY ❤", "REF! REF!", "I ❤ FOOTBALL"];
   return <g>
     <defs>
@@ -108,13 +108,13 @@ const BrownBall: React.FC<{ x: number; y: number; s?: number; rot?: number }> = 
   {[-12, 0, 12].map((d) => <path key={d} d={`M${d - 8} -40 l16 0`} stroke="#f3e3c3" strokeWidth={4} />)}
 </g>;
 
-const Burst: React.FC<{ x: number; y: number; r: number; fill: string; rot?: number; n?: number }> = ({ x, y, r, fill, rot = 0, n = 12 }) => {
+export const Burst: React.FC<{ x: number; y: number; r: number; fill: string; rot?: number; n?: number }> = ({ x, y, r, fill, rot = 0, n = 12 }) => {
   const pts = Array.from({ length: n * 2 }, (_, i) => { const a = (i * Math.PI) / n + (rot * Math.PI) / 180; const rr = i % 2 ? r * 0.62 : r; return `${x + Math.cos(a) * rr},${y + Math.sin(a) * rr}`; }).join(" ");
   return <polygon points={pts} fill={fill} stroke={INK} strokeWidth={8} strokeLinejoin="round" />;
 };
-const Comic: React.FC<{ x: number; y: number; text: string; size: number; fill: string; rot?: number; sc?: number }> = ({ x, y, text, size, fill, rot = 0, sc = 1 }) =>
+export const Comic: React.FC<{ x: number; y: number; text: string; size: number; fill: string; rot?: number; sc?: number }> = ({ x, y, text, size, fill, rot = 0, sc = 1 }) =>
   <text x={x} y={y} textAnchor="middle" transform={`rotate(${rot} ${x} ${y}) translate(${x},${y}) scale(${sc}) translate(${-x},${-y})`} fontFamily={KID_FONT} fontWeight={700} fontSize={size} fill={fill} stroke={INK} strokeWidth={size * 0.12} paintOrder="stroke" strokeLinejoin="round">{text}</text>;
-const Word: React.FC<{ t: number; at: number; x: number; y: number; text: string; size: number; fill: string; rot?: number; dur?: number }> = ({ t, at, x, y, text, size, fill, rot = 0, dur = 1.3 }) =>
+export const Word: React.FC<{ t: number; at: number; x: number; y: number; text: string; size: number; fill: string; rot?: number; dur?: number }> = ({ t, at, x, y, text, size, fill, rot = 0, dur = 1.3 }) =>
   t >= at && t < at + dur ? <Comic x={x} y={y} text={text} size={size} fill={fill} rot={rot} sc={ease((t - at) / 0.2, 2.4)} /> : null;
 
 type Cast = { who: Who; x: number; y: number; s?: number; mood?: Mood; tilt?: number; op?: number; extra?: Record<string, unknown>; hop?: number };

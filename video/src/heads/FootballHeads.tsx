@@ -80,12 +80,12 @@ export const KickyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "smug", loo
 
 // GLOVEY – goalkeeper glove. Lime palm-head, four chunky fingers as spiky hair, thumb on the side,
 // wrist strap at the bottom. Nervous perfectionist; fingers wiggle when nervous.
-export const GloveyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "shock", look, blink, big = 1 }) => {
+export const GloveyHead: React.FC<HeadP & { col?: string; pants?: number }> = ({ t = 0, talk = 0, mood = "shock", look, blink, big = 1, col = "#9be22d", pants = 0 }) => {
   const nerv = mood === "shock" || mood === "sad" ? 1 : 0.35;
   const fingers = [-114, -40, 34, 108];
   return (
     <g>
-      <defs><BallG id="glH" c="#9be22d" /><BallG id="glF" c="#8bd31f" /><linearGradient id="glW" x1="0" x2="1"><stop offset="0" stopColor="#1f2a44" /><stop offset="0.4" stopColor="#36507a" /><stop offset="1" stopColor="#18213a" /></linearGradient></defs>
+      <defs><BallG id="glH" c={col} /><BallG id="glF" c={shade(col, 0.9)} /><linearGradient id="glW" x1="0" x2="1"><stop offset="0" stopColor="#1f2a44" /><stop offset="0.4" stopColor="#36507a" /><stop offset="1" stopColor="#18213a" /></linearGradient></defs>
       {fingers.map((x, i) => {
         const w = Math.sin(t * 14 + i * 1.3) * 6 * nerv, h = i === 1 || i === 2 ? 250 : 222;
         return <g key={x} transform={`rotate(${w} ${x + 36} -100)`}>
@@ -96,6 +96,14 @@ export const GloveyHead: React.FC<HeadP> = ({ t = 0, talk = 0, mood = "shock", l
       })}
       {/* thumb */}
       <g transform={`rotate(${-18 + Math.sin(t * 6) * 4 * nerv} -150 40)`}><rect x={-232} y={-14} width={110} height={70} rx={35} fill="url(#glF)" stroke={INK} strokeWidth={SW * 0.85} /></g>
+      {/* grey jogging bottoms worn as a hat */}
+      {pants > 0 && <g opacity={pants}>
+        <path d={`M-150 -230 Q-250 -150 ${-262 + Math.sin(t * 5) * 6} 40 L-196 52 Q-190 -120 -96 -200 Z`} fill="#a3a8b4" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+        <path d={`M150 -230 Q250 -150 ${262 + Math.sin(t * 5 + 1) * 6} 40 L196 52 Q190 -120 96 -200 Z`} fill="#a3a8b4" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+        <path d="M-170 -270 Q0 -300 170 -270 L160 -200 Q0 -226 -160 -200 Z" fill="#b8bdc8" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+        <path d="M-150 -246 Q0 -270 150 -246" stroke="#8a8f9c" strokeWidth={6} fill="none" strokeDasharray="10 10" />
+        <path d="M-20 -214 q-10 40 -26 60 M20 -214 q10 40 26 60" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" />
+      </g>}
       {/* palm */}
       <path d="M-160 -110 Q-160 -150 -110 -150 L120 -150 Q165 -150 165 -100 L165 90 Q165 140 115 140 L-115 140 Q-160 140 -160 90 Z" fill="url(#glH)" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
       <path d="M-120 -128 Q0 -146 120 -128" stroke="#ffffff" strokeOpacity={0.45} strokeWidth={8} fill="none" strokeLinecap="round" />
