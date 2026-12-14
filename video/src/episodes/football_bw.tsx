@@ -121,12 +121,12 @@ type Cast = { who: Who; x: number; y: number; s?: number; mood?: Mood; tilt?: nu
 
 // ------------------------------------------------------------------ camera shots [from, x, y, zoom]
 const SHOTS: [number, number, number, number][] = [
-  [0, 300, 1170, 1.6], [1.9, 700, 1170, 1.6], [4.2, 820, 560, 1.9], [5.55, 540, 1060, 1.0], [7.4, 830, 1000, 1.75], [8.7, 540, 1060, 1.05],
+  [0, 300, 1170, 1.6], [1.9, 700, 1170, 1.6], [4.2, 820, 560, 1.9], [5.55, 540, 1060, 1.0], [7.4, 800, 1000, 1.35], [8.7, 540, 1060, 1.05],
   [10, 540, 1060, 1.0], [10.4, 290, 1130, 1.55], [13.2, 760, 1080, 1.55], [15.6, 560, 1150, 1.0], [16.4, 240, 1330, 1.6], [17.9, 560, 1100, 1.0],
-  [20, 540, 1060, 1.0], [20.2, 540, 1100, 1.4], [24.0, 830, 1180, 1.55], [T.pop - 0.05, 540, 1090, 1.85], [26.3, 250, 1180, 1.6], [27.9, 540, 1060, 1.0],
+  [20, 540, 1060, 1.0], [20.2, 540, 1100, 1.4], [24.0, 830, 1180, 1.55], [T.pop - 0.05, 540, 1060, 1.4], [26.3, 250, 1180, 1.6], [27.9, 540, 1060, 1.0],
   [30, 540, 960, 1.0], [34.0, 760, 1170, 1.6], [36.4, 880, 1220, 1.4], [T.launch - 0.25, 540, 960, 1.0],
   [40, 540, 1080, 1.0], [40.2, 540, 1100, 1.45], [T.colour - 0.05, 540, 1000, 1.0], [45.1, 250, 1230, 1.6], [46.7, 540, 960, 1.0],
-  [50, 760, 1170, 1.55], [T.splat - 0.15, 540, 1080, 1.0], [52.6, 830, 980, 1.75], [T.wash - 0.1, 540, 1080, 1.0], [55.9, 300, 1170, 1.6],
+  [50, 760, 1170, 1.55], [T.splat - 0.15, 540, 1080, 1.0], [52.6, 560, 1060, 1.12], [T.wash - 0.1, 540, 1080, 1.0], [55.9, 300, 1170, 1.6],
 ];
 const CUTS = SHOTS.map((s) => s[0]).filter((x) => x > 0 && !BL.includes(x));
 const camAt = (t: number) => {
@@ -161,7 +161,7 @@ export const FootballBW: React.FC = () => {
       { who: "crazie", x: 820, y: 560 - Math.max(0, Math.sin(t * 8)) * 26, s: 0.48, mood: t > T.goal ? "love" : "laugh" },
       { who: "glovey", x: t < T.dive ? 830 : lerp(830, 690, dive), y: 990 + dive * 60, s: 0.55, mood: t < T.dive ? "shock" : t < T.goal + 0.5 ? "shock" : "sad", tilt: -dive * 70 },
       { who: "pucky", x: 300, y: 1250, s: 1.0, mood: t < 1.9 ? "shock" : t < T.kick ? "happy" : t < T.goal ? "shock" : "laugh" },
-      ...(t >= T.slide - 0.1 ? [{ who: "kicky" as Who, x: ky, y: 1330, s: 0.8, mood: (t < T.kick ? "angry" : "smug") as Mood, tilt: t < T.kick + 0.2 && t > T.kick - 0.2 ? -18 : 0 }] : []),
+      ...(t >= T.slide - 0.1 ? [{ who: "kicky" as Who, x: ky + 60, y: 1370, s: 0.68, mood: (t < T.kick ? "angry" : "smug") as Mood, tilt: t < T.kick + 0.2 && t > T.kick - 0.2 ? -18 : 0 }] : []),
       { who: "bolley", x: inNet ? 860 + Math.sin(t * 30) * Math.max(0, 1 - (t - T.goal) * 2) * 14 : bx, y: inNet ? 975 : by, s: t < T.kick ? 1.0 : lerp(1.0, 0.5, kicked), mood: t < 1.9 ? "happy" : t < T.kick ? "angry" : inNet ? "dizzy" : "shock", tilt: t >= T.kick && !inNet ? (t - T.kick) * 900 : 0 },
     ];
     scene = <g><Stadium t={t} cheer={t > T.goal ? 1 : 0.3} octo />
@@ -253,8 +253,8 @@ export const FootballBW: React.FC = () => {
     const pin = clamp((t - T.puckIn) / 0.35);
     const cast: Cast[] = [
       { who: "glovey", x: 830, y: 990, s: 0.55, mood: t < 52.6 ? "happy" : t < T.wash ? "shock" : "love" },
-      { who: "crazie", x: 770, y: 1260, s: 0.9, mood: t < T.splat ? "laugh" : bwOn ? "shock" : "love" },
-      { who: "bolley", x: 420, y: 1250, s: 1.0, op: bwOn ? 0.14 : 1, mood: t < T.splat ? "happy" : t < T.wash ? "shock" : "happy", extra: { paint: painted } },
+      { who: "crazie", x: 770, y: 1260, s: 0.9, op: 1 - clamp((t - T.puckIn) / 0.3), hop: t > T.puckIn ? (t - T.puckIn) * 900 : 0, mood: t < T.splat ? "laugh" : bwOn ? "shock" : "love" },
+      { who: "bolley", x: lerp(420, 700, ease(pin, 1.1)), y: 1250, s: 1.0, op: bwOn ? 0.14 : 1, mood: t < T.splat ? "happy" : t < T.wash ? "shock" : "happy", extra: { paint: painted } },
       ...(t >= T.puckIn ? [{ who: "pucky" as Who, x: lerp(-200, 300, ease(pin, 1.3)), y: 1250, s: 1.0, mood: "shock" as Mood }] : []),
     ];
     scene = <g><Stadium t={t} cheer={0.6} octo />
@@ -342,7 +342,7 @@ export const FootballBW: React.FC = () => {
 
       {card(b === 1, 11.4, "BROWN BALLS", "before 1970 · hard to see on black-and-white TV", "FIFA.com")}
       {card(b === 2, 21.6, "1970 WORLD CUP BALL", "black patches · made to stand out on TV", "FIFA.com")}
-      {card(b === 3 && t < T.launch, T.eq + 0.3, "12 + 20 = 32", "black pentagons + white hexagons", "FIFA.com", 1380)}
+      {card(b === 3 && t < T.launch, T.eq + 0.3, "12 + 20 = 32", "black pentagons + white hexagons", "FIFA.com", 230)}
       {card(b === 4 && t < T.most, T.colour + 0.2, "MEXICO 1970", "first World Cup shown in colour", "FIFA.com · ESPN")}
       {card(b === 4 && t >= T.most, T.most + 0.1, "MOST FANS: B&W TV", "colour TV was still rare in 1970", "ESPN", 230)}
 
