@@ -200,10 +200,10 @@ export const KMouth: React.FC<{ x: number; y: number; w?: number; mood?: Mood; t
     );
   };
 
-const Cheeks: React.FC<{ x: number; y: number; gap: number; o?: number }> = ({ x, y, gap, o = 0.45 }) => React.useContext(RetroCtx) ? null : (
+export const Cheeks: React.FC<{ x: number; y: number; gap: number; o?: number }> = ({ x, y, gap, o = 0.45 }) => React.useContext(RetroCtx) ? null : (
   <g opacity={o}><ellipse cx={x - gap} cy={y} rx={28} ry={16} fill="#ff7aa2" /><ellipse cx={x + gap} cy={y} rx={28} ry={16} fill="#ff7aa2" /></g>
 );
-const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: number }> = ({ x, y, rx, ry, rot = -25 }) => React.useContext(RetroCtx) ? null : (
+export const Shine: React.FC<{ x: number; y: number; rx: number; ry: number; rot?: number }> = ({ x, y, rx, ry, rot = -25 }) => React.useContext(RetroCtx) ? null : (
   <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#fff" opacity={0.35} transform={`rotate(${rot} ${x} ${y})`} />
 );
 

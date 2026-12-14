@@ -29,6 +29,7 @@ import { InkTest } from "./ink/Ink";
 import { FlatStill, FlatMotion, FLAT_MOTION_FRAMES } from "./flat/Flat";
 import { FlatFive, FLAT_FIVE_FRAMES } from "./episodes/flat_five";
 import { HeadsReel, HeadsSheet, HeadsNeonStill, HEADS_REEL_FRAMES } from "./heads/Heads";
+import { FootballLineup, FootballExpressions } from "./heads/FootballHeads";
 import { HeadsFrozen, HEADS_FROZEN_FRAMES } from "./episodes/heads_frozen";
 import { HeadsCupDay, HEADS_CUPDAY_FRAMES } from "./episodes/heads_cupday";
 import { HeadsCupDayNeon, HEADS_CUPDAY_NEON_FRAMES } from "./episodes/heads_cupday_neon";
@@ -195,6 +196,8 @@ export const Root: React.FC = () => (
     <Composition id="RetroTinyCup" component={RetroTinyCup} durationInFrames={RETRO_TINYCUP_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="HeadsCupDayDog" component={HeadsCupDayDog} durationInFrames={HEADS_CUPDOG_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="HeadsSheet" component={HeadsSheet} width={1080} height={1920} />
+    <Still id="FootballLineup" component={FootballLineup} width={1080} height={1920} />
+    <Still id="FootballExpressions" component={FootballExpressions} width={1080} height={1920} />
     <Still id="Retro-pucky" component={RetroSheet} defaultProps={{ who: "pucky" as const }} width={1080} height={1920} />
     <Still id="Retro-zam" component={RetroSheet} defaultProps={{ who: "zam" as const }} width={1080} height={1920} />
     <Still id="Retro-biscuit" component={RetroSheet} defaultProps={{ who: "biscuit" as const }} width={1080} height={1920} />
